@@ -625,6 +625,21 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=749694",
+          "author": "CoinPost編集部",
+          "description": "今週は、SBIの北尾吉孝会長による仮想通貨の分離課税・ETF前倒し提言、グーグル・リサーチによるAI論文公開、ビットコイン採掘プール運営のブレインズによる乗っ取り報告に関する記事が関心を集めた。",
+          "link": "https://coinpost.jp/?p=749694",
+          "publishedOn": "2026-11-29T00:25:27.000Z",
+          "wordCount": 3065,
+          "title": "週刊仮想通貨ニュース（11/27）｜分離課税の提言・ グーグルのAI論文・BTC採掘の乗っ取りのまとめ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/06/coinpost20200624_2.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/06/coinpost20200624_2.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=749892",
           "author": "菊谷ルイス",
           "description": "米FRBが12月のFOMCで利上げする確率は約99％に達した。10月のコアPCEは前年同月比3.3％だが、資産運用会社のソーン氏は関税要因が薄れたとして据え置きを主張した。2022年は実質金利の上昇がビットコインの重荷になったという先例があった。",
@@ -1673,36 +1688,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/09/pipe-dat-sotck-price-down.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/09/pipe-dat-sotck-price-down.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=749335",
-          "author": "菊谷ルイス",
-          "description": "ナスダック上場のBTCSは20日、約2万7,300ETHのイーサリアムを売却し、約4,380万ドルでアーベの借入を返済した。借入残高は約81％減の約1,050万ドルとなり、担保価値に対する借入比率は約32％になった。",
-          "link": "https://coinpost.jp/?p=749335",
-          "publishedOn": "2026-11-24T12:25:10.000Z",
-          "wordCount": 3191,
-          "title": "ナスダック上場のBTCS、イーサリアム保有の半分超を売却　アーベ強制清算を回避",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-sep-30-new-image.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-sep-30-new-image.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=749332",
-          "author": "S.Ninomiya",
-          "description": "SBIホールディングスの北尾吉孝会長兼社長は24日、仮想通貨の制度化が進む欧米やアジアとの差に触れ、日本に分離課税とビットコインETFの前倒しや限定的な商用市場の先行開設を求めた。企業には国内制度を待たずアジアで事業を始めるよう促した。",
-          "link": "https://coinpost.jp/?p=749332",
-          "publishedOn": "2026-11-24T10:26:02.000Z",
-          "wordCount": 3195,
-          "title": "SBI北尾会長、仮想通貨の分離課税・ETF前倒しを提言",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/08/WebX-2025-kitao2.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/08/WebX-2025-kitao2.jpg"
         }
       ]
     },
@@ -2070,16 +2055,6 @@
           "wordCount": 615,
           "title": "韓国金融委、デジタル資産法の草案公表。国内ICOの解禁案盛り込む",
           "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/11/25125937/1eb9c0144b8fa7d610bed1bb799eb380.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=629408",
-          "author": "NewEconomyPodcast",
-          "description": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]",
-          "link": "https://www.neweconomy.jp/posts/629408",
-          "publishedOn": "2026-11-24T13:56:37.000Z",
-          "wordCount": 662,
-          "title": "【11/24話題】エヌビディアのフアンCEO復帰で暗号資産関連株も上昇、データチェーンとオプティミズム財団がMOU、OKXICEがトークン化証券の24H取引開始など（音声ニュース）",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/11/24190346/a00fc48a2ac8ab4dbb8f33ab885669a0.jpg"
         }
       ]
     },
@@ -2605,6 +2580,36 @@
       "feedUrl": "https://crypto-times.jp/feed",
       "siteUrl": "https://crypto-times.jp/",
       "articles": [
+        {
+          "id": "https://crypto-times.jp/?p=173994",
+          "author": "よきょい",
+          "description": "米半導体大手エヌビディアを巡る騒動は、ジェンスン・フアン氏が11月12日にCEOを辞任し、わずか11日後の23日に復帰するという異例の展開をたどりました。同社の時価総額は10月6日の最高値（約5.78兆ドル、約919兆円 […]\n投稿 エヌビディア騒動はまだ終わらない、CEO復帰後も残る2つの火種 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-nvidia-huang-11-days-recap/",
+          "publishedOn": "2026-11-29T03:00:00.000Z",
+          "wordCount": 3181,
+          "title": "エヌビディア騒動はまだ終わらない、CEO復帰後も残る2つの火種",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M8GTF2XG755YWZ7AQPYCGAM7.01M8GTF5H5ZAD5Q3VFG72KRS7C.png-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=173992",
+          "author": "Crypto Times 編集部",
+          "description": "米国が中国への輸出を禁じているエヌビディア（Nvidia）の最新AIサーバーが、上海で銀行融資の担保に差し入れられていたことが分かりました。米ブルームバーグが11月27日に報じたもので、担保になったのは最新世代「Blac […]\n投稿 禁輸のはずのNVIDIA(エヌビディア)最新AIサーバー。上海で22億円融資の担保に は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-nvidia-blackwell-shanghai-collateral/",
+          "publishedOn": "2026-11-29T01:30:00.000Z",
+          "wordCount": 3217,
+          "title": "禁輸のはずのNVIDIA(エヌビディア)最新AIサーバー。上海で22億円融資の担保に",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M8GT1JW8NG78NTJ8JVBHZ2JB.01M8GT1K50QEYJWRTK98VRDEXW.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=173993",
+          "author": "Crypto Times 編集部",
+          "description": "感謝祭の週、米国株は大きく値を戻しました。S&P500は11月27日に1.60%高の7,297.49で引け、週間では2025年4月以来の上昇幅を記録しています。日経平均株価も週間で4.0%上げ、5万8,711円で取引を終 […]\n投稿 米国株は1年半ぶりの上昇週。ビットコインは6万ドルを割ったまま は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-stocks-best-week-bitcoin-below-60000/",
+          "publishedOn": "2026-11-28T23:30:00.000Z",
+          "wordCount": 3204,
+          "title": "米国株は1年半ぶりの上昇週。ビットコインは6万ドルを割ったまま",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M8GT1JWFPRFN0TSS4ZDRSFZY.01M8GT1K4WSBXRJE852HB0VTYK.jpg-1536w.webp"
+        },
         {
           "id": "https://crypto-times.jp/?p=173991",
           "author": "Crypto Times 編集部",

@@ -2,10 +2,371 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://gucharlie.github.io/web3news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-11-30T18:13:19.881Z</updated>
+    <updated>2026-12-01T08:38:19.563Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://gucharlie.github.io/web3news/index.html"/>
     <link rel="self" href="https://gucharlie.github.io/web3news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[セキュリタイズ、MSCI米国小型株指数に採用]]></title>
+        <id>https://www.neweconomy.jp/?p=631503</id>
+        <link href="https://www.neweconomy.jp/posts/631503"/>
+        <updated>2026-12-01T07:39:55.000Z</updated>
+        <summary type="html"><![CDATA[11月30日の取引終了時点で指数に組み入れ 資産のトークン化プラットフォームを提供する米セキュリタイズ（Securitize）が、同社株式の「MSCI米国小型株指数（MSCI USA Small Cap Index）」へ […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ギャラクシーデジタル主導の投資家グループ、約165億円相当のSKY取得へ。stUSDSの流動性回復に向け]]></title>
+        <id>https://www.neweconomy.jp/?p=631497</id>
+        <link href="https://www.neweconomy.jp/posts/631497"/>
+        <updated>2026-12-01T07:35:05.000Z</updated>
+        <summary type="html"><![CDATA[ギャラクシーデジタル主導の投資家グループがSKY取得へ  DeFi（分散型金融）プロトコル「スカイ（Sky）」の発展を支援するスカイフロンティア財団（Sky Frontier Foundation：SFF）が、約1億30 […]]]></summary>
+        <author>
+            <name>watanabeyousuke</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[レイヤーゼロ、独自L1「Zero」向けにハッシュベースの耐量子証明システム開発中]]></title>
+        <id>https://www.neweconomy.jp/?p=631489</id>
+        <link href="https://www.neweconomy.jp/posts/631489"/>
+        <updated>2026-12-01T07:28:08.000Z</updated>
+        <summary type="html"><![CDATA[レイヤーゼロが2つ目の耐量子証明手段を開発中 ブロックチェーン間の相互運用性プロトコルを提供するレイヤーゼロ（LayerZero）が、独自レイヤー1ブロックチェーン「ゼロ（Zero）」向けの証明生成システム「ジョルトプロ […]]]></summary>
+        <author>
+            <name>watanabeyousuke</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[メタプラ出資予定の米スーパーリーグ、ビットコイン追加購入。総取得数55BTCに]]></title>
+        <id>https://www.neweconomy.jp/?p=631483</id>
+        <link href="https://www.neweconomy.jp/posts/631483"/>
+        <updated>2026-12-01T07:20:58.000Z</updated>
+        <summary type="html"><![CDATA[スーパーリーグが8BTC追加購入、累計取得量55BTCに 米ナスダック上場のスーパーリーグ・エンタープライズ（Super League Enterprise）が、暗号資産（仮想通貨）ビットコイン（BTC）を8BTC追加購 […]]]></summary>
+        <author>
+            <name>TanakaShuya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ディファイ・デベロップメントのソラナ保有量が12週連続で増加。262万SOL相当超に]]></title>
+        <id>https://www.neweconomy.jp/?p=631477</id>
+        <link href="https://www.neweconomy.jp/posts/631477"/>
+        <updated>2026-12-01T07:14:53.000Z</updated>
+        <summary type="html"><![CDATA[DeFi DevelopmentのSOL保有量が12週連続で増加 暗号資産（仮想通貨）ソラナ（SOL）を財務資産として保有・運用する米ナスダック上場のディファイ・デベロップメント（DeFi Development）が、S […]]]></summary>
+        <author>
+            <name>TanakaShuya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[テザー「USDT」、レイヤーゼロ開発の新チェーン「Zero」に公開初日より対応]]></title>
+        <id>https://www.neweconomy.jp/?p=631470</id>
+        <link href="https://www.neweconomy.jp/posts/631470"/>
+        <updated>2026-12-01T07:09:57.000Z</updated>
+        <summary type="html"><![CDATA[USDT0の技術をUSDTに初めて直接統合 米ドル建てステーブルコイン「USDT」を発行するテザー（Tether）グループのテザーインターナショナル（Tether International）が、新たなブロックチェーン「 […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[abc、オーケーウェブとの資本業務提携を解消。保有株売却へ]]></title>
+        <id>https://www.neweconomy.jp/?p=631461</id>
+        <link href="https://www.neweconomy.jp/posts/631461"/>
+        <updated>2026-12-01T07:04:13.000Z</updated>
+        <summary type="html"><![CDATA[資本関係を解消へ、システム運用などの協力は継続 東証スタンダード上場のabc（旧GFA）が、名証ネクスト上場のオーケーウェブ（旧オウケイウェイヴ）との資本業務提携を解消すると11月30日に発表した。両社は同日、提携解消の […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ストライブがビットコイン追加購入、総保有数は4万3452BTCに]]></title>
+        <id>https://www.neweconomy.jp/?p=631451</id>
+        <link href="https://www.neweconomy.jp/posts/631451"/>
+        <updated>2026-12-01T06:54:21.000Z</updated>
+        <summary type="html"><![CDATA[StriveがBTC追加取得 米ナスダック上場のストライブ（Strive）が、ビットコイン（BTC）の追加購入を11月30日に発表した。 発表によるとストライブは、11月21日から29日までに48BTCを追加取得した。手 […]]]></summary>
+        <author>
+            <name>TanakaShuya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[中南米の暗号資産取引所Buda、約19万人の情報流出。外部会計システムに不正アクセス]]></title>
+        <id>https://www.neweconomy.jp/?p=631417</id>
+        <link href="https://www.neweconomy.jp/posts/631417"/>
+        <updated>2026-12-01T06:11:48.000Z</updated>
+        <summary type="html"><![CDATA[Budaの外部会計システムから個人情報が流出 中南米の暗号資産（仮想通貨）取引所ブダ（Buda.com）が、外部会計システムへの不正アクセスにより、約19万人分の請求関連データがコピーされたと11月26日に発表した。 同 […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン量子対策案、秘密鍵をネットに置かず残高確認できる機能を維持]]></title>
+        <id>https://coinpost.jp/?p=750100</id>
+        <link href="https://coinpost.jp/?p=750100"/>
+        <updated>2026-12-01T06:00:58.000Z</updated>
+        <summary type="html"><![CDATA[ビットコインの研究者グループが、量子コンピュータによる資金盗難に備えた電子署名の新方式NAESTを提案した。残高確認専用ウォレットの機能を維持できる一方、署名のサイズが増え手数料が上がる可能性がある。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「S&P500は年10％」は本当？大手の予想は年4〜7.5％と控えめ]]></title>
+        <id>https://crypto-times.jp/?p=174023</id>
+        <link href="https://crypto-times.jp/news-expected-return-stocks-forecast/"/>
+        <updated>2026-12-01T06:00:00.000Z</updated>
+        <summary type="html"><![CDATA[この記事でわかること 期待リターンの意味と、株式・債券・金などの過去の長期リターン GPIFや海外の大手運用会社が示す、今後10年以上の予想リターン 積立投資の将来額を、利回り別にどう見積もればよいか 「投資をしたら年に […]
+投稿 「S&P500は年10％」は本当？大手の予想は年4〜7.5％と控えめ は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>よきょい</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[トランプ大統領のメディア企業TMTG、ビットコイン担保に約4.5億ドル調達]]></title>
+        <id>https://www.neweconomy.jp/?p=631405</id>
+        <link href="https://www.neweconomy.jp/posts/631405"/>
+        <updated>2026-12-01T05:59:39.000Z</updated>
+        <summary type="html"><![CDATA[トランプ・メディアがBTC担保融資で転換社債を買い戻し SNS「トゥルース・ソーシャル（Truth Social）」を運営するトランプ・メディア・アンド・テクノロジー・グループ（Trump Media & Tec […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[JPYCでAIエージェントとの会話からデータ購入、x402株式会社が決済に対応]]></title>
+        <id>https://coinpost.jp/?p=750156</id>
+        <link href="https://coinpost.jp/?p=750156"/>
+        <updated>2026-12-01T04:20:51.000Z</updated>
+        <summary type="html"><![CDATA[x402株式会社が30日、AIとの会話からデータを購入できる「AgentPay402 MCP」α版で円建てステーブルコイン『JPYC』決済の提供を開始した。クロードとMuseの会話からの決済でもデータの受け取りを確認したという。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIがBTCの暗号を解く？アンソロピック、今週にも成果公表か]]></title>
+        <id>https://crypto-times.jp/?p=174025</id>
+        <link href="https://crypto-times.jp/news-anthropic-lattice-crypto-btc/"/>
+        <updated>2026-12-01T03:37:02.000Z</updated>
+        <summary type="html"><![CDATA[AIがビットコインの暗号を解いてしまうのではないか？そんな懸念が、AI企業アンソロピックを巡って広がっています。 応用暗号学者のナディム・コベイシ氏は11月30日、同社が今週中に重要な暗号解析の成果を公表する見通しだと明 […]
+投稿 AIがBTCの暗号を解く？アンソロピック、今週にも成果公表か は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>よきょい</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米民主党議員、大統領や議員らの予測市場利用を禁じる法案を提出へ]]></title>
+        <id>https://coinpost.jp/?p=750128</id>
+        <link href="https://coinpost.jp/?p=750128"/>
+        <updated>2026-12-01T03:35:11.000Z</updated>
+        <summary type="html"><![CDATA[米民主党の下院議員2名が、大統領や連邦議会議員、最高裁判事らの予測市場での賭けを禁じる法案を発表した。一部の高官や公職候補者にも制限を設ける。]]></summary>
+        <author>
+            <name>A.Yamada</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[金融資産に「最強」はある？預金・株・仮想通貨の違いを図解]]></title>
+        <id>https://crypto-times.jp/?p=174022</id>
+        <link href="https://crypto-times.jp/news-household-financial-assets-guide/"/>
+        <updated>2026-12-01T03:19:36.000Z</updated>
+        <summary type="html"><![CDATA[この記事でわかること 金融資産とは何か、預貯金・債券・株式・投資信託・金・仮想通貨などの特徴 日本の家計金融資産2,519兆円の中身と「貯蓄から投資へ」の進み具合 リスクとリターンの関係を踏まえた、資産運用の基本的な進め […]
+投稿 金融資産に「最強」はある？預金・株・仮想通貨の違いを図解 は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>よきょい</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン29％下落でもクジラが積み増し、過去と異なる動き]]></title>
+        <id>https://crypto-times.jp/?p=174021</id>
+        <link href="https://crypto-times.jp/news-bitcoin-whales-accumulate-drop/"/>
+        <updated>2026-12-01T03:13:51.000Z</updated>
+        <summary type="html"><![CDATA[ビットコイン（BTC）の価格が下落するなか、大口保有者（クジラ）が保有量を増やしています。データ分析企業のクリプトクオントは2026年11月27日のレポートで、1,000〜10,000BTCを保有するアドレスの合計残高が […]
+投稿 ビットコイン29％下落でもクジラが積み増し、過去と異なる動き は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>よきょい</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[iDeCo上限が月6.2万円に、12月から改正｜NISAとどっちを優先？]]></title>
+        <id>https://crypto-times.jp/?p=174020</id>
+        <link href="https://crypto-times.jp/news-ideco-limit-raise-nisa/"/>
+        <updated>2026-12-01T03:05:33.000Z</updated>
+        <summary type="html"><![CDATA[この記事でわかること iDeCoとNISAの税制優遇・引き出し条件・上限額の違い 2026年12月から始まったiDeCoの拠出限度額引き上げと加入年齢の拡大 節税額の目安と、どちらを優先すべきかの考え方 老後資金づくりの […]
+投稿 iDeCo上限が月6.2万円に、12月から改正｜NISAとどっちを優先？ は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>よきょい</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[S&P500とオルカン、結局どっち？新NISA人気2強を徹底比較]]></title>
+        <id>https://crypto-times.jp/?p=174019</id>
+        <link href="https://crypto-times.jp/news-all-country-overtakes-sp500/"/>
+        <updated>2026-12-01T02:53:07.000Z</updated>
+        <summary type="html"><![CDATA[この記事でわかること S&P500とオルカン（全世界株式）の違いを、投資先・コスト・リターンで比較 新NISAで人気が逆転した背景と、直近の成績 どちらを選ぶべきかの判断基準と、併用する場合の注意点 新NISAで最も多く […]
+投稿 S&P500とオルカン、結局どっち？新NISA人気2強を徹底比較 は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>よきょい</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[医療現場のAI活用に遅れ？事務作業での利用は17％どまり]]></title>
+        <id>https://crypto-times.jp/?p=174018</id>
+        <link href="https://crypto-times.jp/news-healthcare-workers-ai-use-gap/"/>
+        <updated>2026-12-01T02:50:59.000Z</updated>
+        <summary type="html"><![CDATA[米国の医療従事者による人工知能（AI）の業務利用が、他の職種より遅れていることが分かりました。 医学誌「JAMA Health Forum」に掲載された研究によると、直近1週間に仕事でAIを使った医療従事者は約32％で他 […]
+投稿 医療現場のAI活用に遅れ？事務作業での利用は17％どまり は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>よきょい</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[バイナンス、香港の1000種類超の株やETFの取引サービス開始へ]]></title>
+        <id>https://coinpost.jp/?p=750113</id>
+        <link href="https://coinpost.jp/?p=750113"/>
+        <updated>2026-12-01T02:45:52.000Z</updated>
+        <summary type="html"><![CDATA[仮想通貨取引所バイナンスは、香港上場の1,000超の株やETFを同社のプラットフォームからステーブルコインUSDCで取引できるサービスを発表。選別した株についてはbStocksでも取引できるようにした。]]></summary>
+        <author>
+            <name>K.Kobayashi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NISA口座3000万突破｜2027年「こどもNISA」で何が変わる？]]></title>
+        <id>https://crypto-times.jp/?p=174017</id>
+        <link href="https://crypto-times.jp/news-nisa-30-million-kids-nisa/"/>
+        <updated>2026-12-01T02:20:30.000Z</updated>
+        <summary type="html"><![CDATA[この記事でわかること NISA（少額投資非課税制度）の仕組みと、2024年に始まった新NISAの非課税枠 つみたて投資枠と成長投資枠の違い、枠の使い方と注意点 口座数3,000万突破までの利用状況と、2027年の「こども […]
+投稿 NISA口座3000万突破｜2027年「こどもNISA」で何が変わる？ は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>よきょい</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CZ氏率いるYZiラボ、ロボティクスに390億円投資　仮想通貨分野上回る投資額]]></title>
+        <id>https://coinpost.jp/?p=750107</id>
+        <link href="https://coinpost.jp/?p=750107"/>
+        <updated>2026-12-01T02:15:46.000Z</updated>
+        <summary type="html"><![CDATA[バイナンス前CEOのCZ氏らが支援するYZiラボは、2025〜26年にロボティクス分野へ2億4,200万ドルを投じており、仮想通貨・ブロックチェーン分野を上回った。]]></summary>
+        <author>
+            <name>A.Yamada</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[トランプ・メディア、ビットコイン担保で調達し1410億円の転換社債を完済]]></title>
+        <id>https://coinpost.jp/?p=750079</id>
+        <link href="https://coinpost.jp/?p=750079"/>
+        <updated>2026-12-01T00:25:37.000Z</updated>
+        <summary type="html"><![CDATA[SNS「トゥルース・ソーシャル」を運営する米トランプ・メディアは、転換社債8億8,350万ドルを全額買い戻した。ビットコインを担保とする約4億5,000万ドルの調達と手元資金で賄い、担保のないビットコインの現金化も探る。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HYPEが米国の仮想通貨ETFに。12月1日、3カ月遅れで組み入れ]]></title>
+        <id>https://crypto-times.jp/?p=174012</id>
+        <link href="https://crypto-times.jp/news-hype-franklin-crypto-index-etf-dec1/"/>
+        <updated>2026-12-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[米資産運用大手フランクリン・テンプルトンが運用する仮想通貨のインデックスETF「フランクリン・クリプト・インデックスETF（EZPZ）」が、12月1日ごろから分散型取引所ハイパーリキッド（Hyperliquid）のトーク […]
+投稿 HYPEが米国の仮想通貨ETFに。12月1日、3カ月遅れで組み入れ は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>Crypto Times 編集部</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「現実的脅威なし」アンソロピック、量子コンピュータで暗号を攻撃する新手法を公表]]></title>
+        <id>https://coinpost.jp/?p=750080</id>
+        <link href="https://coinpost.jp/?p=750080"/>
+        <updated>2026-11-30T23:45:39.000Z</updated>
+        <summary type="html"><![CDATA[AI企業アンソロピックが12月1日、量子コンピュータで暗号技術を攻撃する理論上の新手法を公表した。ビットコインの取引承認に使う暗号技術とは別方式が対象で、新手法は現実の鍵の長さでは既存の攻撃手法より大幅に遅いという。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[バイナンスで香港株1,000銘柄超。株のトークンも初日から売買可能に]]></title>
+        <id>https://crypto-times.jp/?p=174013</id>
+        <link href="https://crypto-times.jp/news-binance-hong-kong-stocks-bstocks/"/>
+        <updated>2026-11-30T23:30:00.000Z</updated>
+        <summary type="html"><![CDATA[仮想通貨取引所バイナンスは11月30日、香港の取引所に上場する株式とETFの取り扱いを始めると告知しました。対象は1,000銘柄を超えます。株式とETFの取引は12月1日10時（日本時間）に始まり、香港株に連動するトーク […]
+投稿 バイナンスで香港株1,000銘柄超。株のトークンも初日から売買可能に は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>Crypto Times 編集部</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「ビットコインは底打ちした可能性高い」コインベースCEO、2030年に40万ドル超えと予想]]></title>
+        <id>https://coinpost.jp/?p=750081</id>
+        <link href="https://coinpost.jp/?p=750081"/>
+        <updated>2026-11-30T23:00:41.000Z</updated>
+        <summary type="html"><![CDATA[米仮想通貨取引所コインベースのアームストロングCEOが11月30日、ビットコインは4年サイクルの時期から見て底打ちしたとの見方を示した。2030年に40万ドル以上になる可能性にも言及した。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SBIデジトラスト、Chiliz Chainのバリデータ業務を開始]]></title>
+        <id>https://coinpost.jp/?p=750082</id>
+        <link href="https://coinpost.jp/?p=750082"/>
+        <updated>2026-11-30T22:45:07.000Z</updated>
+        <summary type="html"><![CDATA[SBIデジトラストは、スポーツ・エンターテインメント向けブロックチェーンChiliz Chainのバリデータ業務を開始。これはSBIグループとチリーズグループの戦略的パートナーシップの一環である。]]></summary>
+        <author>
+            <name>K.Kobayashi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ストラテジーとメタプラネットがMSCI指数から除外、ビットコインに売り圧力の可能性も]]></title>
+        <id>https://coinpost.jp/?p=750071</id>
+        <link href="https://coinpost.jp/?p=750071"/>
+        <updated>2026-11-30T22:35:29.000Z</updated>
+        <summary type="html"><![CDATA[ストラテジーとメタプラネットがMSCIの指数から12月1日早朝に除外された。ブルームバーグはビットコインに売り圧力がかかる可能性を伝え、ストラテジーCEOは影響は小さいとの見方を示した。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2018年以来最悪の11月。ビットコインは23%安、週足は8連敗]]></title>
+        <id>https://crypto-times.jp/?p=174014</id>
+        <link href="https://crypto-times.jp/news-bitcoin-worst-november-since-2018/"/>
+        <updated>2026-11-30T22:30:00.000Z</updated>
+        <summary type="html"><![CDATA[ビットコイン（BTC）は11月30日22時台（日本時間）、5万9,700ドル（約949万円）前後で推移しています。11月1日の7万7,500ドル前後から23%下げており、このまま月末を迎えれば、11月の下落率は2018年 […]
+投稿 2018年以来最悪の11月。ビットコインは23%安、週足は8連敗 は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>Crypto Times 編集部</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アンソロピックの暗号解析成果、「主要仮想通貨に影響しない」＝専門家分析]]></title>
+        <id>https://coinpost.jp/?p=750070</id>
+        <link href="https://coinpost.jp/?p=750070"/>
+        <updated>2026-11-30T21:55:27.000Z</updated>
+        <summary type="html"><![CDATA[アンソロピックが公表を予定する暗号技術の研究成果について、暗号研究者のナディム・コベイシ氏が、ビットコインなど主要な仮想通貨は現在の仕組みなら影響を受けないとの見方を示した。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米マイニング関連株が上昇、ビットコイン6万ドル割れでもAI需要が追い風]]></title>
+        <id>https://coinpost.jp/?p=750069</id>
+        <link href="https://coinpost.jp/?p=750069"/>
+        <updated>2026-11-30T21:35:25.000Z</updated>
+        <summary type="html"><![CDATA[30日の米株式市場で、ビットコインが6万ドルを下回る中、Bitdeerなど仮想通貨マイニング関連株が反発した。AIや高性能計算向けの基盤への関心再燃が追い風となった。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米上場ストライブが48ビットコインを購入、メタプラネットとの保有量差は548BTC]]></title>
+        <id>https://coinpost.jp/?p=750068</id>
+        <link href="https://coinpost.jp/?p=750068"/>
+        <updated>2026-11-30T21:00:23.000Z</updated>
+        <summary type="html"><![CDATA[米ナスダック上場のストライブが21日から29日に48BTCのビットコインを購入した。保有量は43,452BTCとなり、ビットコイン保有企業のランキングで4位に位置し、2位メタプラネットとの差は548BTCだ。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米上場ビットマイン、20億円相当のイーサリアムを追加購入]]></title>
+        <id>https://coinpost.jp/?p=750067</id>
+        <link href="https://coinpost.jp/?p=750067"/>
+        <updated>2026-11-30T20:45:28.000Z</updated>
+        <summary type="html"><![CDATA[米ビットマインが直近1週間で7,640イーサリアムを購入し、日本時間30日時点の保有量は6,093,204ETHとなった。総供給量の4.98％に当たり、5％取得の目標に対する進捗は99％に達した。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[「AIがRSA暗号を破った」噂にイーロンマスク氏が反応。ビットコインは大丈夫か]]></title>
         <id>https://crypto-times.jp/?p=174016</id>
@@ -1086,251 +1447,6 @@
         <summary type="html"><![CDATA[米資産運用大手フィデリティが、チェーンリンク（LINK）を直接保有する現物ETFの登録届出書を米SECに提出した。ナスダックへの上場を予定し、ステーキングは行わない。グレースケールとビットワイズの2社はすでに同種のETFを提供している。]]></summary>
         <author>
             <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[スイス初のビットコイン現物ETFが上場、運用資産350BTC（33億円相当）]]></title>
-        <id>https://coinpost.jp/?p=749648</id>
-        <link href="https://coinpost.jp/?p=749648"/>
-        <updated>2026-11-26T14:00:32.000Z</updated>
-        <summary type="html"><![CDATA[BIT Asset Managementが26日、スイス初の仮想通貨ビットコイン現物ETFの取引を開始した。ビットコインを直接保有する投資ファンドで、スイス国内の銀行や証券会社を通じて購入できる。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットコイン、5万3250ドルへの下落を警戒＝21シェアーズ]]></title>
-        <id>https://coinpost.jp/?p=749617</id>
-        <link href="https://coinpost.jp/?p=749617"/>
-        <updated>2026-11-26T13:30:39.000Z</updated>
-        <summary type="html"><![CDATA[21シェアーズは、ビットコインの下値で注視すべき水準の一つとして実現価格の約5万3250ドルを挙げた。ステーブルコイン供給の18日間の減少幅は2022年のテラ崩壊以来で、バイナンスへのハッキング後の下落は強制清算が深めたと分析している。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[イーロン・マスク、米国の全ての子ども口座にスペースX株式2株を拠出へ]]></title>
-        <id>https://coinpost.jp/?p=749614</id>
-        <link href="https://coinpost.jp/?p=749614"/>
-        <updated>2026-11-26T13:00:26.000Z</updated>
-        <summary type="html"><![CDATA[ビットコインを保有する米スペースXは25日、子ども向け投資口座「トランプ口座」のうち有効化済みの口座に新株1株を拠出すると発表した。マスク氏も同数を個人で拠出し、1口座あたり計2株となる。対象口座数と拠出時期は未定。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【11/26話題】SBI Solana Globalが本格始動、メタマスクがステーブルコイン決済カードを日本で提供開始、MEXCとの送付・受取停止へなど（音声ニュース）]]></title>
-        <id>https://www.neweconomy.jp/?p=630315</id>
-        <link href="https://www.neweconomy.jp/posts/630315"/>
-        <updated>2026-11-26T12:42:42.000Z</updated>
-        <summary type="html"><![CDATA[Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]]]></summary>
-        <author>
-            <name>NewEconomyPodcast</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ウクライナ議会が仮想通貨規制法案を可決　売却益に最大23%課税へ]]></title>
-        <id>https://coinpost.jp/?p=749579</id>
-        <link href="https://coinpost.jp/?p=749579"/>
-        <updated>2026-11-26T12:30:13.000Z</updated>
-        <summary type="html"><![CDATA[ウクライナ議会が仮想通貨規制法案を可決した。売却益に最大23%課税し、取引所などVASPに認可制を導入する。大統領署名を経て2027年7月1日に施行される見通し。]]></summary>
-        <author>
-            <name>幸田直子</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[金融庁、DeFi規制の対象を誰にするか　研究会で論点提示]]></title>
-        <id>https://coinpost.jp/?p=749639</id>
-        <link href="https://coinpost.jp/?p=749639"/>
-        <updated>2026-11-26T12:02:18.000Z</updated>
-        <summary type="html"><![CDATA[金融庁は26日の研究会で、分散型取引所（DEX）を含むDeFiとアンホステッド・ウォレットのリスク低減策を議論した。規制の名宛人をどう特定するか、ステーブルコイン発行者など接点を持つ事業者を通じたAML対策が論点となった。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米上院民主党議員、SECに仮想通貨調達案とトークン化株式免除の撤回要求]]></title>
-        <id>https://coinpost.jp/?p=749587</id>
-        <link href="https://coinpost.jp/?p=749587"/>
-        <updated>2026-11-26T12:00:39.000Z</updated>
-        <summary type="html"><![CDATA[米上院のウォーレン議員ら民主党議員が24日付でSECのアトキンス委員長に書簡2通を送付し、仮想通貨の資金調達ルール案とトークン化株式取引所向け免除命令の撤回を求めた。下院ではビットコイン準備金法案が委員会報告を経て本会議の審議待ちとなった。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[11月に公表された個人情報流出、1億件超の規模に]]></title>
-        <id>https://crypto-times.jp/?p=173952</id>
-        <link href="https://crypto-times.jp/news-personal-information-leak-announced-in-november-exceeds-100-million-records/"/>
-        <updated>2026-11-26T10:23:28.000Z</updated>
-        <summary type="html"><![CDATA[2026年11月に入り、国内の企業や団体による個人情報流出の公表が相次いでいます。25日までに公表された主要な事案だけでも、流出した、または流出した可能性のある顧客情報は延べ1億件を超える規模に達しています。 身近な企業 […]
-投稿 11月に公表された個人情報流出、1億件超の規模に は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[イーサリアム財団、耐量子暗号向けハッシュ関数に「Keccak-256」推奨。安全性と実績を重視]]></title>
-        <id>https://www.neweconomy.jp/?p=630343</id>
-        <link href="https://www.neweconomy.jp/posts/630343"/>
-        <updated>2026-11-26T09:28:28.000Z</updated>
-        <summary type="html"><![CDATA[イーサリアム財団がKeccak-256を推奨 イーサリアム財団（Ethereum Foundation）が、イーサリアム（Ethereum）の耐量子暗号への移行に向けて、ハッシュベースの暗号技術に使用するハッシュ関数とし […]]]></summary>
-        <author>
-            <name>watanabeyousuke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[カルダノへのレイヤーゼロ統合、最終実装仕様で合意。2027年Q1の提供目指す]]></title>
-        <id>https://www.neweconomy.jp/?p=630333</id>
-        <link href="https://www.neweconomy.jp/posts/630333"/>
-        <updated>2026-11-26T09:23:20.000Z</updated>
-        <summary type="html"><![CDATA[LayerZeroのカルダノ統合、最終実装仕様で合意 カルダノ（Cardano）エコシステムにおける活動の調整や開発支援を担う会員制組織「インターセクト（Intersect）」が、クロスチェーンメッセージングプロトコル「 […]]]></summary>
-        <author>
-            <name>watanabeyousuke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[フィデリティ、「チェーンリンク（LINK）」現物ETPのS1を米SECに提出。ナスダック上場を計画]]></title>
-        <id>https://www.neweconomy.jp/?p=630324</id>
-        <link href="https://www.neweconomy.jp/posts/630324"/>
-        <updated>2026-11-26T09:19:05.000Z</updated>
-        <summary type="html"><![CDATA[FidelityがLINK現物ETPのS-1をSECに提出 米資産運用大手フィデリティ（Fidelity）のチェーンリンク（Chainlink）現物上場投資商品（ETP）について、登録届出書「Form S-1」が11月2 […]]]></summary>
-        <author>
-            <name>HitomotoToshikazu</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI、ChatGPTの「Chat」と「Work」統合開始。12月からCodexと利用枠共通化へ]]></title>
-        <id>https://www.neweconomy.jp/?p=630306</id>
-        <link href="https://www.neweconomy.jp/posts/630306"/>
-        <updated>2026-11-26T09:14:32.000Z</updated>
-        <summary type="html"><![CDATA[ChatGPTの統合を一部Pro利用者向けに開始 米オープンAI（OpenAI）が、対話型AI「チャットGPT（ChatGPT）」の「チャット（Chat）」と「ワーク（Work）」の統合を、有料プラン「Pro」の一部利用 […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[メタプラネット株、年初来安値166円に。mNAVは0.86倍]]></title>
-        <id>https://crypto-times.jp/?p=173950</id>
-        <link href="https://crypto-times.jp/news-metaplanet-stock-hits-year-low-mnav/"/>
-        <updated>2026-11-26T08:52:26.000Z</updated>
-        <summary type="html"><![CDATA[ビットコイン（BTC）を財務資産として保有するメタプラネット（東証スタンダード：3350）の株価が、年初来安値まで下げました。25日には一時166円をつけ、26日は前日比9円（5.39%）高の176円で取引を終えています […]
-投稿 メタプラネット株、年初来安値166円に。mNAVは0.86倍 は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【今日の仮想通貨】BTC暴落で旧レインボーチャートが「色切れ」、BTC備蓄法案の残り時間わずか]]></title>
-        <id>https://crypto-times.jp/?p=173814</id>
-        <link href="https://crypto-times.jp/news-crypto-update-20261126/"/>
-        <updated>2026-11-26T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[11月26日、ビットコイン（BTC）の価格は967万円前後で推移しており、イーサリアム（ETH）は約27.0万円、ソラナ（SOL）は約1.12万円で取引されています。世界の暗号資産時価総額は342兆円で、ビットコインのド […]
-投稿 【今日の仮想通貨】BTC暴落で旧レインボーチャートが「色切れ」、BTC備蓄法案の残り時間わずか は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>よきょい</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[サカナAI、「Marlin」に調査モード2種追加。PowerPoint出力も刷新]]></title>
-        <id>https://www.neweconomy.jp/?p=630292</id>
-        <link href="https://www.neweconomy.jp/posts/630292"/>
-        <updated>2026-11-26T07:40:01.000Z</updated>
-        <summary type="html"><![CDATA[調査の速さと深さに応じて3つのモードを選択可能に 日本のAI開発企業サカナAI（Sakana AI）が、自律型リサーチサービス「サカナ・マーリン（Sakana Marlin）」をアップデートしたと11月26日に発表した。 […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットバンク、Nyxと共同研究。AIエージェントによる暗号資産取引の安全性向上へ]]></title>
-        <id>https://www.neweconomy.jp/?p=630276</id>
-        <link href="https://www.neweconomy.jp/posts/630276"/>
-        <updated>2026-11-26T07:31:58.000Z</updated>
-        <summary type="html"><![CDATA[利用者が設定した取引額や条件を守る仕組みを研究 国内暗号資産（仮想通貨）取引所ビットバンク（bitbank）が、非営利の研究組織ニックス・ファウンデーション（Nyx Foundation）と、AIエージェントによる暗号資 […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米DAT5社、約323億円の仮想通貨売却か＝カイロス・リサーチ]]></title>
-        <id>https://coinpost.jp/?p=749609</id>
-        <link href="https://coinpost.jp/?p=749609"/>
-        <updated>2026-11-26T07:30:24.000Z</updated>
-        <summary type="html"><![CDATA[リサーチ会社カイロス・リサーチは、mNAV1倍割れの米DAT企業5社が直近の決算報告以降、BTC・ETH・SOL計約323億円分を売却したと推計した。開示で確認できたのは2社で、残る3社は会社側が公表していない。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ドコモアジア、ステーブルコイン越境決済の実証に参加。日本発の送金で当日着金]]></title>
-        <id>https://www.neweconomy.jp/?p=630269</id>
-        <link href="https://www.neweconomy.jp/posts/630269"/>
-        <updated>2026-11-26T07:27:47.000Z</updated>
-        <summary type="html"><![CDATA[StraitsXとOCBCが企業間の越境決済を実証 NTTドコモグループのシンガポール現地法人ドコモアジア（NTT DOCOMO ASIA）が、ステーブルコインを活用した企業間の越境決済実証に、最初の利用企業として参加し […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットフライヤー、海外暗号資産取引所MEXCとの送付・受取停止へ。バイナンスJP・ビットバンクに続き]]></title>
-        <id>https://www.neweconomy.jp/?p=630241</id>
-        <link href="https://www.neweconomy.jp/posts/630241"/>
-        <updated>2026-11-26T07:08:36.000Z</updated>
-        <summary type="html"><![CDATA[ビットフライヤーが12月7日からMEXCとの送付・受取を停止 国内暗号資産（仮想通貨）取引所ビットフライヤー（bitFlyer）が、海外暗号資産取引所MEXCとの暗号資産の送付・受取を12月7日から停止すると11月25日 […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[リップル、トルコ大手銀ヤピ・クレディに暗号資産カストディ基盤を提供]]></title>
-        <id>https://www.neweconomy.jp/?p=630227</id>
-        <link href="https://www.neweconomy.jp/posts/630227"/>
-        <updated>2026-11-26T07:01:01.000Z</updated>
-        <summary type="html"><![CDATA[リップルがトルコ大手銀行の暗号資産保管を支援 米リップル（Ripple）が、トルコの大手民間銀行ヤピ・クレディ（Yapı Kredi）との提携を11月25日に発表した。 今回の提携でリップルは、ヤピ・クレディにデジタル資 […]]]></summary>
-        <author>
-            <name>TanakaShuya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[メタマスク、日本で決済カード提供開始　ステーブルコインで支払い]]></title>
-        <id>https://coinpost.jp/?p=749600</id>
-        <link href="https://coinpost.jp/?p=749600"/>
-        <updated>2026-11-26T07:00:50.000Z</updated>
-        <summary type="html"><![CDATA[メタマスクは25日、決済カード「MetaMask Card」の日本での提供を始めた。ステーブルコインmUSDの残高で支払い、決済時に円へ換算する。国内加盟店での手数料は無料。発行元や利用上限、申し込み条件をまとめた。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[エヌビディア、仮想通貨マイニング訴訟で460億円の和解へ]]></title>
-        <id>https://crypto-times.jp/?p=173816</id>
-        <link href="https://crypto-times.jp/news-nvidia-crypto-mining-settlement/"/>
-        <updated>2026-11-26T06:30:27.000Z</updated>
-        <summary type="html"><![CDATA[米半導体大手エヌビディアは、2018年に投資家が起こした集団訴訟で2億9000万ドル（約460億円）を支払う和解に合意しました。 原告側が2026年11月24日、連邦地裁に和解案の予備承認を申し立てました。同社とジェンセ […]
-投稿 エヌビディア、仮想通貨マイニング訴訟で460億円の和解へ は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>よきょい</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[HODL1、最大24億円の第三者割当へ　イーサリアム軸からAIインフラに]]></title>
-        <id>https://coinpost.jp/?p=749592</id>
-        <link href="https://coinpost.jp/?p=749592"/>
-        <updated>2026-11-26T06:30:23.000Z</updated>
-        <summary type="html"><![CDATA[HODL1が最大約24億円の第三者割当を発表。経営の軸をイーサリアム（ETH）取得からAIインフラ事業へ移し、SuperX Industriesと組んでGPUサーバー販売を2027年1月に始める計画。希薄化率は186％で、臨時総会の承認が条件。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ChatGPTで作ったサイトに「維持費」、2027年2月から追加料金も]]></title>
-        <id>https://crypto-times.jp/?p=173815</id>
-        <link href="https://crypto-times.jp/news-chatgpt-sites-hosting-fee/"/>
-        <updated>2026-11-26T06:29:32.000Z</updated>
-        <summary type="html"><![CDATA[OpenAIはChatGPTのサイト公開機能「Sites」のホスティングについて、2027年2月1日から課金を始める予定です。1月31日までは無料で、以降はPlus、Pro、Businessの各プランの月間利用枠を超えた […]
-投稿 ChatGPTで作ったサイトに「維持費」、2027年2月から追加料金も は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>よきょい</name>
         </author>
     </entry>
     <entry>

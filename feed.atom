@@ -2,10 +2,52 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://gucharlie.github.io/web3news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-05T22:25:31.945Z</updated>
+    <updated>2026-12-06T03:22:08.444Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://gucharlie.github.io/web3news/index.html"/>
     <link rel="self" href="https://gucharlie.github.io/web3news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン、暗号解読懸念で840万円台　来週のFOMC・CPIが焦点｜bitbankアナリスト寄稿]]></title>
+        <id>https://coinpost.jp/?p=750757</id>
+        <link href="https://coinpost.jp/?p=750757"/>
+        <updated>2026-12-06T02:30:52.000Z</updated>
+        <summary type="html"><![CDATA[bitbankアナリスト長谷川氏が今週のビットコイン相場を解説。暗号解読懸念を受けた急落でBTC円は840万円台まで下落し、実現価格の5万2500ドルも割り込んだ。来週は25bp利上げがほぼ織り込まれたFOMCとCPI発表を控えるなか、従来のレンジ下限だった5万5000ドルを回復できるかが反発の鍵となる。]]></summary>
+        <author>
+            <name>CoinPost編集部</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[週刊仮想通貨ニュース（12/4）｜暗号リスク・BTC成長局面分析・MTGOXのBTC移動のまとめ]]></title>
+        <id>https://coinpost.jp/?p=750693</id>
+        <link href="https://coinpost.jp/?p=750693"/>
+        <updated>2026-12-06T00:25:37.000Z</updated>
+        <summary type="html"><![CDATA[今週は、仮想通貨ビットコインのスーパーサイクル分析、イーロン・マスク氏によるAI暗号解読懸念への応答、米IT大手8社による耐量子暗号への早期移行支持に関する記事が関心を集めた。]]></summary>
+        <author>
+            <name>CoinPost編集部</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[BTCの量子対策の遅れをめぐり、アダム・バック氏とSolanaのtoly氏、ニック・カーター氏が応酬]]></title>
+        <id>https://crypto-times.jp/?p=174106</id>
+        <link href="https://crypto-times.jp/news-adam-back-toly-nic-carter-bitcoin-quantum-debate/"/>
+        <updated>2026-12-06T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[ビットコイン（BTC）の耐量子暗号への移行の進め方をめぐり、X上で業界の有力者が言い争っています。Blockstream（ブロックストリーム）のアダム・バックCEOと、ソラナ（Solana）共同創業者のアナトリー・ヤコベ […]
+投稿 BTCの量子対策の遅れをめぐり、アダム・バック氏とSolanaのtoly氏、ニック・カーター氏が応酬 は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>Crypto Times 編集部</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2009〜10年の古いBTC、3日以降に6,550BTCが移動｜Arkham「サトシとは別の初期マイナー」]]></title>
+        <id>https://crypto-times.jp/?p=174105</id>
+        <link href="https://crypto-times.jp/news-early-bitcoin-50btc-rewards-moved-arkham-1205/"/>
+        <updated>2026-12-05T22:30:00.000Z</updated>
+        <summary type="html"><![CDATA[2009年から2010年にかけて採掘された古いビットコイン（BTC）が、5日も相次いで動いています。オンチェーン分析のArkhamは5日、12月3日以降に動いた50BTCの採掘報酬は、今朝の1件を含めて131件（6,55 […]
+投稿 2009〜10年の古いBTC、3日以降に6,550BTCが移動｜Arkham「サトシとは別の初期マイナー」 は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>Crypto Times 編集部</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[トランプメディア、BTC担保融資でマージンコール｜2,500万ドルを送金して対応、ロイター報道]]></title>
         <id>https://crypto-times.jp/?p=174107</id>
@@ -1698,68 +1740,6 @@
         <updated>2026-12-01T16:11:01.000Z</updated>
         <summary type="html"><![CDATA[NVIDIAは1日、米ワシントンD.C.で開催中の開発者会議「GTC」に合わせ、SpaceXと共同設計した宇宙向けのAIコンピューティング基盤「Kyber Galaxy」などを発表しました。同じ日、ジェンスン・フアンCE […]
 投稿 NVIDIA、SpaceXと宇宙向けAI基盤。フアン氏は議会で証言、Hyperliquidの株先物は前日終値比4.7%高 は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2028年解禁予定の暗号資産現物ETF、NISA対象外へ＝報道]]></title>
-        <id>https://coinpost.jp/?p=750198</id>
-        <link href="https://coinpost.jp/?p=750198"/>
-        <updated>2026-12-01T12:50:31.000Z</updated>
-        <summary type="html"><![CDATA[政府・与党が2028年に解禁予定の暗号資産現物ETFをNISAの対象から外す方針だと報じられた。2027年度の税制改正大綱に盛り込む方針で、個人投資家は非課税枠を使えない見通しだ。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[現在のビットコインは買い場か、英銀仮想通貨アナリストが見解]]></title>
-        <id>https://coinpost.jp/?p=750117</id>
-        <link href="https://coinpost.jp/?p=750117"/>
-        <updated>2026-12-01T12:30:49.000Z</updated>
-        <summary type="html"><![CDATA[金融大手スタンダードチャータードでデジタル資産調査を統括するジェフ・ケンドリック氏が、ビットコインは今が買い場だと指摘した。2027年に入れば、現在の価格は絶好の買い場だったと分かるとの見方だ。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【12/1話題】アンソロピックが耐量子暗号の研究成果公開、フィンターテックの「デジタルアセット担保ローン」にXRP追加など（音声ニュース）]]></title>
-        <id>https://www.neweconomy.jp/?p=631214</id>
-        <link href="https://www.neweconomy.jp/posts/631214"/>
-        <updated>2026-12-01T12:02:13.000Z</updated>
-        <summary type="html"><![CDATA[Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]]]></summary>
-        <author>
-            <name>NewEconomyPodcast</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[預金保険未加入のステーブルコイン発行銀行が破綻した場合、米FDICトップが基金使用に反対]]></title>
-        <id>https://coinpost.jp/?p=750101</id>
-        <link href="https://coinpost.jp/?p=750101"/>
-        <updated>2026-12-01T12:00:02.000Z</updated>
-        <summary type="html"><![CDATA[米預金保険公社のヒル委員長は、ステーブルコインを発行する預金保険未加入の国法銀行が破綻した場合、預金保険基金を使うべきでないとの考えを示した。議会にはジーニアス法の技術的修正の検討を求めた。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[アンソロピック、格子暗号の論文を公表。BTCの署名は対象外]]></title>
-        <id>https://crypto-times.jp/?p=174028</id>
-        <link href="https://crypto-times.jp/news-anthropic-lattice-papers-btc-unaffected/"/>
-        <updated>2026-12-01T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[AI企業アンソロピックは12月1日8時（日本時間）、格子暗号に関する理論論文4本を公表しました。未公開のAIモデル「Claude」が見つけた量子アルゴリズムは、米国の耐量子暗号の標準規格「ML-KEM」と「ML-DSA」 […]
-投稿 アンソロピック、格子暗号の論文を公表。BTCの署名は対象外 は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[アンソロピック株 $ANT 、11月最終日は初の100ドル台で引け。週末のHyperliquidの読みを超える16%高]]></title>
-        <id>https://crypto-times.jp/?p=174030</id>
-        <link href="https://crypto-times.jp/news-anthropic-stock-above-100-hyperliquid/"/>
-        <updated>2026-12-01T10:56:50.000Z</updated>
-        <summary type="html"><![CDATA[AIモデル「Claude」を開発するアンソロピック（ナスダック：ANT）の株価が11月30日（米国時間）、前営業日比15.86%高の106.45ドル（約1万6,900円）で引けました。11月19日の上場以来、終値で100 […]
-投稿 アンソロピック株 $ANT 、11月最終日は初の100ドル台で引け。週末のHyperliquidの読みを超える16%高 は CRYPTO TIMES に最初に表示されました。]]></summary>
         <author>
             <name>Crypto Times 編集部</name>
         </author>

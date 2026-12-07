@@ -625,6 +625,96 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=750984",
+          "author": "Enzo",
+          "description": "オンチェーン分析企業グラスノードによると、含み損の状態にあるビットコインが5日時点で1200万BTCを超えた。同社は保有者の痛みが2019年以来の水準にあるとし、過去の弱気相場では含み損が過半を超えた局面で底が形成されてきたと指摘した。",
+          "link": "https://coinpost.jp/?p=750984",
+          "publishedOn": "2026-12-07T14:30:48.000Z",
+          "wordCount": 3283,
+          "title": "ビットコイン含み損1200万BTC超え、2019年以来の深刻さ＝グラスノード",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/06/bitcoin-down-but-not-that-bad.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/06/bitcoin-down-but-not-that-bad.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=750958",
+          "author": "幸田直子",
+          "description": "仮想通貨取引所CoinExの創業者ハイポ・ヤン氏が、ビットコインは2027年第3四半期に2万〜3万ドルで底打ちするとの見通しを発表した。エリオット波動と次回半減期を根拠に、買い場や6万ドルの上値抵抗線についても言及した。",
+          "link": "https://coinpost.jp/?p=750958",
+          "publishedOn": "2026-12-07T14:00:11.000Z",
+          "wordCount": 3308,
+          "title": "ビットコイン、2027年後半に2万〜3万ドルで底打ちか　CoinEX創業者が予測",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/08/bitcoin-market-1984524992.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/08/bitcoin-market-1984524992.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=750941",
+          "author": "Enzo",
+          "description": "ギャラクシー・リサーチによると、バイナンスが約34万BTC（約150億ドル相当）を公開鍵が露出していない8つのセグウィットアドレスへ移した。量子攻撃リスクにさらされたビットコインは今週3.7％減り、700万BTCを下回った。",
+          "link": "https://coinpost.jp/?p=750941",
+          "publishedOn": "2026-12-07T13:30:33.000Z",
+          "wordCount": 3218,
+          "title": "バイナンス、約34万ビットコインを新アドレスへ　量子リスク露出は週3.7％減",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=750929",
+          "author": "Enzo",
+          "description": "7年以上動かなかったビットコイン4万3079BTCが12月3日以降に移動した。カイロス・リサーチの追跡では取引所に入ったのは9.7％で、88％はラベルのないウォレットに残る。2009年12月のマイナーの動きと売り圧力の実態を整理する。",
+          "link": "https://coinpost.jp/?p=750929",
+          "publishedOn": "2026-12-07T13:00:46.000Z",
+          "wordCount": 3291,
+          "title": "休眠ビットコイン4万3079BTCが移動、取引所流入は1割未満",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/03/bitcoin-new-new-new-2026-march.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/03/bitcoin-new-new-new-2026-march.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=750968",
+          "author": "Enzo",
+          "description": "CertiKが耐量子暗号への移行状況を53プロジェクトで集計し、メインネット段階は11件だった。NEARは取引署名に、Stellarはスマートコントラクト内の検証にML-DSAを導入済みで、イーサリアムとソラナは試作、ビットコインは提案準備段階にある。署名移行の課題を整理する。",
+          "link": "https://coinpost.jp/?p=750968",
+          "publishedOn": "2026-12-07T06:30:43.000Z",
+          "wordCount": 3221,
+          "title": "耐量子暗号の移行、メインネット段階は53プロジェクト中11件　CertiK集計",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/01/quantum-threat-2026-jefferey.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/01/quantum-threat-2026-jefferey.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=750946",
+          "author": "A.Yamada",
+          "description": "仮想通貨取引所バイナンスは、量子コンピュータ対策としてコールドウォレットの新アドレスへの段階的移行など3つの施策を発表した。ユーザーの対応は不要としている。",
+          "link": "https://coinpost.jp/?p=750946",
+          "publishedOn": "2026-12-07T06:00:37.000Z",
+          "wordCount": 3227,
+          "title": "バイナンス、資産を公開鍵が露出していない新アドレスに段階的移行　量子対策発表",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/binance-announcement.jpeg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/binance-announcement.jpeg"
+        },
+        {
           "id": "https://coinpost.jp/?p=750937",
           "author": "Enzo",
           "description": "リミックスポイントは7日、ビットコインを10億円分追加購入したと発表した。取得量は127.50345531BTC、平均取得単価は784万2,925円。保有する仮想通貨は四半期ごとに時価評価し、評価損益を連結損益計算書に計上する。",
@@ -1373,171 +1463,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/04/iphone-mail-app-vul.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/04/iphone-mail-app-vul.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=750478",
-          "author": "Enzo",
-          "description": "ブラックロックが主要7チェーンの比較報告書を公開。直近12カ月の収益はハイパーリキッドが首位で、イーサリアムの約3.6倍だった。イーサリアムはトークン化RWAとステーブルコインの過半を握るが、採用がトークン価値に直結しないと指摘した。",
-          "link": "https://coinpost.jp/?p=750478",
-          "publishedOn": "2026-12-03T06:00:14.000Z",
-          "wordCount": 3209,
-          "title": "ハイパーリキッド、収益でイーサリアムの3.6倍　ブラックロック比較",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/hype-etf-hyperliquid.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/hype-etf-hyperliquid.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=750463",
-          "author": "菊谷ルイス",
-          "description": "野村総合研究所とデジタルアセットが2日、ブロックチェーン「カントン・ネットワーク」上のトークン化資産を日本の金融機関に提供するための基本合意書を結んだ。金融機関の参画支援や決済管理の新サービスも検討する。",
-          "link": "https://coinpost.jp/?p=750463",
-          "publishedOn": "2026-12-03T02:30:30.000Z",
-          "wordCount": 3194,
-          "title": "野村総研、日本金融機関向けにカントン上のトークン化資産提供で合意",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/nomura-canton.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/nomura-canton.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=750464",
-          "author": "菊谷ルイス",
-          "description": "米証券会社アルパカ（Alpaca）が、米金融取引業規制機構（FINRA）からトークン化株を含むデジタル資産証券の保管・清算の承認を得た。トークン化株と裏付けの原株を同じ枠組みで保管でき、取引先の運用・決済リスクを減らせるとしている。",
-          "link": "https://coinpost.jp/?p=750464",
-          "publishedOn": "2026-12-03T02:00:55.000Z",
-          "wordCount": 3204,
-          "title": "米証券会社アルパカ、FINRA承認でトークン化株の保管・清算が可能に　保管先集中の懸念も",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/alpaca-stock.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/alpaca-stock.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=750465",
-          "author": "菊谷ルイス",
-          "description": "仮想通貨ソラナのメインネットで、プログラムがハッシュ関数SHA-512を組み込み機能として直接呼び出せるようになった。開発企業のアンザが2日、改善提案SIMD-0512の有効化を発表した。",
-          "link": "https://coinpost.jp/?p=750465",
-          "publishedOn": "2026-12-03T00:40:56.000Z",
-          "wordCount": 3205,
-          "title": "ソラナ、ハッシュ関数SHA-512の組み込み機能を有効化　処理コストを低減可能に",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/06/solana-2.0-new-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/06/solana-2.0-new-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=750427",
-          "author": "菊谷ルイス",
-          "description": "NFTのBAYCを手がけるユガ・ラボ系のエイプチェーン（ApeCoin）でハッキングが発生し、約987万ドル相当のエイプコインがイーサリアム上から流出した。エイプコインは24時間で17.7％下落し、ユガ・ラボは攻撃者に報奨金を提示している。",
-          "link": "https://coinpost.jp/?p=750427",
-          "publishedOn": "2026-12-03T00:10:13.000Z",
-          "wordCount": 3199,
-          "title": "エイプチェーンでハッキング事件、15億円相当のApeCoinが流出",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/hack-warning-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/hack-warning-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=750454",
-          "author": "菊谷ルイス",
-          "description": "イーサリアム保有企業のビット・デジタルは、ナスダックから最低入札価格の不足を通知されたと発表した。2027年6月1日までの回復を求められており、未回復の場合は上場廃止となる可能性がある。",
-          "link": "https://coinpost.jp/?p=750454",
-          "publishedOn": "2026-12-02T23:48:41.000Z",
-          "wordCount": 3196,
-          "title": "ビット・デジタル、株価1ドル割れでナスダックから通知　2027年6月1日までに改善要求",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/03/nasdaq-sec-token.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/03/nasdaq-sec-token.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=750428",
-          "author": "菊谷ルイス",
-          "description": "アーカム・インテリジェンスによると、マウントゴックスでは2024年7月以降にビットコインの75.7％が移動し、まだ34,387.51BTCが残る。弁済期限は2027年10月31日に延長された。",
-          "link": "https://coinpost.jp/?p=750428",
-          "publishedOn": "2026-12-02T23:05:15.000Z",
-          "wordCount": 3204,
-          "title": "マウントゴックス、弁済のため約76％のビットコインを外部へ移動済み",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/07/bitstamp-bitcoin-gox.jpeg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/07/bitstamp-bitcoin-gox.jpeg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=750429",
-          "author": "菊谷ルイス",
-          "description": "米FRBが8日から9日に開くFOMCで、9月に続く2回目の利上げが見込まれている。セントルイス連銀の分析で物価上振れの88％が供給要因とされ、利上げ後に国債購入が再開されれば仮想通貨市場の流動性にも影響し得る。",
-          "link": "https://coinpost.jp/?p=750429",
-          "publishedOn": "2026-12-02T22:30:17.000Z",
-          "wordCount": 3283,
-          "title": "来週の米FOMC、利上げ後の国債購入再開が仮想通貨に追い風との見解も",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/09/bitcoin-rate-cut-effect.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/09/bitcoin-rate-cut-effect.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=750430",
-          "author": "菊谷ルイス",
-          "description": "仮想通貨データ分析企業クリプトクアントは1日、ビットコインの需要が11月21日の5万5200ドルへの下落後も回復していないと指摘した。実現価格の5万3000ドルを主要なサポートとし、需要が改善しなければ5万ドルへの下落もあり得るとした。",
-          "link": "https://coinpost.jp/?p=750430",
-          "publishedOn": "2026-12-02T21:40:19.000Z",
-          "wordCount": 3210,
-          "title": "ビットコイン需要回復せず、5万ドルへの下落も＝クリプトクアント",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=750431",
-          "author": "菊谷ルイス",
-          "description": "仮想通貨イーサリアムを保有する米ビットマインのトム・リー会長が米国時間1日、自社株6,944株を買い付けた。米証券取引委員会（SEC）への提出書類によると、保有株は計724,188株になり、自社株の購入は2025年7月以来となる。",
-          "link": "https://coinpost.jp/?p=750431",
-          "publishedOn": "2026-12-02T21:20:21.000Z",
-          "wordCount": 3209,
-          "title": "ビットマインのトム・リー会長、約16カ月ぶりに自社株買い　1600万円相当",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2019/05/tomlee2_0530.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2019/05/tomlee2_0530.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=750432",
-          "author": "菊谷ルイス",
-          "description": "米NSAは2日、国家安全保障システムの所有者・運用者・ベンダーに量子対策の暗号技術への移行加速を要請した。アンソロピックが1日に暗号解析の理論論文を公表し、コインベースなどはビットコインとイーサリアムに影響はないと説明した。",
-          "link": "https://coinpost.jp/?p=750432",
-          "publishedOn": "2026-12-02T20:55:24.000Z",
-          "wordCount": 3200,
-          "title": "米NSA、国家安全保障システムに量子対策への移行加速を促す",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/08/quantum-bitcoin-mine.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/08/quantum-bitcoin-mine.jpg"
         }
       ]
     },
@@ -1546,6 +1471,106 @@
       "feedUrl": "https://www.neweconomy.jp/categories/news/feed",
       "siteUrl": "https://www.neweconomy.jp",
       "articles": [
+        {
+          "id": "https://www.neweconomy.jp/?p=633115",
+          "author": "NewEconomyPodcast",
+          "description": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]",
+          "link": "https://www.neweconomy.jp/posts/633115",
+          "publishedOn": "2026-12-07T11:22:58.000Z",
+          "wordCount": 644,
+          "title": "【12/7話題】TISI・IIJらがブロックチェーン活用でデータセンターの再エネ利用証明を実証へ、米NSAがAI活用の暗号研究に規制検討かなど（音声ニュース）",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/07175607/411a496b63a805bdcefc7e053c0e818a.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=633109",
+          "author": "watanabeyousuke",
+          "description": "BTC保有量が約44,035BTCに ビットコイン（BTC）トレジャリー企業の米トゥエンティワン・キャピタル（Twenty One Capital）が、500万ドル（約8.04億円）相当のBTCを追加購入したことを12月 […]",
+          "link": "https://www.neweconomy.jp/posts/633109",
+          "publishedOn": "2026-12-07T08:13:38.000Z",
+          "wordCount": 658,
+          "title": "米トゥエンティワン・キャピタル、BTC追加購入で上場企業の保有量世界2位に",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/07171132/dcb696bf9fdde0e0b86124543bae8beb.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=633091",
+          "author": "OtsugaShinya",
+          "description": "SEC提出資料に保管事業者として記載、想定された関係は実現せず 暗号資産（仮想通貨）カストディ企業のアンカレッジ・デジタル（Anchorage Digital）が、米トランプ・メディア・アンド・テクノロジー・グループ（T […]",
+          "link": "https://www.neweconomy.jp/posts/633091",
+          "publishedOn": "2026-12-07T06:35:45.000Z",
+          "wordCount": 608,
+          "title": "アンカレッジ、トランプ・メディアのビットコイン保管を否定＝報道",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/07153343/4dbae9ac14261332ac0dacf803f45e06.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=633084",
+          "author": "OtsugaShinya",
+          "description": "両ファンドでステーキング報酬の取り込みを計画 米資産運用大手フィデリティ（Fidelity）が、暗号資産（仮想通貨）NEARおよびHYPEの現物ETF（上場投資信託）に関する登録届出書「フォームS-1」を、米証券取引委員 […]",
+          "link": "https://www.neweconomy.jp/posts/633084",
+          "publishedOn": "2026-12-07T06:10:31.000Z",
+          "wordCount": 634,
+          "title": "米フィデリティ、NEARとHYPEの現物ETFをSECに申請",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/07150715/e3d1d8c0a32ccca9ad156081c856a011.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=633077",
+          "author": "OtsugaShinya",
+          "description": "第1四半期に耐量子署名とアカウント移行に対応へ 米暗号資産（仮想通貨）取引所コインベース（Coinbase）が開発したイーサリアム（Ethereum）のレイヤー2ブロックチェーン「ベース（Base）」の耐量子暗号（ポスト […]",
+          "link": "https://www.neweconomy.jp/posts/633077",
+          "publishedOn": "2026-12-07T05:54:44.000Z",
+          "wordCount": 616,
+          "title": "コインベースの「Base」、2027年上期に基盤全体の耐量子化目指す",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/07145240/ba09ad5457eba821db1786e98584be0a.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=633069",
+          "author": "OtsugaShinya",
+          "description": "米金融機関に対する禁止命令の発効日を延期 米財務省傘下の金融犯罪取締ネットワーク（FinCEN）が、暗号資産（仮想通貨）取引所MEXCグローバル（MEXC Global）に関する送受金禁止措置の発効日を30日間延期すると […]",
+          "link": "https://www.neweconomy.jp/posts/633069",
+          "publishedOn": "2026-12-07T05:50:27.000Z",
+          "wordCount": 750,
+          "title": "米FinCEN、MEXCとの送受金禁止措置を30日延期、来年1/9発効へ",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/06/11163206/b6abab1083c4a3572e2ee256eee41e8c.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=633052",
+          "author": "OtsugaShinya",
+          "description": "ニューヨークでカストディやステーキングの提供を計画 暗号資産（仮想通貨）取引所オーケーエックス（OKX）の米国関連会社が、連邦信託銀行の設立認可を12月1日に米通貨監督庁（OCC）へ申請した。同庁が公開した申請資料で確認 […]",
+          "link": "https://www.neweconomy.jp/posts/633052",
+          "publishedOn": "2026-12-07T05:31:13.000Z",
+          "wordCount": 618,
+          "title": "OKX、米国で連邦信託銀行の設立認可を申請",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/07142854/482288bb8a49303f5a466ff1337b11c1.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=633040",
+          "author": "OtsugaShinya",
+          "description": "ラックごとの消費電力と再エネ由来電力を30分単位で照合 TISインテックグループのTISIが、インターネットイニシアティブ（IIJ）およびアップデーター（UPDATER）と連携し、データセンターでの再生可能エネルギー（再 […]",
+          "link": "https://www.neweconomy.jp/posts/633040",
+          "publishedOn": "2026-12-07T05:16:01.000Z",
+          "wordCount": 613,
+          "title": "TISI・IIJら、ブロックチェーン活用でデータセンターの再エネ利用証明を実証へ",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/07141330/78bdbd3b1d09ff0084cdbe124dcaa271.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=633031",
+          "author": "watanabeyousuke",
+          "description": "量子コンピューターを用いない攻撃にも安全性懸念 イーサリアム（Ethereum）を支援するイーサリアム財団（Ethereum Foundation）が、ゼロ知識証明などに用いられる楕円曲線「BN254」に関するセキュリテ […]",
+          "link": "https://www.neweconomy.jp/posts/633031",
+          "publishedOn": "2026-12-07T04:59:32.000Z",
+          "wordCount": 1517,
+          "title": "イーサリアム財団、暗号技術「BN254」の安全性に警告、トルネードキャッシュからの資金引き出し推奨",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/07135630/363b5e2156d1d119dd8d861eb8350d40.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=633020",
+          "author": "OtsugaShinya",
+          "description": "ドル建てステーブルコインの約67～75％が米国外で保有  国際決済銀行（BIS）が、ドル建てステーブルコインの米国外での需要が金融市場に与える影響を分析したレポートを12月3日に公表した。レポートの著者らは、こうした需要 […]",
+          "link": "https://www.neweconomy.jp/posts/633020",
+          "publishedOn": "2026-12-07T04:15:35.000Z",
+          "wordCount": 722,
+          "title": "BIS、米国外のステーブルコイン需要がドル高・米短期国債利回り低下の要因と分析",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/07141750/b6b12cd9907500f72376563c8714668f.jpg"
+        },
         {
           "id": "https://www.neweconomy.jp/?p=632977",
           "author": "watanabeyousuke",
@@ -1805,46 +1830,6 @@
           "wordCount": 628,
           "title": "カイア、2027年1月7日のパーミッションレス化に向け変更案公開",
           "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/03143309/e03b2bfdea77c781b6e460df9723f18d.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=632091",
-          "author": "OtsugaShinya",
-          "description": "基本合意書の署名未了が判明、筆頭株主の異動も生じず 東証スタンダード上場のホドルワン（HODL1）が、第三者割当による資金調達と、スーパーエックスインダストリーズ（SuperX Industries）との業務提携を中止す […]",
-          "link": "https://www.neweconomy.jp/posts/632091",
-          "publishedOn": "2026-12-03T06:04:01.000Z",
-          "wordCount": 621,
-          "title": "HODL1、最大約24億円の調達とSuperXとの業務提携を中止",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/03143307/1d1d2c02675e95e66881c467dafa57af.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=632087",
-          "author": "OtsugaShinya",
-          "description": "カイアとマイナウォレットが自治体向けの共同提案へ レイヤー1ブロックチェーン「カイア（Kaia）」を支援するカイアDLT財団（Kaia DLT Foundation）が、国内ウォレット事業者のマイナウォレットとの業務提携 […]",
-          "link": "https://www.neweconomy.jp/posts/632087",
-          "publishedOn": "2026-12-03T05:58:10.000Z",
-          "wordCount": 653,
-          "title": "カイアとマイナウォレット、自治体の給付金・地域通貨にステーブルコイン活用を検討",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/03143306/c0650e969e4b58db9d578928b9376b0f.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=632083",
-          "author": "OtsugaShinya",
-          "description": "Nyxが子どもの送迎連絡システムの安全性確保を支援 セキュリティとファイナンスを専門領域とする研究機関の一般社団法人ニックス・ファウンデーション（Nyx Foundation：以下、Nyx）が、富山県南砺市のモビリティ実 […]",
-          "link": "https://www.neweconomy.jp/posts/632083",
-          "publishedOn": "2026-12-03T05:41:55.000Z",
-          "wordCount": 636,
-          "title": "Nyx Foundation、南砺市の送迎実証に参画。LINE連絡システムの保守・監査を担当",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/03143310/6c3845f6e7cbfaf426d96ee800be08ed.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=632070",
-          "author": "OtsugaShinya",
-          "description": "ネットマーブルとカカオグループがゲーム決済基盤の構築へ 韓国のゲーム大手ネットマーブル（Netmarble）が、カカオグループとウォン建てステーブルコインを活用したゲーム決済エコシステムの構築に向けた覚書（MOU）を締結 […]",
-          "link": "https://www.neweconomy.jp/posts/632070",
-          "publishedOn": "2026-12-03T05:34:52.000Z",
-          "wordCount": 618,
-          "title": "ネットマーブルとカカオグループ、ウォン建てステーブルコインのゲーム決済で提携",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/03143310/03675f5156daa5b71cdc2d750bf34e30.jpg"
         }
       ]
     },
@@ -2371,6 +2356,156 @@
       "siteUrl": "https://crypto-times.jp/",
       "articles": [
         {
+          "id": "https://crypto-times.jp/?p=174128",
+          "author": "Crypto Times 編集部",
+          "description": "AI企業AnthropicのCEO、ダリオ・アモデイ氏は日本時間7日12時半ごろ、Xへの投稿で、Anthropicも米国のAI業界も、一方的にAI開発を一時停止すべきではないとの考えを示しました。一方で、中国も参加する、 […]\n投稿 Anthropic CEO「米国だけでAI開発を止めるべきでない」中国も入る停止なら賛成、株価は6%安 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-anthropic-amodei-global-pause-china-1207/",
+          "publishedOn": "2026-12-07T15:30:00.000Z",
+          "wordCount": 2734,
+          "title": "Anthropic CEO「米国だけでAI開発を止めるべきでない」中国も入る停止なら賛成、株価は6%安",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M98GCR7KV1EKB3E7WQ70SCMH.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174127",
+          "author": "Crypto Times 編集部",
+          "description": "テスラは日本時間7日21時ごろ、米証券取引委員会（SEC）に提出した書類（8-K）で、スペースXとの合併交渉を打ち切ったと開示しました。両社の特別委員会が、評価額などの条件で合意できなかったためです。テスラの特別委員会は […]\n投稿 テスラとスペースX、合併交渉を打ち切り｜評価額で折り合わず、テスラ株は11%安 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-tesla-spacex-merger-talks-end-1207/",
+          "publishedOn": "2026-12-07T15:13:34.000Z",
+          "wordCount": 2751,
+          "title": "テスラとスペースX、合併交渉を打ち切り｜評価額で折り合わず、テスラ株は11%安",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M98GCQCMKC6FV3TQQP6GXFHP.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174126",
+          "author": "Crypto Times 編集部",
+          "description": "米国株の23時間取引が日本時間7日11時に始まりました。初日の東京市場では新たな時間外取引でエヌビディア株が軟調に推移したことも重荷となり、日経平均は前週末比0.54％安の59,623.36円で続落。AI・半導体関連株が […]\n投稿 【今日のマクロ経済】米国株23時間取引が始動、金に逃避資金 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-macro-12-7/",
+          "publishedOn": "2026-12-07T12:58:04.000Z",
+          "wordCount": 2739,
+          "title": "【今日のマクロ経済】米国株23時間取引が始動、金に逃避資金",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M3RH4CXWYZGV2QZFR2CHVG2M.01M3RH4D81DR8V0HZ6XWHQ3F44.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174125",
+          "author": "Crypto Times 編集部",
+          "description": "キオクシアホールディングス（285A）の7〜9月期のAIデータセンター向け記憶装置（企業向けSSD）の売上は、前四半期から42.3%増えて約66億ドル（約1兆600億円）でした。台湾の調査会社トレンドフォース（Trend […]\n投稿 キオクシアのAI向け売上42%増｜マイクロンは66%増 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-kioxias-ai-related-revenue-rises-42/",
+          "publishedOn": "2026-12-07T10:32:09.000Z",
+          "wordCount": 2571,
+          "title": "キオクシアのAI向け売上42%増｜マイクロンは66%増",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M60692K5HXKWCBVB70H6DVYB.01M60692SDN1Z1YC8WC017T3N1.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174119",
+          "author": "よきょい",
+          "description": "12月7日、ビットコイン（BTC）の価格は759万円前後で推移しており、イーサリアム（ETH）は約23.6万円、ソラナ（SOL）は約9930円で取引されています。世界の暗号資産時価総額は286兆円で、ビットコインのドミナ […]\n投稿 【今日の仮想通貨】BTCガチホ勢にも損失確定の波、株式配当に100倍の差 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-crypto-today-20261207/",
+          "publishedOn": "2026-12-07T08:30:00.000Z",
+          "wordCount": 2674,
+          "title": "【今日の仮想通貨】BTCガチホ勢にも損失確定の波、株式配当に100倍の差",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M97B6BFRBSYGXZA908M8GP3R.01M97B6DDDEGS0CCQ2EEWGGAZ6.png-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174124",
+          "author": "Crypto Times 編集部",
+          "description": "ビットコイン（BTC）が反発しています。7日16時時点で4万8,118ドル（約773万円）と、5日22時台につけた安値4万833ドル（約656万円）から18%上がりました。イーサリアム（ETH）も同じ期間に1,243ドル […]\n投稿 ビットコイン、4.8万ドル台まで反発｜安値から18%高、ショート清算が上昇を後押し は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-bitcoin-rebounds-48k-short-squeeze-1207/",
+          "publishedOn": "2026-12-07T08:15:00.000Z",
+          "wordCount": 2721,
+          "title": "ビットコイン、4.8万ドル台まで反発｜安値から18%高、ショート清算が上昇を後押し",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M97NNQN084QB12ZX4CC06XQ3.01M97NNQWHQ3PEZ66DMHEJGT6P.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174120",
+          "author": "Crypto Times 編集部",
+          "description": "米国の株式取引所が、日本時間7日11時から1日23時間・週5日の取引を始めました。米東部時間の日曜21時に、ナスダックとNYSE Arca、Cboe EDGX、MEMX、24Xの5つの取引所が夜間の取引を一斉に始めていま […]\n投稿 米国株、23時間取引が始まる｜日本時間11時から翌10時まで売買可能に、国内はマネックスと松井が初日対応 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-us-stocks-23-hour-trading-starts-1207/",
+          "publishedOn": "2026-12-07T08:01:31.000Z",
+          "wordCount": 2769,
+          "title": "米国株、23時間取引が始まる｜日本時間11時から翌10時まで売買可能に、国内はマネックスと松井が初日対応",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M97NNA6QKYRG9P5CD9P7D49P.01M97NNABWDDKC4ECRDTYFPECN.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174122",
+          "author": "Crypto Times 編集部",
+          "description": "米エヌビディアは4日（米国時間）、10月25日までの四半期の報告書（Form 10-Q）を期限内に提出できないと米証券取引委員会（SEC）に届け出ました。財務報告にかかわる内部統制に「重大な欠陥」が見つかったためです。5 […]\n投稿 Nvidia(エヌビディア)、四半期報告書を期限内に出せず｜内部統制に「重大な欠陥」、延長期限は12月9日 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-nvidia-late-10q-material-weakness-dec9/",
+          "publishedOn": "2026-12-07T08:00:00.000Z",
+          "wordCount": 2720,
+          "title": "Nvidia(エヌビディア)、四半期報告書を期限内に出せず｜内部統制に「重大な欠陥」、延長期限は12月9日",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M97NNH701NQDQCZAKJEH90Z4.01M97NNHC20HJ1515DC8HX5B6D.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174123",
+          "author": "Crypto Times 編集部",
+          "description": "キオクシアホールディングス（285A）の株価は7日、東京証券取引所で一時、前週末比1,182円（12.1%）高の1万925円まで上がりました。4日の取引終了後に発表した、最大2兆2,000億円の自社株買いが好感されました […]\n投稿 キオクシア株、2.2兆円自社株買いで一時12%高｜終値は4%高、PTSの上げは保てず は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-kioxia-shares-jump-buyback-1207/",
+          "publishedOn": "2026-12-07T07:45:00.000Z",
+          "wordCount": 2716,
+          "title": "キオクシア株、2.2兆円自社株買いで一時12%高｜終値は4%高、PTSの上げは保てず",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M97NNM83KQH97KXQXANW6CBX.01M97NNMCZ7QHGX4P26PD506VC.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174121",
+          "author": "Crypto Times 編集部",
+          "description": "イーサリアム財団（EF）は6日、ゼロ知識証明で広く使われている楕円曲線「BN254」について、量子コンピューターを持たない攻撃者に対しても安全でないものとして扱うべきだと警告しました。BN254を使うプライバシー保護サー […]\n投稿 イーサリアム財団、BN254は量子なしでも安全でないと警告｜米NSAはAIの暗号研究に規制を検討、グーグルなど3社は研究を停止 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-ethereum-bn254-warning-nsa-ai-crypto-research/",
+          "publishedOn": "2026-12-07T07:28:18.000Z",
+          "wordCount": 2747,
+          "title": "イーサリアム財団、BN254は量子なしでも安全でないと警告｜米NSAはAIの暗号研究に規制を検討、グーグルなど3社は研究を停止",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M97NNDJKPW0PTP68VXD9JWQ4.01M97NNDQRHQ7N55ZSP9VYGCTA.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174118",
+          "author": "よきょい",
+          "description": "AI向け投資を急拡大する米巨大IT企業（ハイパースケーラー）の資金繰りに、債券市場の警戒が強まっています。オラクルの5年物CDS（債務不履行に備える保険料）は12月4日、384.87ベーシスポイントと過去最高を更新しまし […]\n投稿 AI投資は借金頼み？アマゾンが2兆円の転換社債発行 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-hyperscaler-ai-debt-boe-warning/",
+          "publishedOn": "2026-12-07T03:56:47.000Z",
+          "wordCount": 2562,
+          "title": "AI投資は借金頼み？アマゾンが2兆円の転換社債発行",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M97A9Z1WZA9T6H68T02JZF7E.01M97A9Z78N10H0D0Q3FSTZQF5.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174117",
+          "author": "よきょい",
+          "description": "日本銀行が12月17〜18日に開く金融政策決定会合で、政策金利を現在の1.25%程度から1.5%程度へ引き上げるかが最大の焦点となっています。 植田和男総裁は11月30日の名古屋での講演で、追加利上げについて「次回会合を […]\n投稿 日銀、今年3回目の利上げへ？1.5%なら31年ぶり高水準更新 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-boj-rate-hike-december/",
+          "publishedOn": "2026-12-07T03:51:39.000Z",
+          "wordCount": 2565,
+          "title": "日銀、今年3回目の利上げへ？1.5%なら31年ぶり高水準更新",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M979XQG4DFRZ23Z4PQ4R6KBJ.01M979XQWZT3YP2BMGS2M902J2.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174116",
+          "author": "よきょい",
+          "description": "米コインベースが開発するイーサリアムのレイヤー2（L2）「Base」は12月4日、量子コンピューター対策のロードマップを公表しました。2027年1〜3月期に耐量子署名への対応とアカウント移行を可能にし、同年上半期にはプロ […]\n投稿 イーサリアムL2も量子対策へ、Baseは2027年3月までに耐量子署名 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-base-quantum-roadmap-2027/",
+          "publishedOn": "2026-12-07T03:47:26.000Z",
+          "wordCount": 2563,
+          "title": "イーサリアムL2も量子対策へ、Baseは2027年3月までに耐量子署名",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M979SNSR2X3ZB9DCAH8RH4HN.01M979SQBZV908N1CP43ZJ9QFW.png-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174115",
+          "author": "よきょい",
+          "description": "ブロックチェーン基盤企業のエスプレッソ・システムズは12月4日、量子コンピューターに耐性を持つビットコイン送金の実験に成功したと発表しました。手法は「PQSB」と呼ばれ、ソフトフォーク（プロトコルの仕様変更）なしに現行ル […]\n投稿 量子に耐えるビットコイン送金が実験成功｜仕様変更不要 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-bitcoin-quantum-safe-transaction/",
+          "publishedOn": "2026-12-07T03:45:18.000Z",
+          "wordCount": 2563,
+          "title": "量子に耐えるビットコイン送金が実験成功｜仕様変更不要",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M979KAAR54ENWY8HY41H32EA.01M979KC34E1VFGXZ3BR4551HG.png-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174114",
+          "author": "よきょい",
+          "description": "オンチェーン分析企業グラスノードによると、12月5日にビットコインの長期保有者（保有期間約155日以上）が確定させた損失は約21億2000万ドル（約3400億円）に上りました。同日の推計実現損失（取得価格を下回ってコイン […]\n投稿 BTCガチホ勢も1日で約3400億円の損失確定｜痛みはどこまで？ は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-bitcoin-lth-realized-loss/",
+          "publishedOn": "2026-12-07T03:42:55.000Z",
+          "wordCount": 2563,
+          "title": "BTCガチホ勢も1日で約3400億円の損失確定｜痛みはどこまで？",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M979C4QH1HDPR3QF391G1H0T.01M979C6QGKYRRDHE2D1WGGF2P.png-1536w.webp"
+        },
+        {
           "id": "https://crypto-times.jp/?p=174113",
           "author": "よきょい",
           "description": "世界最大級の仮想通貨取引所バイナンスは12月5日、将来の量子コンピューターの脅威に備え、コールドウォレット（オフラインの保管用ウォレット）の資産を新しいアドレスへ移すと発表しました。 耐量子暗号の研究や移行ツールの支援に […]\n投稿 「量子アップグレード」詐欺に注意、バイナンスが資産移行を発表 は CRYPTO TIMES に最初に表示されました。",
@@ -2799,136 +2934,6 @@
           "wordCount": 2719,
           "title": "NVIDIA(エヌビディア)法務トップ、議会でフアン氏と食い違う証言｜今夜0時に上院公聴会",
           "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M8X8S30RPYG3TMX4N1RZCKPR.01M8X8S7BKZH7J405Y2QJBC3SA.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174069",
-          "author": "よきょい",
-          "description": "大手仮想通貨取引所バイナンスは12月2日、10月29日のハッキング後に凍結された資産の回収を始めたと発表しました。ステーブルコインUSD1の発行体BitGoから資金を受け取ったとしています。 オンチェーンデータでは、約2 […]\n投稿 1兆円流出のバイナンス、凍結資産の回収始まる｜まず45億円 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-binance-recovers-frozen-usd1/",
-          "publishedOn": "2026-12-03T03:21:29.000Z",
-          "wordCount": 2633,
-          "title": "1兆円流出のバイナンス、凍結資産の回収始まる｜まず45億円",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M8WYPH6EK4FDHG6SXCHP897Q.01M8WYPJ7TQX0S1HNFT3BTVG00.png-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174068",
-          "author": "よきょい",
-          "description": "ビットコインのマイニング収益の目安になるハッシュプライス（計算能力1PH/sで1日に得られる収益）が11月29日に25.93ドル（約4170円）となり、Luxorの集計で過去最安値を更新しました。 2024年8月以降で5 […]\n投稿 BTCマイニング収益が過去最安値、「低電力運転」で赤字回避か は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-bitcoin-hashprice-record-low/",
-          "publishedOn": "2026-12-03T03:19:58.000Z",
-          "wordCount": 2566,
-          "title": "BTCマイニング収益が過去最安値、「低電力運転」で赤字回避か",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M8WYJPYJBC7XH2KT9AWS0M4A.01M8WYJRN14M911VYPH1HND1GS.png-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174067",
-          "author": "よきょい",
-          "description": "中国の商務省と税関総署は11月30日、一部の脚式ロボットとその関連品目を輸出管理の対象にする公告（2026年第63号）を出しました。 12月29日から条件に当てはまるロボット本体に加えて、一体型関節、専用ソフトウェア、関 […]\n投稿 米中対立は半導体からロボットへ、中国が脚式ロボット輸出を管理 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-china-legged-robot-export-control/",
-          "publishedOn": "2026-12-03T03:17:16.000Z",
-          "wordCount": 2568,
-          "title": "米中対立は半導体からロボットへ、中国が脚式ロボット輸出を管理",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M8WYEYSEV2TCFW8X1A4HJZ7F.01M8WYF12V2VYZ94V213RWNB66.png-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174050",
-          "author": "Crypto Times 編集部",
-          "description": "AI（人工知能）関連株が持ち直す一方、ビットコインの戻りは鈍いままです。米国の現物ビットコインETF（上場投資信託）からは11月に約62億ドル（約1兆円）が純流出し、2024年1月の取引開始以来、月間で過去最大となりまし […]\n投稿 ビットコインを売ってAI株へ？現物ETFからは過去最大の62億ドル流出 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-blackrock-says-ai-buildout-is-competing-with-bitcoin-for-capital/",
-          "publishedOn": "2026-12-03T03:11:21.000Z",
-          "wordCount": 2573,
-          "title": "ビットコインを売ってAI株へ？現物ETFからは過去最大の62億ドル流出",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M2EXXAN312RNV82VN7MSBQ95.01M2EXXB8YWP3GT366JA8303WP.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174065",
-          "author": "よきょい",
-          "description": "米下院民主党のスティーブン・ホースフォード議員とジョシュ・ゴットハイマー議員は12月1日、仮想通貨の市場構造を定める「CLARITY法案」について、2027年の新議会で修正協議が再開される可能性があるとの見方を示しました […]\n投稿 CLARITY法案、2027年に再始動か｜民主党議員が修正協議に言及 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-clarity-act-democrats-new-congress/",
-          "publishedOn": "2026-12-03T02:55:09.000Z",
-          "wordCount": 2567,
-          "title": "CLARITY法案、2027年に再始動か｜民主党議員が修正協議に言及",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M8WX5V1H3VQX2KPQ6V5S5WEQ.01M8WX5WTVJRWJ9Q27C3CBE102.png-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174064",
-          "author": "よきょい",
-          "description": "政府・与党は、2028年に国内で解禁が予定されている仮想通貨ETF（上場投資信託）を、NISA（少額投資非課税制度）の対象から外す方向で調整しているとみられます。 価格変動が大きく投資リスクが高いことが理由とされ、12月 […]\n投稿 仮想通貨ETF、NISA対象外へ｜税率は株式並み20%に は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-crypto-etf-nisa-excluded/",
-          "publishedOn": "2026-12-03T02:53:55.000Z",
-          "wordCount": 2566,
-          "title": "仮想通貨ETF、NISA対象外へ｜税率は株式並み20%に",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M8WX3GJV45SA7CRNAAH334BY.01M8WX3HN3H0KPTSZP5TBWH50N.png-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174063",
-          "author": "よきょい",
-          "description": "任天堂は12月1日、9月30日を基準日とする1株あたり76円の中間配当の支払いを始めました。前年の中間配当42円から約81％増えた計算です。 同社が公開した第87期中間報告書によると、2026年4〜9月期の売上高は前年同 […]\n投稿 任天堂の中間配当76円、前年から81%増｜年間では減配予想 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-nintendo-interim-dividend-76yen/",
-          "publishedOn": "2026-12-03T02:46:26.000Z",
-          "wordCount": 2569,
-          "title": "任天堂の中間配当76円、前年から81%増｜年間では減配予想",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M8WWPC65GGV11GAQV7HZ71RT.01M8WWPD782CP5G0VWYN55DBPV.png-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174046",
-          "author": "Crypto Times 編集部",
-          "description": "米国の企業型確定拠出年金「401(k)」を通じたビットコイン投資が広がれば、1000億ドル（約16兆円）規模の新たな需要が生まれる可能性があります。ビットコインで老後資金を運用するサービスを手がける米ビットコインIRAの […]\n投稿 米国の企業年金、ビットコインに16兆円の潜在需要か｜規制緩和に期待 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-us-401k-bitcoin-access-could-bring-100-billion-in-demand/",
-          "publishedOn": "2026-12-03T02:35:18.000Z",
-          "wordCount": 2570,
-          "title": "米国の企業年金、ビットコインに16兆円の潜在需要か｜規制緩和に期待",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M61MCCC4NTY4ESFVD09PR08S.01M61MCCK8C8YK3K5EP4PG5CK9.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174062",
-          "author": "よきょい",
-          "description": "音楽配信大手のSpotifyは12月2日、利用者が1年間に聴いた音楽を振り返る「Spotify Wrapped（年間まとめ）」の2026年版を公開しました。対象は1月1日から11月15日までの再生履歴で、無料会員と有料会 […]\n投稿 Spotify年間まとめ、Mrs. GREEN APPLEが4年連続首位｜売上16%増 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-spotify-wrapped-2026/",
-          "publishedOn": "2026-12-03T02:28:15.000Z",
-          "wordCount": 2583,
-          "title": "Spotify年間まとめ、Mrs. GREEN APPLEが4年連続首位｜売上16%増",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M8WVD1ZS3T0X55SM1J55CGXX.01M8WVD3DYXG5FRZ3Q5S1YK4G7.png-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174061",
-          "author": "よきょい",
-          "description": "12月1日に96歳で死去したウォーレン・バフェット氏の資産は、フォーブスの推計で1575億ドル（約25兆3000億円）にのぼります。 同氏は遺言で資産の99％超を慈善信託に託し、3人の子どもが受託者となって全会一致で配分 […]\n投稿 バフェット氏25兆円寄付は実質相続か？遺産税がかからない理由 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-buffett-estate-tax-charitable-trust/",
-          "publishedOn": "2026-12-03T02:24:02.000Z",
-          "wordCount": 2567,
-          "title": "バフェット氏25兆円寄付は実質相続か？遺産税がかからない理由",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M8WVB0BRZX25855JHF6FJEFY.01M8WVB23R4JNN5PWQY0G3HDQZ.png-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174060",
-          "author": "よきょい",
-          "description": "米エヌビディアのジェンスン・フアンCEOが、米国時間12月3日午前10時（日本時間4日午前0時）から上院銀行委員会の公聴会で証言します。 公聴会の題名は「米国のAI優位を守る：輸出規制の監督」で証人はフアン氏1人です。同 […]\n投稿 エヌビディアCEO、ついに上院で公開証言｜日本時間4日0時から は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-nvidia-huang-senate-hearing/",
-          "publishedOn": "2026-12-03T02:11:49.000Z",
-          "wordCount": 2566,
-          "title": "エヌビディアCEO、ついに上院で公開証言｜日本時間4日0時から",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M8WT9ATC8RSJFN0N50YRJT2Y.01M8WT9CRKPHTQ3C95N8TKHNY5.png-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174058",
-          "author": "よきょい",
-          "description": "外国為替市場で円安・ドル高が進み、ドル円は米国時間12月2日に一時1ドル＝161円台半ばをつけました。日米当局が協調介入した7月末以来、約4カ月ぶりの円安水準です。 片山さつき財務相は2日、「いざとなったら断固たる措置を […]\n投稿 円161円台で片山財務相「断固たる措置」辞さず｜BTCは6万ドル割れ は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-bitcoin-60k-yen-161-1203/",
-          "publishedOn": "2026-12-03T02:07:59.000Z",
-          "wordCount": 2565,
-          "title": "円161円台で片山財務相「断固たる措置」辞さず｜BTCは6万ドル割れ",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M8WTCEXG2A15EH1817JTD1BF.01M8WTCGCB06AM4JMFZHV9MMHM.png-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174059",
-          "author": "よきょい",
-          "description": "12月2日の東京株式市場で日経平均株価は5日続伸し、前日比276円88銭（0.46％）高の6万0632円73銭で取引を終えました。 前場には一時1408円高の6万1764円47銭まで上昇し、取引時間中としては約2週間ぶり […]\n投稿 日経平均、一時1408円高も失速｜エヌビディア対中流出発言が重し は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-nikkei-5day-rally-semiconductor/",
-          "publishedOn": "2026-12-02T22:10:00.000Z",
-          "wordCount": 2565,
-          "title": "日経平均、一時1408円高も失速｜エヌビディア対中流出発言が重し",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M8WT9MVY132R951Y33QDABMR.01M8WT9PP7JBJAPW9QGSG011MM.png-1536w.webp"
         }
       ]
     }

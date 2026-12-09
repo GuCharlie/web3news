@@ -2,10 +2,274 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://gucharlie.github.io/web3news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-08T18:54:42.405Z</updated>
+    <updated>2026-12-09T03:59:22.682Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://gucharlie.github.io/web3news/index.html"/>
     <link rel="self" href="https://gucharlie.github.io/web3news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[米労働省、仮想通貨含む確定拠出年金の運用商品選定規則を最終決定]]></title>
+        <id>https://coinpost.jp/?p=751216</id>
+        <link href="https://coinpost.jp/?p=751216"/>
+        <updated>2026-12-09T03:30:13.000Z</updated>
+        <summary type="html"><![CDATA[米労働省は401k（確定拠出年金）の運用商品を選ぶ受託者向けに、選定時の考慮要素とセーフハーバーを定めた最終規則を発表した。同省は訴訟リスクが仮想通貨を含む代替資産の提供を妨げてきたと説明した。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米ブロードリッジ、初のS&P500企業として自社株トークン化を試験導入]]></title>
+        <id>https://coinpost.jp/?p=751218</id>
+        <link href="https://coinpost.jp/?p=751218"/>
+        <updated>2026-12-09T03:15:17.000Z</updated>
+        <summary type="html"><![CDATA[金融テック大手の米ブロードリッジが、米S&P500企業として初めて自社の普通株をトークン化した。試験運用として対象の従業員が保有株をトークン化でき、将来は登録株主全員に広げる計画だ。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[仮想通貨の市場構造法案、2027年に出し直しか｜民主党が両院掌握]]></title>
+        <id>https://crypto-times.jp/?p=174158</id>
+        <link href="https://crypto-times.jp/news-clarity-act-democratic-congress/"/>
+        <updated>2026-12-09T03:00:00.000Z</updated>
+        <summary type="html"><![CDATA[米仮想通貨市場構造法案「CLARITY法案」が、2027年1月に始まる民主党主導の議会で動くかが焦点です。擁護団体「Stand With Crypto」のメイソン・リノー事務局長は、インタビューで超党派の連携を広げる余地 […]
+投稿 仮想通貨の市場構造法案、2027年に出し直しか｜民主党が両院掌握 は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>よきょい</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[マイクロソフト、暗号解読AIの民間利用に法的制限を提言]]></title>
+        <id>https://www.neweconomy.jp/?p=633716</id>
+        <link href="https://www.neweconomy.jp/posts/633716"/>
+        <updated>2026-12-09T02:59:02.000Z</updated>
+        <summary type="html"><![CDATA[2027年上期のAI安全法制成立を米議会に要請 米マイクロソフト（Microsoft）が、暗号解読を目的とする人工知能（AI）の民間利用に法的制限を設けるよう提言した。同社のブラッド・スミス（Brad Smith）副会長 […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「戦時体制入り」、イーサリアム財団が耐量子・耐AIに全力注ぐと表明]]></title>
+        <id>https://coinpost.jp/?p=751206</id>
+        <link href="https://coinpost.jp/?p=751206"/>
+        <updated>2026-12-09T02:45:16.000Z</updated>
+        <summary type="html"><![CDATA[イーサリアム財団は耐量子・耐AI対策を最優先課題として全力を注ぐと発表した。まず2027年1～3月期に「ヘゴタ」アップグレードをメインネットで公開することを目指す。]]></summary>
+        <author>
+            <name>A.Yamada</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アンソロピック、「Claude」で暗号を破る新規・改良手法の開発禁止]]></title>
+        <id>https://www.neweconomy.jp/?p=633698</id>
+        <link href="https://www.neweconomy.jp/posts/633698"/>
+        <updated>2026-12-09T02:45:04.000Z</updated>
+        <summary type="html"><![CDATA[利用ポリシー改定、耐量子暗号への攻撃研究も対象に 米アンソロピック（Anthropic）提供のAIアシスタント「クロード（Claude）」において、広く使われている暗号を破る新規・改良手法の開発への利用を禁止すると、同社 […]]]></summary>
+        <author>
+            <name>OtsugaShinya</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[決済向けL1「テンポ」、耐量子化へ28社連合　コインベースなど参加]]></title>
+        <id>https://coinpost.jp/?p=751237</id>
+        <link href="https://coinpost.jp/?p=751237"/>
+        <updated>2026-12-09T02:30:40.000Z</updated>
+        <summary type="html"><![CDATA[ストライプが出資するブロックチェーンのテンポが、耐量子暗号への移行を進める28社連合を発足。コインベースやFireblocksが参加し、ウォレットやブリッジなどステーブルコイン決済の周辺インフラも2027年第1四半期までに移す。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[S&Pダウ・ジョーンズとカルシ、予測市場の価格でバスケ指数を発表]]></title>
+        <id>https://coinpost.jp/?p=751219</id>
+        <link href="https://coinpost.jp/?p=751219"/>
+        <updated>2026-12-09T02:00:19.000Z</updated>
+        <summary type="html"><![CDATA[S&Pダウ・ジョーンズ・インデックスとカルシが8日、カルシの予測市場契約の価格を基に「プロバスケットボール30チームの成績への期待」を示す指数を発表した。期待からの乖離を測る指数で、カルシはヘッジやリスク管理で高い価値を持つとしている。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIが買い物する時代へ？ブラックフライデーで小売の55%が経験]]></title>
+        <id>https://crypto-times.jp/?p=174157</id>
+        <link href="https://crypto-times.jp/news-agentic-commerce-black-friday/"/>
+        <updated>2026-12-09T01:00:00.000Z</updated>
+        <summary type="html"><![CDATA[AIが利用者に代わって買い物をする「エージェンティック・コマース」が、米国のブラックフライデーで試されました。 不正検知大手アサーティファイは顧客の小売業者の55%でAI経由の取引を確認したと発表。ただし全購入に占める割 […]
+投稿 AIが買い物する時代へ？ブラックフライデーで小売の55%が経験 は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>よきょい</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[クラリティ法案（CLARITY法案）とは？成立で変わることと最新状況]]></title>
+        <id>https://crypto-times.jp/?p=174150</id>
+        <link href="https://crypto-times.jp/clarity-act/"/>
+        <updated>2026-12-09T01:00:00.000Z</updated>
+        <summary type="html"><![CDATA[最終更新日：2026年12月9日 クラリティ法案は、米国で仮想通貨のルールを決める法案として注目されてきました。ただ、そもそも何を決める法案なのか、9月の上院の採決で止まった後どうなったのかは分かりにくくなっています。こ […]
+投稿 クラリティ法案（CLARITY法案）とは？成立で変わることと最新状況 は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>Crypto Times 編集部</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アンソロピック、暗号解読でのクロード利用を禁止　AIの数学能力発展を受け]]></title>
+        <id>https://coinpost.jp/?p=751205</id>
+        <link href="https://coinpost.jp/?p=751205"/>
+        <updated>2026-12-09T00:45:56.000Z</updated>
+        <summary type="html"><![CDATA[AI企業アンソロピックは、Claudeの利用規約を改定し、暗号解読に対する保護を強化したことを発表。広く使用されている暗号技術を破るための方法が開発されるのを防ぐ。]]></summary>
+        <author>
+            <name>K.Kobayashi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[チェーンリンクがAI・量子リスクへの対応を加速、2027年の対策導入を計画]]></title>
+        <id>https://coinpost.jp/?p=751194</id>
+        <link href="https://coinpost.jp/?p=751194"/>
+        <updated>2026-12-09T00:30:43.000Z</updated>
+        <summary type="html"><![CDATA[チェーンリンクは、耐量子暗号の実装に向けて準備を進めていることを発表。AI活用の暗号解読や量子の将来的な脅威に対応し、DeFiのセキュリティを強化すると説明した。]]></summary>
+        <author>
+            <name>K.Kobayashi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[マイクロソフト「AI安全対策は待てない」　暗号解読AIの民間利用制限を提言]]></title>
+        <id>https://coinpost.jp/?p=751209</id>
+        <link href="https://coinpost.jp/?p=751209"/>
+        <updated>2026-12-09T00:24:57.000Z</updated>
+        <summary type="html"><![CDATA[マイクロソフトのスミス社長が8日、AI安全規制に向けた5つの提言を公表した。暗号を破るAIの民間利用禁止やFATF型の本人確認（KYC）導入を求め、耐量子暗号もAIに破られうると警告。ビットコインなど仮想通貨を支える暗号技術にも関わる。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米上場ゲームストップ、第3四半期にビットコインを売却　約130億円の損失]]></title>
+        <id>https://coinpost.jp/?p=751198</id>
+        <link href="https://coinpost.jp/?p=751198"/>
+        <updated>2026-12-09T00:05:04.000Z</updated>
+        <summary type="html"><![CDATA[米ゲーム小売大手ゲームストップが四半期報告書で、2026年度第3四半期に約3,858BTCのビットコインを3億2,870万ドル（528億円）で売却し、保有を解消したことが明らかになった。1BTCあたり約2万900ドルの損失が生じた計算だ。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[テザー、Ethenaに戦略出資へ｜EthenaはBTC・ETH・金を担保にUSDTを貸す新事業を2027年1〜3月に開始]]></title>
+        <id>https://crypto-times.jp/?p=174166</id>
+        <link href="https://crypto-times.jp/news-tether-invests-ethena-usdte-1209/"/>
+        <updated>2026-12-08T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[合成ドル「USDe」を発行するEthena Labsは日本時間8日夜、ステーブルコイン最大手のテザーから戦略的な出資を受けると発表しました。出資額は明らかにしていません。あわせて、2027年1〜3月にBTC、ETH、金な […]
+投稿 テザー、Ethenaに戦略出資へ｜EthenaはBTC・ETH・金を担保にUSDTを貸す新事業を2027年1〜3月に開始 は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>Crypto Times 編集部</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[共働き子2人で最大28万円給付へ、減税財源に「介入資金の運用益」]]></title>
+        <id>https://crypto-times.jp/?p=174156</id>
+        <link href="https://crypto-times.jp/news-japan-food-tax-cut-forex-surplus/"/>
+        <updated>2026-12-08T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[高市早苗首相は12月7日の参院特別委員会で、所得連動型の現金給付「就業者負担軽減支援金」を2029年度以降、1人あたり最大年10万円程度とする方向を示しました。子ども1人につき年4万円程度を加え、共働きで子ども2人の世帯 […]
+投稿 共働き子2人で最大28万円給付へ、減税財源に「介入資金の運用益」 は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>よきょい</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[BitTorrent開発者コーエン氏、ビットコインの耐量子署名を約4割小さくする設計を公開。SHRINCS草案の5,777バイトを3,429バイトに]]></title>
+        <id>https://crypto-times.jp/?p=174151</id>
+        <link href="https://crypto-times.jp/news-bram-cohen-pq-signature-41pct-1208/"/>
+        <updated>2026-12-08T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[P2Pファイル共有ソフト「BitTorrent」の開発者で、ブロックチェーン「Chia」を立ち上げたブラム・コーエン氏は日本時間7日朝、ハッシュ関数だけを使う耐量子署名を小さくする新しい設計を、論文と分析コードの形でGi […]
+投稿 BitTorrent開発者コーエン氏、ビットコインの耐量子署名を約4割小さくする設計を公開。SHRINCS草案の5,777バイトを3,429バイトに は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>Crypto Times 編集部</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ジーキャッシュ保有者、耐量子対策の3案に99%超が賛成｜ソラナも「期限を前倒し」とAnza CEO]]></title>
+        <id>https://crypto-times.jp/?p=174165</id>
+        <link href="https://crypto-times.jp/news-zcash-pq-poll-solana-anza-1209/"/>
+        <updated>2026-12-08T22:30:00.000Z</updated>
+        <summary type="html"><![CDATA[ジーキャッシュ（ZEC）の保有者による投票で、量子コンピューターなど将来の暗号のリスクに備える3つの案が、いずれも99%を超える賛成を集めました。投票は米国東部時間8日午前8時（日本時間8日22時）に締め切られ、約163 […]
+投稿 ジーキャッシュ保有者、耐量子対策の3案に99%超が賛成｜ソラナも「期限を前倒し」とAnza CEO は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>Crypto Times 編集部</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン保有者の含み損が過去最大の1,770億ドルに｜平均的な保有者は2023年以来の含み損、Glassnode]]></title>
+        <id>https://crypto-times.jp/?p=174164</id>
+        <link href="https://crypto-times.jp/news-bitcoin-holders-record-unrealized-loss-glassnode-1209/"/>
+        <updated>2026-12-08T22:00:00.000Z</updated>
+        <summary type="html"><![CDATA[ビットコイン（BTC）の保有者全体の含み損が、ドル建てで過去最大になりました。分析会社のGlassnodeは日本時間8日、保有者全体の含み損益が5日（土曜日）時点で1,770億ドル（約28.5兆円）の含み損だったと発表し […]
+投稿 ビットコイン保有者の含み損が過去最大の1,770億ドルに｜平均的な保有者は2023年以来の含み損、Glassnode は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>Crypto Times 編集部</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[西武の会員286万人分が漏えい、PASMO番号も｜不正アクセスで]]></title>
+        <id>https://crypto-times.jp/?p=174160</id>
+        <link href="https://crypto-times.jp/news-seibu-member-data-leak/"/>
+        <updated>2026-12-08T22:00:00.000Z</updated>
+        <summary type="html"><![CDATA[西武ホールディングスと西武・プリンスホテルズワールドワイドは12月7日、グループの会員サービス「SEIBU PRINCE CLUB」の会員情報約286万人分が、第三者の不正アクセスで外部に漏えいしたと発表しました。 漏え […]
+投稿 西武の会員286万人分が漏えい、PASMO番号も｜不正アクセスで は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>よきょい</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン現物ETF、2.1億ドルの純流入｜フィデリティのFBTCに3.4億ドル、IBITからは流出]]></title>
+        <id>https://crypto-times.jp/?p=174152</id>
+        <link href="https://crypto-times.jp/news-bitcoin-etf-inflow-fidelity-1207/"/>
+        <updated>2026-12-08T22:00:00.000Z</updated>
+        <summary type="html"><![CDATA[米国のビットコイン現物ETFは米国時間7日、全体で2億1,388万ドル（約343億円）の純流入となりました。SoSoValueのデータによると、フィデリティの「FBTC」に3億4,038万ドル（約547億円）が入り、ブラ […]
+投稿 ビットコイン現物ETF、2.1億ドルの純流入｜フィデリティのFBTCに3.4億ドル、IBITからは流出 は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>Crypto Times 編集部</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米労働省、401(k)で仮想通貨など代替資産を選びやすくする最終規則｜SECも証券会社の仮想通貨保管ルール案]]></title>
+        <id>https://crypto-times.jp/?p=174163</id>
+        <link href="https://crypto-times.jp/news-dol-401k-final-rule-sec-broker-dealer-crypto-1209/"/>
+        <updated>2026-12-08T21:30:00.000Z</updated>
+        <summary type="html"><![CDATA[米労働省は米国時間8日、401(k)などの確定拠出年金で、運用の選択肢を選ぶ受託者（プランの運営責任者）向けの最終規則を公表しました。仮想通貨を含む「代替資産」を選択肢に加えるときの判断の手順を示し、手順を守った受託者が […]
+投稿 米労働省、401(k)で仮想通貨など代替資産を選びやすくする最終規則｜SECも証券会社の仮想通貨保管ルール案 は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>Crypto Times 編集部</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[消費税減税で「悪い金利高」も？円安170円・長期金利4%のリスク]]></title>
+        <id>https://crypto-times.jp/?p=174167</id>
+        <link href="https://crypto-times.jp/news-consumption-tax-cut-yen-jgb/"/>
+        <updated>2026-12-08T20:51:45.000Z</updated>
+        <summary type="html"><![CDATA[食料品の消費税率を2年間1%に下げる消費税減税関連法案は、参院での採決が僅差の攻防となっています。公明党と国民民主党が反対する方向を示し、与党は日本保守党や無所属議員への働きかけを強めています。自民党の萩生田光一幹事長代 […]
+投稿 消費税減税で「悪い金利高」も？円安170円・長期金利4%のリスク は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>よきょい</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[日経平均、1000円超安から切り返し6万円回復｜次は日米中銀会合]]></title>
+        <id>https://crypto-times.jp/?p=174155</id>
+        <link href="https://crypto-times.jp/news-nikkei-60000-rebound-1208/"/>
+        <updated>2026-12-08T19:53:50.000Z</updated>
+        <summary type="html"><![CDATA[8日の東京株式市場で日経平均株価は3営業日ぶりに反発し、終値は前日比388円97銭（0.65%）高の6万0012円33銭でした。終値での6万円台回復は3営業日ぶりです。朝方は一時1014円66銭安の5万8608円70銭ま […]
+投稿 日経平均、1000円超安から切り返し6万円回復｜次は日米中銀会合 は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>よきょい</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【速報】Anthropic、Claudeで暗号を破る手法の開発を禁止｜耐量子暗号も対象、Microsoftも「暗号を破るAI」に法規制を要求]]></title>
+        <id>https://crypto-times.jp/?p=174154</id>
+        <link href="https://crypto-times.jp/news-anthropic-bans-claude-cryptographic-attacks-1209/"/>
+        <updated>2026-12-08T19:30:19.000Z</updated>
+        <summary type="html"><![CDATA[AI企業のAnthropicは米国時間8日、AIモデル「Claude」の利用規約（Usage Policy）を改め、広く使われている暗号を破る新しい手法や改良した手法をClaudeで開発することを禁止しました。暗号の安全 […]
+投稿 【速報】Anthropic、Claudeで暗号を破る手法の開発を禁止｜耐量子暗号も対象、Microsoftも「暗号を破るAI」に法規制を要求 は CRYPTO TIMES に最初に表示されました。]]></summary>
+        <author>
+            <name>Crypto Times 編集部</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[DAT企業の対応割れる　ストラテジーら買い増し、エンペリー全量売却＝アナリスト]]></title>
         <id>https://coinpost.jp/?p=751162</id>
@@ -1364,247 +1628,6 @@
         <summary type="html"><![CDATA[仮想通貨ビットコイン（BTC）が続落し、日本時間5日未明に2024年8月以来となる5万ドル割れとなり、一時4万7856ドルまで下落した。恐怖・強欲指数は日中に過去最低の4まで下がった。]]></summary>
         <author>
             <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ハイパーリキッド、量子コンピュータ対策を最優先に]]></title>
-        <id>https://coinpost.jp/?p=750796</id>
-        <link href="https://coinpost.jp/?p=750796"/>
-        <updated>2026-12-04T14:00:20.000Z</updated>
-        <summary type="html"><![CDATA[ハイパーリキッドが4日、量子コンピュータでも破られにくい耐量子暗号への移行を最優先課題とすると発表した。ユーザーの対応は不要で、技術提案は2027年第1四半期に公表される見通しだ。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米11月雇用統計、雇用者数6,000人減で予想下回る｜失業率は4.0%に低下、BTCは小幅高]]></title>
-        <id>https://crypto-times.jp/?p=174098</id>
-        <link href="https://crypto-times.jp/news-us-november-jobs-report-payrolls-decline-bitcoin/"/>
-        <updated>2026-12-04T14:00:10.000Z</updated>
-        <summary type="html"><![CDATA[米労働省労働統計局（BLS）は日本時間4日22時30分、11月の雇用統計を発表しました。非農業部門雇用者数は前月から6,000人減り、約9万人増を見込んでいた市場予想を大きく下回りました。一方で失業率は4.0%と、前月の […]
-投稿 米11月雇用統計、雇用者数6,000人減で予想下回る｜失業率は4.0%に低下、BTCは小幅高 は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットコイン急落、CZ氏やセイラー氏ら業界幹部が量子懸念に反論]]></title>
-        <id>https://coinpost.jp/?p=750728</id>
-        <link href="https://coinpost.jp/?p=750728"/>
-        <updated>2026-12-04T13:30:54.000Z</updated>
-        <summary type="html"><![CDATA[NSAなど米政府3機関の暗号技術への警告を受け、ビットコインが一時5万1,000ドル付近まで急落した。CZ氏、セイラー氏、アダム・バック氏ら業界幹部は事実誤認で市場が過剰に反応していると反論した。]]></summary>
-        <author>
-            <name>幸田直子</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットコイン保有者の実現損失、1日約6400億円で過去最大に＝グラスノード]]></title>
-        <id>https://coinpost.jp/?p=750776</id>
-        <link href="https://coinpost.jp/?p=750776"/>
-        <updated>2026-12-04T13:00:56.000Z</updated>
-        <summary type="html"><![CDATA[ビットコイン（BTC）保有者が3日に確定させた実現損失が約40億ドルに達し、1日として過去最大となった。グラスノードによると、損失のほぼすべてが過去2年間に取得されたコインから生じた。耐量子暗号への移行を促す米当局の警告を受け、相場は約2年4ヶ月ぶりの安値に沈んだ。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【12/4話題】JPYCの償還上限1回100万円に、米テック大手の耐量子暗号移行要請の懸念でBTC価格急落、主要チェーンも対応方針公表など（音声ニュース）]]></title>
-        <id>https://www.neweconomy.jp/?p=632705</id>
-        <link href="https://www.neweconomy.jp/posts/632705"/>
-        <updated>2026-12-04T13:00:29.000Z</updated>
-        <summary type="html"><![CDATA[Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]]]></summary>
-        <author>
-            <name>NewEconomyPodcast</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[仮想通貨採掘・AIデータセンターに電力費用の全額負担、米許認可改革法が成立]]></title>
-        <id>https://coinpost.jp/?p=750656</id>
-        <link href="https://coinpost.jp/?p=750656"/>
-        <updated>2026-12-04T12:00:51.000Z</updated>
-        <summary type="html"><![CDATA[ホワイトハウスは、米国の許認可改革法が成立したと発表した。仮想通貨採掘業者やAIデータセンターに、電力サービスと専用インフラの費用の全額負担を求め、電力会社が他の顧客へ転嫁することを禁じる。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2009〜10年に採掘されたBTC、16年ぶりに3,400BTCが移動｜公開鍵が見える古い形式から新アドレスへ]]></title>
-        <id>https://crypto-times.jp/?p=174093</id>
-        <link href="https://crypto-times.jp/news-dormant-miner-3400-btc-moved-1204/"/>
-        <updated>2026-12-04T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[2009年12月から2010年6月にかけて採掘されたビットコイン（BTC）が、約16年ぶりに新しいアドレスへ移されました。ブロックチェーン分析のArkhamによると、3日から4日にかけて採掘報酬の50BTCずつが68回に […]
-投稿 2009〜10年に採掘されたBTC、16年ぶりに3,400BTCが移動｜公開鍵が見える古い形式から新アドレスへ は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hyperliquid、耐量子暗号への移行を「最優先」と表明｜技術提案は2027年1〜3月、利用者の対応は不要]]></title>
-        <id>https://crypto-times.jp/?p=174094</id>
-        <link href="https://crypto-times.jp/news-hyperliquid-post-quantum-top-priority/"/>
-        <updated>2026-12-04T10:30:00.000Z</updated>
-        <summary type="html"><![CDATA[分散型取引所（DEX）のHyperliquidは4日16時45分ごろ、公式Xで耐量子暗号への移行を進めると発表し、これを「最優先事項」と位置づけました。2027年1〜3月に技術的な提案をまとめ、その後テストネット、メイン […]
-投稿 Hyperliquid、耐量子暗号への移行を「最優先」と表明｜技術提案は2027年1〜3月、利用者の対応は不要 は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[楽天証券、情報漏えいで補償検討｜顧客データの管理不備認める]]></title>
-        <id>https://crypto-times.jp/?p=174096</id>
-        <link href="https://crypto-times.jp/news-rakuten-securities-considers-compensation-following-data-breach/"/>
-        <updated>2026-12-04T10:07:28.000Z</updated>
-        <summary type="html"><![CDATA[楽天証券は12月4日、顧客情報の漏えい問題に関して、同事案によって預り資産に被害が生じた場合、個別の事情に応じて補償を検討すると発表しました。第1報・第2報にはなかった補償への言及で、同時に実際の顧客情報を試験に使う際の […]
-投稿 楽天証券、情報漏えいで補償検討｜顧客データの管理不備認める は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【速報】ビットコイン一時5.01万ドル(806万円)、安値を再び更新｜損失確定は過去最大の40億ドル、今夜は米雇用統計]]></title>
-        <id>https://crypto-times.jp/?p=174092</id>
-        <link href="https://crypto-times.jp/news-bitcoin-new-low-record-realized-loss-1204/"/>
-        <updated>2026-12-04T10:03:07.000Z</updated>
-        <summary type="html"><![CDATA[ビットコイン（BTC）は4日夕方に一段安となり、CoinGeckoのデータで一時5万91ドル（約806万円）まで下げました。3日夜につけた安値を下回り、約2年ぶりの安値を再び更新しています。日本時間18時30分時点では5 […]
-投稿 【速報】ビットコイン一時5.01万ドル(806万円)、安値を再び更新｜損失確定は過去最大の40億ドル、今夜は米雇用統計 は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AIと暗号資産の最前線でゼロイチに挑む　インターンから社員になった18歳]]></title>
-        <id>https://coinpost.jp/?p=746637</id>
-        <link href="https://coinpost.jp/?p=746637"/>
-        <updated>2026-12-04T09:39:36.000Z</updated>
-        <summary type="html"><![CDATA[CoinPost新規事業開発部でAI情報プラットフォーム「CoinPost Terminal」を担う黒木俊弥氏にインタビュー。ゼロイチの現場、AIが前提の働き方、年齢で判断しない組織、向いている人まで聞いた。]]></summary>
-        <author>
-            <name>CoinPost編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[スタークネット、量子耐性の独自L1を発表しSTRKが一時7割高｜テストネットは45日後]]></title>
-        <id>https://crypto-times.jp/?p=174084</id>
-        <link href="https://crypto-times.jp/news-starknet-post-quantum-l1-strk-surge/"/>
-        <updated>2026-12-04T09:00:00.000Z</updated>
-        <summary type="html"><![CDATA[イーサリアムのレイヤー2（L2）「スタークネット（Starknet）」を開発するスタークウェアは日本時間4日1時41分、量子コンピューターやAIによる攻撃に耐えることを目指した独自のレイヤー1（L1）「Starknet  […]
-投稿 スタークネット、量子耐性の独自L1を発表しSTRKが一時7割高｜テストネットは45日後 は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットコインの暗号解読めぐり400億円の賭け提案、8社のPQC移行支持を受け]]></title>
-        <id>https://coinpost.jp/?p=750688</id>
-        <link href="https://coinpost.jp/?p=750688"/>
-        <updated>2026-12-04T08:30:27.000Z</updated>
-        <summary type="html"><![CDATA[米国のあるエンジニアが、米テック大手8社に2億5,000万ドルの賭けを提案した。現時点で仮想通貨ビットコインなどに使われている暗号を突破することはできないと主張している。]]></summary>
-        <author>
-            <name>A.Yamada</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[BTCの「弱点」を補う仮想通貨とは？米投資会社が買い増す理由]]></title>
-        <id>https://crypto-times.jp/?p=174091</id>
-        <link href="https://crypto-times.jp/news-is-zcash-what-bitcoin-originally-set-out-to-be/"/>
-        <updated>2026-12-04T08:26:51.000Z</updated>
-        <summary type="html"><![CDATA[量子コンピューターへの不安からビットコイン（BTC）が売られるなか、匿名性の高い仮想通貨ジーキャッシュ（ZEC）が急騰しています。日本時間4日16時40分時点の価格は約902ドルで、24時間で約26%上げました。 そのZ […]
-投稿 BTCの「弱点」を補う仮想通貨とは？米投資会社が買い増す理由 は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米SEC委員長、トークン化株式の取引容認は「最初の一歩」]]></title>
-        <id>https://coinpost.jp/?p=750659</id>
-        <link href="https://coinpost.jp/?p=750659"/>
-        <updated>2026-12-04T08:00:47.000Z</updated>
-        <summary type="html"><![CDATA[米証券取引委員会のアトキンス委員長は、トークン化証券に関するイノベーション免除は「最初の一歩」と説明。正式な規則制定をSEC職員が迅速に検討することに期待を示した。]]></summary>
-        <author>
-            <name>A.Yamada</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[キオクシア、最大2.2兆円の自社株買い枠を設定｜発行済株式の25%、米国上場も準備しPTSで1割高]]></title>
-        <id>https://crypto-times.jp/?p=174089</id>
-        <link href="https://crypto-times.jp/news-kioxia-buyback-2-2-trillion-us-listing/"/>
-        <updated>2026-12-04T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[NAND型フラッシュメモリ大手のキオクシアホールディングス（285A）は4日15時30分、最大2兆2,000億円、4億株を上限とする自社株買いの枠を設定したと発表しました。株数の上限は、自己株式を除く発行済株式の25.0 […]
-投稿 キオクシア、最大2.2兆円の自社株買い枠を設定｜発行済株式の25%、米国上場も準備しPTSで1割高 は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[コインベースCEO、耐量子対策で社内に「コードレッド」宣言｜保有BTCの大半は公開鍵が隠れたアドレスに]]></title>
-        <id>https://crypto-times.jp/?p=174082</id>
-        <link href="https://crypto-times.jp/news-coinbase-code-red-post-quantum/"/>
-        <updated>2026-12-04T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[米大手仮想通貨取引所コインベースのブライアン・アームストロングCEOは日本時間4日2時55分、量子コンピューターなどで今の暗号が弱まる事態に備える「耐量子（ポスト量子）対策」を会社の最優先課題とし、社内に「コードレッド」 […]
-投稿 コインベースCEO、耐量子対策で社内に「コードレッド」宣言｜保有BTCの大半は公開鍵が隠れたアドレスに は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[スシトップ、セブン銀行のATM募金にNFT配布システム提供]]></title>
-        <id>https://www.neweconomy.jp/?p=632698</id>
-        <link href="https://www.neweconomy.jp/posts/632698"/>
-        <updated>2026-12-04T07:32:37.000Z</updated>
-        <summary type="html"><![CDATA[セブン銀行のATM募金参加者にNFTスタンプ、LINEで受取可能に NFTマーケティング支援のスシトップマーケティング（SUSHI TOP MARKETING：以下、スシトップ）が、「セブン銀行 チャリティ・キャンペーン […]]]></summary>
-        <author>
-            <name>TanakaShuya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【速報】メタプラネット、保有BTCの15%程度を売却可能に｜10万BTC目標を撤回、株価は12.5%安]]></title>
-        <id>https://crypto-times.jp/?p=174090</id>
-        <link href="https://crypto-times.jp/news-metaplanet-may-sell-15pct-bitcoin/"/>
-        <updated>2026-12-04T07:13:41.000Z</updated>
-        <summary type="html"><![CDATA[ビットコイン（BTC）を財務資産として保有するメタプラネット（3350）は4日12時、資本配分方針（キャピタル・アロケーション・ポリシー）を改定し、保有するBTCの一部を売却できるようにすると発表しました。売却規模は改定 […]
-投稿 【速報】メタプラネット、保有BTCの15%程度を売却可能に｜10万BTC目標を撤回、株価は12.5%安 は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[マレーシア証券取引所、トークン化商品を段階導入へ。2030年戦略公表]]></title>
-        <id>https://www.neweconomy.jp/?p=632689</id>
-        <link href="https://www.neweconomy.jp/posts/632689"/>
-        <updated>2026-12-04T07:12:59.000Z</updated>
-        <summary type="html"><![CDATA[ブルサ・マレーシアがデジタル資産基盤を整備へ マレーシアの証券取引所運営会社ブルサ・マレーシア（Bursa Malaysia）が、デジタル資産の基盤整備やトークン化商品の段階的な導入を盛り込んだ2027〜2030年の戦略 […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米OCC、WLFIのステーブルコイン「USD1」のディペッグ調査へ]]></title>
-        <id>https://www.neweconomy.jp/?p=632683</id>
-        <link href="https://www.neweconomy.jp/posts/632683"/>
-        <updated>2026-12-04T07:08:12.000Z</updated>
-        <summary type="html"><![CDATA[米OCCがUSD1のディペッグを調査へ 米通貨監督庁（OCC）が、暗号資産（仮想通貨）事業ワールド・リバティ・ファイナンシャル（World Liberty Financial：WLFI）が提供する米ドル建てステーブルコイ […]]]></summary>
-        <author>
-            <name>watanabeyousuke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[キオクシア、朝の急騰が午後に帳消し｜値幅1900円超の乱高下]]></title>
-        <id>https://crypto-times.jp/?p=174088</id>
-        <link href="https://crypto-times.jp/news-kioxias-stock-price-is-volatile/"/>
-        <updated>2026-12-04T07:07:40.000Z</updated>
-        <summary type="html"><![CDATA[キオクシアホールディングスの株価が12月4日、大きく上下しました。午前は米国の半導体株高を受けて一時前日比1,140円（約11%）高の1万1,500円付近まで買われましたが、午後に下げへ転じ、6.05%安の9,743円で […]
-投稿 キオクシア、朝の急騰が午後に帳消し｜値幅1900円超の乱高下 は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ソラナ、SHA-512の組み込み機能を有効化。プログラム内の署名検証を効率化]]></title>
-        <id>https://www.neweconomy.jp/?p=632676</id>
-        <link href="https://www.neweconomy.jp/posts/632676"/>
-        <updated>2026-12-04T07:02:20.000Z</updated>
-        <summary type="html"><![CDATA[SHA-512をプログラムから利用可能に レイヤー1ブロックチェーン「ソラナ（Solana）」のコア開発企業アンザ（Anza）が、SHA-512の組み込み機能「sol_sha512」のメインネットでの有効化を12月2日に […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
         </author>
     </entry>
     <entry>

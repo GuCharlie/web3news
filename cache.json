@@ -625,6 +625,81 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=752661",
+          "author": "Enzo",
+          "description": "クリプトクアントのキ・ヨンジュCEOは17日、量子攻撃で失われうるビットコインは最悪でも約200万BTCとの試算を示した。攻撃が成功しても、初期の価格変動は売りより恐怖によるとみる。取引所の移管で公開鍵の露出は縮小している。",
+          "link": "https://coinpost.jp/?p=752661",
+          "publishedOn": "2026-12-17T14:30:00.000Z",
+          "wordCount": 3294,
+          "title": "クリプトクアントCEO、量子攻撃の最大損失を約200万ビットコインと試算",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752655",
+          "author": "Enzo",
+          "description": "サンティメントは17日、ドル高が2026年の仮想通貨安の主因の一つとする分析を公開した。ドル指数は21カ月ぶりの高水準にある。トレーダーの間で法定通貨を評価する声が広がる現状を、過去の底とドルの転換点の関係から読み解く。",
+          "link": "https://coinpost.jp/?p=752655",
+          "publishedOn": "2026-12-17T14:00:49.000Z",
+          "wordCount": 3289,
+          "title": "仮想通貨年初来43％安、法定通貨評価は逆張りサインか＝サンティメント",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/12/Crypto-usa_0307.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/12/Crypto-usa_0307.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752608",
+          "author": "幸田直子",
+          "description": "投資家のダニエル・バッテン氏が、量子コンピューターやAIで暗号が破られた場合のリスクをビットコインと銀行で比較した。5項目中4項目でビットコインが有利とする一方、公開鍵が露出した休眠コインという弱点も指摘した。",
+          "link": "https://coinpost.jp/?p=752608",
+          "publishedOn": "2026-12-17T13:30:53.000Z",
+          "wordCount": 3254,
+          "title": "ビットコインは銀行より量子・AIに強いか、5項目で比較＝レポート",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/nvidia-bitcoin.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/nvidia-bitcoin.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752670",
+          "author": "菊谷ルイス",
+          "description": "仮想通貨ジーキャッシュのネットワークアップグレード「NU8」が17日、メインネットで稼働した。量子コンピュータに耐えるBonsai方式の透明アドレスを導入し、旧型のシールドプールSaplingへの新規入金を停止した。",
+          "link": "https://coinpost.jp/?p=752670",
+          "publishedOn": "2026-12-17T13:10:29.000Z",
+          "wordCount": 3220,
+          "title": "ジーキャッシュが先陣を切る、量子対策を備えたアップグレードをメインネットで実装",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/11/privacy-zcash-100000x.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/11/privacy-zcash-100000x.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752613",
+          "author": "Enzo",
+          "description": "ソラナ（SOL）を財務資産として保有する主な上場5社の評価額が16日時点で8億8,160万ドルとなり、2025年10月のピークから72.8％減った。保有量は21.8％増の1,663万SOL。SOL価格の下落が買い増し分を上回った。",
+          "link": "https://coinpost.jp/?p=752613",
+          "publishedOn": "2026-12-17T13:00:29.000Z",
+          "wordCount": 3223,
+          "title": "ソラナ保有の上場5社、評価額72.8％減　保有量は2割増＝分析",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/solana-new-2026-upgrade.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/solana-new-2026-upgrade.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=752576",
           "author": "A.Yamada",
           "description": "仮想通貨取引所コインベースはトークン化株式サービスに、ブラックロックのiShares ETF11銘柄を参照するトークンを追加した。ビットコインや米国債、金銀などが含まれる。",
@@ -1508,51 +1583,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=751954",
-          "author": "菊谷ルイス",
-          "description": "メタマスクなど通常のウォレットでイーサリアムを保有する人は、BN254の安全性低下に対応する必要はない。対応が必要なのはトルネード・キャッシュなどの利用者で、イーサリアムでは耐量子取引の実現が2027年上期の目標だ。",
-          "link": "https://coinpost.jp/?p=751954",
-          "publishedOn": "2026-12-13T05:00:47.000Z",
-          "wordCount": 3295,
-          "title": "『BN254』の安全性低下とは？　イーサリアム保有者は何をすべきか",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2023/05/Ethereum_0513-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2023/05/Ethereum_0513-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=751853",
-          "author": "CoinPost編集部",
-          "description": "暗号解読を巡る警戒が和らぐなか、市場の関心はAI需要と投資の採算性に戻った。ビットコインは5万ドルを再び割り込み、米ハイテク株安に連れて下げた。オラクルとマイクロンの決算でAIインフラ投資の需給を確認できるか、bitbankアナリストが分析する。",
-          "link": "https://coinpost.jp/?p=751853",
-          "publishedOn": "2026-12-13T02:30:10.000Z",
-          "wordCount": 3028,
-          "title": "ビットコイン、暗号解読懸念後退も上げ幅失う　焦点はAI投資に｜bitbankアナリスト寄稿",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/04/bitcoin_0331-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/04/bitcoin_0331-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=751709",
-          "author": "CoinPost編集部",
-          "description": "今週は、仮想通貨取引所CoinExの創業者ハイポ・ヤン氏によるビットコイン相場分析、グーグルの研究者による量子脅威分析、米FRBによる利上げに関する記事が関心を集めた。",
-          "link": "https://coinpost.jp/?p=751709",
-          "publishedOn": "2026-12-13T00:25:43.000Z",
-          "wordCount": 3074,
-          "title": "週刊仮想通貨ニュース（12/11）｜量子対策・米FRB利上げ・BTC底打ち分析のまとめ",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/06/coinpost20200624_2.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/06/coinpost20200624_2.jpg"
         }
       ]
     },
@@ -1561,6 +1591,16 @@
       "feedUrl": "https://www.neweconomy.jp/categories/news/feed",
       "siteUrl": "https://www.neweconomy.jp",
       "articles": [
+        {
+          "id": "https://www.neweconomy.jp/?p=635503",
+          "author": "NewEconomyPodcast",
+          "description": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]",
+          "link": "https://www.neweconomy.jp/posts/635503",
+          "publishedOn": "2026-12-17T13:59:46.000Z",
+          "wordCount": 673,
+          "title": "【12/17話題】Zcashが耐量子対応アップグレードをメインネット有効化、米SECがオンチェーンレンディングは証券に該当せずと見解など（音声ニュース）",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/17181336/0a029032f0896af3f17975c3ffe41dc4.jpg"
+        },
         {
           "id": "https://www.neweconomy.jp/?p=635491",
           "author": "OtsugaShinya",
@@ -2575,6 +2615,46 @@
       "feedUrl": "https://crypto-times.jp/feed",
       "siteUrl": "https://crypto-times.jp/",
       "articles": [
+        {
+          "id": "https://crypto-times.jp/?p=174302",
+          "author": "Crypto Times 編集部",
+          "description": "米ナスダック上場のビットコインマイナー、クリーンスパークは17日、9月30日以降に約7,442BTCを売却し、約3億7,200万ドル、日本円で約601億円を得たと発表しました。テキサス州で進めるデータセンターの開発に必要 […]\n投稿 クリーンスパーク、9月末以降に7,442BTCを売却｜保有の約半分、テキサスのデータセンター開発に備え株価は14%高 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-cleanspark-sells-7442-btc-texas-1217/",
+          "publishedOn": "2026-12-17T16:30:00.000Z",
+          "wordCount": 4912,
+          "title": "クリーンスパーク、9月末以降に7,442BTCを売却｜保有の約半分、テキサスのデータセンター開発に備え株価は14%高",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MA289X7K5T5X284RY7FVHWZR.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174301",
+          "author": "Crypto Times 編集部",
+          "description": "NADA NEWSは17日、みずほ銀行、三井住友銀行、三菱UFJ銀行の3メガバンクがそれぞれステーブルコインの売買や管理を担う「電子決済手段等取引業」の登録を目指しており、金融庁も登録を認める方向だと報じました。複数の関 […]\n投稿 3メガバンクのステーブルコイン取引業の登録、金融庁が認める方向とNADA NEWS｜銀行で初、年度内の実取引に備え は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-megabanks-stablecoin-dealer-registration-fsa-1217/",
+          "publishedOn": "2026-12-17T16:15:00.000Z",
+          "wordCount": 4886,
+          "title": "3メガバンクのステーブルコイン取引業の登録、金融庁が認める方向とNADA NEWS｜銀行で初、年度内の実取引に備え",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MA289W549Q0MVM0RNH89N3EH.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174303",
+          "author": "Crypto Times 編集部",
+          "description": "米半導体大手エヌビディアの株価が17日の米国市場で大きく上がり、日本時間18日0時8分時点で前日比8.8%高の134.16ドルを付けています。AI開発のアンソロピックがエヌビディア製の半導体を買うため、約170億ドル、日 […]\n投稿 エヌビディア株が約9%高、アンソロピックが約2.7兆円の半導体購入を協議と報道｜ラトニック長官は公聴会で中国への流出を一部認める は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-nvidia-anthropic-17b-chips-lutnick-hearing-1217/",
+          "publishedOn": "2026-12-17T16:00:00.000Z",
+          "wordCount": 4940,
+          "title": "エヌビディア株が約9%高、アンソロピックが約2.7兆円の半導体購入を協議と報道｜ラトニック長官は公聴会で中国への流出を一部認める",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MA28XN6Z8TWF2Q537WQ38K8F.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174300",
+          "author": "Crypto Times 編集部",
+          "description": "英中銀は17日、政策金利を4.00%に据え置くと発表しました。金融政策委員会の9人のうち5人が据え置きに、4人が4.25%への利上げに票を入れる僅差の判断で、11月に続く利上げを見込んでいた市場には予想外の結果となりまし […]\n投稿 英中銀は予想外の据え置き、5対4の僅差で4.00%維持｜欧州中銀は今年3回目の利上げで預金金利2.75%に は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-boe-hold-ecb-hike-1217/",
+          "publishedOn": "2026-12-17T15:45:00.000Z",
+          "wordCount": 4905,
+          "title": "英中銀は予想外の据え置き、5対4の僅差で4.00%維持｜欧州中銀は今年3回目の利上げで預金金利2.75%に",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MA289VDKR6TXJYBPR3SK7ADF.jpg-1536w.webp"
+        },
         {
           "id": "https://crypto-times.jp/?p=174299",
           "author": "よきょい",

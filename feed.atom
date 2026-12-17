@@ -2,10 +2,70 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://gucharlie.github.io/web3news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-16T23:18:30.419Z</updated>
+    <updated>2026-12-17T03:23:31.195Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://gucharlie.github.io/web3news/index.html"/>
     <link rel="self" href="https://gucharlie.github.io/web3news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[X Money、全米ユーザーへの提供を正式発表　仮想通貨は未対応]]></title>
+        <id>https://coinpost.jp/?p=752580</id>
+        <link href="https://coinpost.jp/?p=752580"/>
+        <updated>2026-12-17T02:45:29.000Z</updated>
+        <summary type="html"><![CDATA[X Moneyは16日、条件を満たす米国の全ユーザーが利用できると公式に発表した。有料プランへの加入は不要で、今回は全面提供の公式告知となる。ユーザー間の送金は無料でVisaデビットカードも使えるが、仮想通貨やステーブルコインには対応していない。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[米複数州の司法長官、米国と中国のAI企業を提訴　オープンAIやグーグルなどに安全確認要請]]></title>
+        <id>https://coinpost.jp/?p=752565</id>
+        <link href="https://coinpost.jp/?p=752565"/>
+        <updated>2026-12-17T02:45:10.000Z</updated>
+        <summary type="html"><![CDATA[米4州の司法長官は、オープンAIやグーグルなどの主要なAI開発企業を提訴し、独立した安全管理体制の要請などを求めた。なお、広く使用される商用AIは訴訟の対象外だとした。]]></summary>
+        <author>
+            <name>K.Kobayashi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[コインベース、ポケモンカードの開封サービス開始　USDCで購入]]></title>
+        <id>https://coinpost.jp/?p=752569</id>
+        <link href="https://coinpost.jp/?p=752569"/>
+        <updated>2026-12-17T02:06:35.000Z</updated>
+        <summary type="html"><![CDATA[米コインベースは16日、アプリでパックを開封して鑑定済みの実物ポケモンカードを引けるサービス「Coinbase Collect」を開始した。代金はステーブルコインUSDCで支払い、抽選の証明はオンチェーンで公開する。引いたカードは保管・発送・売却から選べる。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[リミックスポイント、6000万円で8.56ビットコイン追加購入]]></title>
+        <id>https://coinpost.jp/?p=752559</id>
+        <link href="https://coinpost.jp/?p=752559"/>
+        <updated>2026-12-17T01:21:56.000Z</updated>
+        <summary type="html"><![CDATA[リミックスポイントは17日、上限5億円の購入枠に基づき、ビットコイン8.56BTCを6000万円で追加購入したと発表。平均取得単価は701万2000円で、7日の購入時を約1割下回った。下落局面に備えた指値注文の一部が約定した。]]></summary>
+        <author>
+            <name>Enzo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[公開鍵が露出したビットコイン、約92万BTC減少　バイナンスなどが未使用アドレスへ移動＝クリプトクアント]]></title>
+        <id>https://coinpost.jp/?p=752535</id>
+        <link href="https://coinpost.jp/?p=752535"/>
+        <updated>2026-12-17T01:00:37.000Z</updated>
+        <summary type="html"><![CDATA[クリプトクアントは、量子対策を背景に公開鍵が見えるビットコインが12月3日のピークから約92万BTC減少したと指摘。仮想通貨取引所バイナンスなどが移動させている。]]></summary>
+        <author>
+            <name>A.Yamada</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[トランプ一族の仮想通貨関連の3資産、26年は評価額が88％減で約876億円に＝CNBC]]></title>
+        <id>https://coinpost.jp/?p=752531</id>
+        <link href="https://coinpost.jp/?p=752531"/>
+        <updated>2026-12-17T00:15:16.000Z</updated>
+        <summary type="html"><![CDATA[CNBCは、米トランプ大統領一家の中核となる仮想通貨関連の3つの資産の評価額が、26年初めと比較して12月8日時点で88％減少したと報じた。ステーブルコインUSD1の循環供給量が減少したことも指摘した。]]></summary>
+        <author>
+            <name>K.Kobayashi</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[AIが関わった論文、楕円曲線暗号の新しい解き方を主張｜ビットコインに当面の脅威なし、Core開発者「理論上は重大な弱点」]]></title>
         <id>https://crypto-times.jp/?p=174287</id>
@@ -1637,16 +1697,6 @@
         <summary type="html"><![CDATA[仮想通貨ビットコインは11日に一時4万5,600ドル台まで下落し、12日に4万8,000ドル付近へ反発した。米国株の23時間取引が日本時間7日に始まり、仮想通貨市場では流動性の低下がみられる。反発の持続には現物市場の買い需要の回復が必要だ。]]></summary>
         <author>
             <name>CoinPost編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[量子リスクへの懸念で、ビットコイン供給量の3％超が新アドレスへ移動]]></title>
-        <id>https://coinpost.jp/?p=751946</id>
-        <link href="https://coinpost.jp/?p=751946"/>
-        <updated>2026-12-12T12:00:55.000Z</updated>
-        <summary type="html"><![CDATA[ギャラクシー・リサーチは、暗号技術への懸念からバイナンスなど5事業者がビットコイン供給量の3％超を新アドレスへ移したと報告した。量子コンピュータに脆弱とされる割合は36％から33％に下がった。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
         </author>
     </entry>
     <entry>

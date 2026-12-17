@@ -625,6 +625,51 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=752685",
+          "author": "菊谷ルイス",
+          "description": "米S&Pグローバル・レーティングが、貸付ボールトのリスク評価の要素として、イーサリアム、ソラナ、アービトラム、ベースのインフラ面のリスクを6段階で評価した。イーサリアムが最低の1、ソラナとアービトラムが2、ベースが3だった。",
+          "link": "https://coinpost.jp/?p=752685",
+          "publishedOn": "2026-12-17T21:45:15.000Z",
+          "wordCount": 3211,
+          "title": "「イーサリアムが最低リスク」、米S&Pがブロックチェーン4種のリスクを評価",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2021/10/riskfinance349584-1.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2021/10/riskfinance349584-1.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752686",
+          "author": "菊谷ルイス",
+          "description": "JPモルガンのアナリストは、量子コンピュータへの懸念からビットコインの売りが強まり、ETFの空売り残高など複数の指標が極端な弱気水準に入ったと指摘した。開発者は量子耐性署名の草案の早期提出を目指している。",
+          "link": "https://coinpost.jp/?p=752686",
+          "publishedOn": "2026-12-17T21:15:17.000Z",
+          "wordCount": 3292,
+          "title": "量子懸念でビットコインが「極端な弱気水準」に、JPモルガンが分析",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/quantum-bitcoin-new-proposal.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/quantum-bitcoin-new-proposal.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752687",
+          "author": "菊谷ルイス",
+          "description": "イーサリアム財団の研究者7人が楕円曲線暗号への深刻な攻撃を特定した。ドレイク氏は10億ドル超を預かる機関に早めの資金移動を勧め、トルネード・キャッシュ利用者にも退出を促した。",
+          "link": "https://coinpost.jp/?p=752687",
+          "publishedOn": "2026-12-17T20:50:19.000Z",
+          "wordCount": 3222,
+          "title": "イーサリアム財団研究員、楕円曲線暗号への未公表の深刻な攻撃を特定",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-new-logo-sep19.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-new-logo-sep19.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=752661",
           "author": "Enzo",
           "description": "クリプトクアントのキ・ヨンジュCEOは17日、量子攻撃で失われうるビットコインは最悪でも約200万BTCとの試算を示した。攻撃が成功しても、初期の価格変動は売りより恐怖によるとみる。取引所の移管で公開鍵の露出は縮小している。",
@@ -2616,6 +2661,16 @@
       "siteUrl": "https://crypto-times.jp/",
       "articles": [
         {
+          "id": "https://crypto-times.jp/?p=174304",
+          "author": "Crypto Times 編集部",
+          "description": "米メモリ大手のマイクロン・テクノロジーは日本時間18日朝、9〜11月期の決算を発表しました。売上高は636.1億ドル、日本円で約10.3兆円となり、会社が示していた見通しの上限の630億ドルと、620億ドル前後だった市場 […]\n投稿 マイクロン、売上約10.3兆円で見通しの上限を突破｜米半導体株指数8.6%高、日経平均先物は6万1,000円台 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-micron-results-sox-nikkei-futures-1218/",
+          "publishedOn": "2026-12-17T21:15:39.000Z",
+          "wordCount": 4930,
+          "title": "マイクロン、売上約10.3兆円で見通しの上限を突破｜米半導体株指数8.6%高、日経平均先物は6万1,000円台",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MA2XEWZETH8WER8FTPZYQKR8.jpg-1536w.webp"
+        },
+        {
           "id": "https://crypto-times.jp/?p=174302",
           "author": "Crypto Times 編集部",
           "description": "米ナスダック上場のビットコインマイナー、クリーンスパークは17日、9月30日以降に約7,442BTCを売却し、約3億7,200万ドル、日本円で約601億円を得たと発表しました。テキサス州で進めるデータセンターの開発に必要 […]\n投稿 クリーンスパーク、9月末以降に7,442BTCを売却｜保有の約半分、テキサスのデータセンター開発に備え株価は14%高 は CRYPTO TIMES に最初に表示されました。",
@@ -3374,36 +3429,6 @@
           "wordCount": 2885,
           "title": "半導体株のレバレッジ投資で約2兆円の損失、キオクシアにも関連商品が登場",
           "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M65901X4AEPRJW2AWYSQC7RN.01M65902D6TBKG89M1W3PHAA5V.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174225",
-          "author": "Crypto Times 編集部",
-          "description": "ビットコイン（BTC）の誕生初期から保有されていた資産が異例のペースで動き始めています。オンチェーンアナリストのMaartunn氏によると、14〜17年間動いていなかった6,132 BTCが直近1週間で移動しました。通常 […]\n投稿 14年以上眠っていたビットコインが大量移動、保有者に何が起きている？ は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-a-large-amount-of-bitcoin-that-had-been-dormant-for-over-14-years-was-transferred/",
-          "publishedOn": "2026-12-13T09:48:29.000Z",
-          "wordCount": 2884,
-          "title": "14年以上眠っていたビットコインが大量移動、保有者に何が起きている？",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M61MCCC4NTY4ESFVD09PR08S.01M61MCCK8C8YK3K5EP4PG5CK9.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174222",
-          "author": "Crypto Times 編集部",
-          "description": "今週の仮想通貨市場は、AIが暗号の弱点を見つけたという問題への対応に追われた1週間でした。ビットコインは5日に4万1,000ドル台まで下げた後に持ち直し、日本時間13日17時22分時点で4万8,477ドル、日本円で約78 […]\n投稿 【今週の相場】BTCは1週間で11%高の4.8万ドル台｜AIによる暗号解読の問題で取引所が保管先を一斉に切り替え は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-weekly-market-review-20261213/",
-          "publishedOn": "2026-12-13T09:06:44.000Z",
-          "wordCount": 3146,
-          "title": "【今週の相場】BTCは1週間で11%高の4.8万ドル台｜AIによる暗号解読の問題で取引所が保管先を一斉に切り替え",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M9Q87FY9ETNBT7MWQWXN750J.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174223",
-          "author": "Crypto Times 編集部",
-          "description": "今週の金融市場は、FRBの利上げと、AIのインフラ投資の資金繰りへの不安が重なりました。11日までの1週間で、ダウ平均は3.5%、S&P500は3.2%、ナスダック総合指数は2.5%下げています。日経平均株価は週間で2, […]\n投稿 【今週のマクロ経済】FRB利上げとAI投資への不安で日米株安、日経は週間2,380円安｜来週は日銀・ECB・英中銀 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-weekly-macro-20261213/",
-          "publishedOn": "2026-12-13T09:06:34.000Z",
-          "wordCount": 3185,
-          "title": "【今週のマクロ経済】FRB利上げとAI投資への不安で日米株安、日経は週間2,380円安｜来週は日銀・ECB・英中銀",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M9Q87H2T0BSJJHR8K3G4RYXJ.jpg-1536w.webp"
         }
       ]
     }

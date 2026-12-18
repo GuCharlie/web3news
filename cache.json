@@ -625,6 +625,81 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=752794",
+          "author": "Enzo",
+          "description": "グラスノードは、公開鍵がオンチェーンで確認できるアドレスにあるイーサリアムが4,214万ETHと供給の34.4％に上ると集計した。取引所保有は1,321万ETH。取引所の移管で露出が減るビットコインとは逆に、直近30日で34.3万ETH増えた。",
+          "link": "https://coinpost.jp/?p=752794",
+          "publishedOn": "2026-12-18T13:30:09.000Z",
+          "wordCount": 3208,
+          "title": "グラスノード、イーサリアムの34％が量子リスクに露出と集計",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-sep-30-new-image.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-sep-30-new-image.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752776",
+          "author": "Enzo",
+          "description": "ギャラクシー・リサーチは、ビットコイン長期保有者が16日間で133万BTCを売ったとするオンチェーン指標の約半分が、バイナンスなどのアドレス移行によるものと分析。12月16日の実現損失76.9億ドルも、補正後は19.3億ドルにとどまる。",
+          "link": "https://coinpost.jp/?p=752776",
+          "publishedOn": "2026-12-18T13:00:17.000Z",
+          "wordCount": 3268,
+          "title": "ビットコイン長期保有者の売り、実際は見かけの約半分＝ギャラクシー",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752806",
+          "author": "Enzo",
+          "description": "日本暗号資産ビジネス協会（JCBA）は18日、金融庁の研究会で自己保管型ウォレットを対象とする「適格ウォレット制度」を提案した。DeFiなど仮想通貨のオンチェーン金融の入口となるウォレットを、当面は業法でなく民間認証で規律する構想だ。",
+          "link": "https://coinpost.jp/?p=752806",
+          "publishedOn": "2026-12-18T09:44:26.000Z",
+          "wordCount": 3199,
+          "title": "JCBA、自己保管型ウォレットに民間認証制度を提言　金融庁研究会",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2019/09/%E9%87%91%E8%9E%8D%E5%BA%81-e15241238226816-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2019/09/%E9%87%91%E8%9E%8D%E5%BA%81-e15241238226816-1.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752765",
+          "author": "CoinPost編集部",
+          "description": "与党が18日に決定した2027年度税制改正大綱で、信託型ステーブルコインの受益者別調書などを提出不要とする措置が示された。口座内限定のJPYSCのパブリックチェーン流通や、3メガバンクの共同発行計画への影響を整理する。",
+          "link": "https://coinpost.jp/?p=752765",
+          "publishedOn": "2026-12-18T07:22:50.000Z",
+          "wordCount": 3198,
+          "title": "2027年度税制改正大綱を決定、信託型ステーブルコインの法定調書を提出不要に",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2019/02/kokkai02062.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2019/02/kokkai02062.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752759",
+          "author": "菊谷ルイス",
+          "description": "ビットコイン開発者のマット・コラロ氏は18日、暗号技術の更新案の新版Waystoneを公表した。批判を受け、新たな暗号の一部を将来止める仕組みを削除し、導入のしやすさを優先する内容に改めた。",
+          "link": "https://coinpost.jp/?p=752759",
+          "publishedOn": "2026-12-18T07:00:40.000Z",
+          "wordCount": 3188,
+          "title": "ビットコイン開発者、批判受け暗号の更新案を修正　導入しやすさを重視",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/nvidia-bitcoin.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/nvidia-bitcoin.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=752736",
           "author": "菊谷ルイス",
           "description": "USDC発行のサークルは18日、量子コンピュータでウォレットの署名が破られる事態に備え、ウォレットのアドレスと量子コンピュータに耐える鍵を紐づけて記録する「PQ Registry」を始めた。資産を移さず登録できるが、資金の保護や回復の保証はないという。",
@@ -1688,81 +1763,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/02/slack-imgs.com_.png"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/02/slack-imgs.com_.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752001",
-          "author": "A.Yamada",
-          "description": "米コインベースのアームストロングCEOは、ブロックチェーンの暗号技術は更新可能で、仮想通貨がAIに選ばれる通貨になると主張した。AIと暗号をめぐる議論を紹介する。",
-          "link": "https://coinpost.jp/?p=752001",
-          "publishedOn": "2026-12-14T01:15:04.000Z",
-          "wordCount": 3239,
-          "title": "コインベースCEO「ビットコインはエネルギーと計算資源に基づいた通貨」",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/06/new-bitcoin-market-new.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/06/new-bitcoin-market-new.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752008",
-          "author": "Enzo",
-          "description": "コインベースが開発するイーサリアムのレイヤー2「Base」の責任者ジェシー・ポラック氏が、米シティがBaseでステーブルコイン入金を始めたと投稿した。補足投稿で示したのは9月の提携拡大の発表で、シティ側に新たな公表は確認できない。",
-          "link": "https://coinpost.jp/?p=752008",
-          "publishedOn": "2026-12-14T00:31:12.000Z",
-          "wordCount": 3237,
-          "title": "Base責任者、シティのステーブルコイン入金開始に言及",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2021/08/citi-bank-bitcoin-future.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2021/08/citi-bank-bitcoin-future.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=751997",
-          "author": "Enzo",
-          "description": "大手取引所が量子対策でビットコインを新ウォレットへ移す動きを受け、アナリストのアドラー氏はコイン年齢と取得コストがリセットされ、SOPRやMVRVなどのオンチェーン指標が2カ月ほど誤ったシグナルを出す恐れがあると指摘した。",
-          "link": "https://coinpost.jp/?p=751997",
-          "publishedOn": "2026-12-13T23:21:42.000Z",
-          "wordCount": 3229,
-          "title": "取引所の量子対策移管、オンチェーン指標をゆがめる恐れ＝アナリスト",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=751993",
-          "author": "Enzo",
-          "description": "SBIグループのアプラスとSBI VCトレードは10日、アプラスポイントを円建てステーブルコインJPYSCに交換できるようにした。2,100ポイントで2,000JPYSCを受け取れ、進呈先はVCTRADEサービスの口座となる。",
-          "link": "https://coinpost.jp/?p=751993",
-          "publishedOn": "2026-12-13T22:56:12.000Z",
-          "wordCount": 3242,
-          "title": "アプラスポイント、円建てステーブルコインJPYSCに交換可能に",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/JPYSC.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/JPYSC.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=751990",
-          "author": "Enzo",
-          "description": "ブロックストリームのアダム・バックCEOは13日、ビットコインの署名をSHRINCSとP-521で更新する構想をXで解説した。AIは魔法ではないとし、段階的な暗号の入れ替えは通常の手順だと説明。格子暗号の追加導入にも触れた。",
-          "link": "https://coinpost.jp/?p=751990",
-          "publishedOn": "2026-12-13T22:43:06.000Z",
-          "wordCount": 3237,
-          "title": "アダム・バック氏「AIは魔法ではない」　ビットコイン暗号更新案を解説",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
         }
       ]
     },
@@ -1771,6 +1771,36 @@
       "feedUrl": "https://www.neweconomy.jp/categories/news/feed",
       "siteUrl": "https://www.neweconomy.jp",
       "articles": [
+        {
+          "id": "https://www.neweconomy.jp/?p=635761",
+          "author": "NewEconomyPodcast",
+          "description": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]",
+          "link": "https://www.neweconomy.jp/posts/635761",
+          "publishedOn": "2026-12-18T13:14:23.000Z",
+          "wordCount": 641,
+          "title": "【12/18話題】ペイワードが未公開株のトークン化「xPO」提供へ、Baseが耐量子WG発足、EFが楕円曲線暗号への新攻撃手法を発見など（音声ニュース）",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/18173851/054cd1422ca936877ef89927db70e090.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=635749",
+          "author": "gentosha_takahashi",
+          "description": "Baseが耐量子アカウントの導入に向け準備 米コインベース（Coinbase）が開発するイーサリアム（Ethereum）のレイヤー2ネットワーク「ベース（Base）」の開発チームが、耐量子ワーキンググループ（Base P […]",
+          "link": "https://www.neweconomy.jp/posts/635749",
+          "publishedOn": "2026-12-18T07:19:24.000Z",
+          "wordCount": 616,
+          "title": "Base、耐量子ワーキンググループ発足。33の企業・プロジェクトが参加",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/18161037/b8d4d889cc99af74ef77873a7006c999.jpg"
+        },
+        {
+          "id": "https://www.neweconomy.jp/?p=635742",
+          "author": "gentosha_takahashi",
+          "description": "3カ月間で5億ドル超の資金損失を防止 暗号資産（仮想通貨）カストディ基盤を提供するファイアブロックス（Fireblocks）が、APIキーを狙った攻撃に関する分析を12月16日に公式ブログで公開した。あわせて、不審なAP […]",
+          "link": "https://www.neweconomy.jp/posts/635742",
+          "publishedOn": "2026-12-18T07:06:58.000Z",
+          "wordCount": 482,
+          "title": "ファイアブロックス、AIによるAPIキー攻撃の加速に警鐘。異常検知機能を標準搭載",
+          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/18160352/2e1f25bd517454402c361d0a997d65f7.jpg"
+        },
         {
           "id": "https://www.neweconomy.jp/?p=635728",
           "author": "watanabeyousuke",
@@ -2896,6 +2926,66 @@
       "siteUrl": "https://crypto-times.jp/",
       "articles": [
         {
+          "id": "https://crypto-times.jp/?p=174310",
+          "author": "Crypto Times 編集部",
+          "description": "米投資会社モルガン・クリーク・キャピタルのマーク・ユスコCEOは、ビットコインを保有する上場企業の株や社債を割安な価格で買うファンドを年明けに立ち上げる可能性があると明らかにしました。米国時間17日に配信された仮想通貨番 […]\n投稿 投げ売りされたビットコイン保有企業を買うファンド、米著名投資家が検討 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-prominent-u-s-investor-considers-fund-to-buy-companies-holding-bitcoin-sold-at-fire-sale-prices/",
+          "publishedOn": "2026-12-18T11:40:54.000Z",
+          "wordCount": 4720,
+          "title": "投げ売りされたビットコイン保有企業を買うファンド、米著名投資家が検討",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M61MCCC4NTY4ESFVD09PR08S.01M61MCCK8C8YK3K5EP4PG5CK9.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174309",
+          "author": "Crypto Times 編集部",
+          "description": "米運用会社アーク・インベストのキャシー・ウッドCEOはAIによる暗号解読への懸念でビットコインが急落したあとも、仮想通貨関連株の持ち高をほとんど減らしていないと明かしました。 売ったのは確信度の低い銘柄のごく一部です。ウ […]\n投稿 米著名ファンド、ビットコイン急落でも仮想通貨関連株をほぼ売らず は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-ceo-of-prominent-u-s-fund-has-sold-almost-none-of-his-cryptocurrency-related-stocks-despite-bitcoins-sharp-drop/",
+          "publishedOn": "2026-12-18T11:21:59.000Z",
+          "wordCount": 4722,
+          "title": "米著名ファンド、ビットコイン急落でも仮想通貨関連株をほぼ売らず",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M61NRGG4ZHGBAQHV8V0NQRQQ.01M61NRGSEHR7ZDAAPGMVGCN2R.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174308",
+          "author": "Crypto Times 編集部",
+          "description": "メタプラネット（東証スタンダード：3350）は18日、同日開いた臨時株主総会で出席した株主の議決権が定足数に届かず、議案を審議できなかったと発表しました。総会は延期となり、12月30日午前10時からオンラインのみで延会を […]\n投稿 メタプラネット臨時株主総会、定足数に届かず12月30日に延会｜出席30.61%で37万個不足、事前行使の95%超は賛成 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-metaplanet-egm-quorum-adjourned-1218/",
+          "publishedOn": "2026-12-18T09:49:56.000Z",
+          "wordCount": 4880,
+          "title": "メタプラネット臨時株主総会、定足数に届かず12月30日に延会｜出席30.61%で37万個不足、事前行使の95%超は賛成",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MA48C81M6021FP1WSB9YDMPM.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174307",
+          "author": "Crypto Times 編集部",
+          "description": "米マイクロン・テクノロジーが日本時間18日朝に発表した2026年9〜11月期決算で、NAND型フラッシュメモリーの売上高は166億ドルと過去最高を更新しました。前四半期比18％増、前年同期比505％増です。 出荷量は供給 […]\n投稿 キオクシアに追い風？マイクロンのNAND売上が過去最高、スポット価格は2週間で26％安 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-a-tailwind-for-kioxia-microns-nand-sales-hit-record-high-spot-prices-down-26-in-two-weeks/",
+          "publishedOn": "2026-12-18T09:49:02.000Z",
+          "wordCount": 4728,
+          "title": "キオクシアに追い風？マイクロンのNAND売上が過去最高、スポット価格は2週間で26％安",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M40R7M7BDS48F3M2EHNMVB5B.01M40R7MC8MNDJBC7WSRRQY45X.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174306",
+          "author": "Crypto Times 編集部",
+          "description": "自民党と日本維新の会は12月18日、2027年度の与党税制改正大綱を決定し、信託型ステーブルコインの保有者に関する調書の提出義務を撤廃する方針を盛り込みました。 対象となるのは資金決済法上の「特定信託受益権」に係る信託で […]\n投稿 自民・維新、信託型ステーブルコインの調書提出義務を撤廃へ は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-ldp-and-japan-innovation-party-to-abolish-mandatory-reporting-requirements-for-trust-based-stablecoins/",
+          "publishedOn": "2026-12-18T08:51:28.000Z",
+          "wordCount": 4723,
+          "title": "自民・維新、信託型ステーブルコインの調書提出義務を撤廃へ",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MA45FZQW04RVRVTFT1X4HV2H.01MA45G5ZCAXFZ5NND5KYF64TG.jpeg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174305",
+          "author": "Crypto Times 編集部",
+          "description": "日本銀行は12月18日、金融政策決定会合で政策金利を従来の1.25％から1.5％へ引き上げることを決定しました。1995年以来、約31年ぶりの高水準となります。 利上げは今年9月以来3カ月ぶりで年間3回の利上げはバブル期 […]\n投稿 日銀、政策金利を1.5%に引き上げ｜約31年ぶりの高水準に は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-bank-of-japan-raises-policy-interest-rate-to-1-5/",
+          "publishedOn": "2026-12-18T08:14:24.000Z",
+          "wordCount": 4726,
+          "title": "日銀、政策金利を1.5%に引き上げ｜約31年ぶりの高水準に",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M682GB1F42117T6BREQAZZR4.01M682GB8RWQYX99QXJQ69GN93.webp-1536w.webp"
+        },
+        {
           "id": "https://crypto-times.jp/?p=174304",
           "author": "Crypto Times 編集部",
           "description": "米メモリ大手のマイクロン・テクノロジーは日本時間18日朝、9〜11月期の決算を発表しました。売上高は636.1億ドル、日本円で約10.3兆円となり、会社が示していた見通しの上限の630億ドルと、620億ドル前後だった市場 […]\n投稿 マイクロン、売上約10.3兆円で見通しの上限を突破｜米半導体株指数8.6%高、日経平均先物は6万1,000円台 は CRYPTO TIMES に最初に表示されました。",
@@ -3644,16 +3734,6 @@
           "wordCount": 2932,
           "title": "日銀短観、大企業製造業が35年半ぶり高水準｜18日に1.5%へ利上げか",
           "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M9S6SYCPHDPV8XG0EN2V0W7B.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174227",
-          "author": "Crypto Times 編集部",
-          "description": "オンチェーン分析会社のGlassnodeは日本時間14日3時、11月30日から12月6日までの1週間でビットコインが22.5%下げたとXに投稿しました。2022年11月のFTX破綻の週の21.9%を上回る下げで、2020 […]\n投稿 12月初めのBTC暴落はFTX破綻の週より深かった、Glassnode｜11月30日〜12月6日に22.5%安、含み損は過去最大の3,550億ドル は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-glassnode-bitcoin-crash-deeper-than-ftx-1214/",
-          "publishedOn": "2026-12-13T21:48:53.000Z",
-          "wordCount": 3064,
-          "title": "12月初めのBTC暴落はFTX破綻の週より深かった、Glassnode｜11月30日〜12月6日に22.5%安、含み損は過去最大の3,550億ドル",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M9RNVCKQZP6XPG0B37FMHANW.jpg-1536w.webp"
         }
       ]
     }

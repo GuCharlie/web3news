@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://gucharlie.github.io/web3news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-18T22:36:27.048Z</updated>
+    <updated>2026-12-19T01:51:35.411Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://gucharlie.github.io/web3news/index.html"/>
     <link rel="self" href="https://gucharlie.github.io/web3news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[米保管企業アンカレッジ、鍵を専用機器内に置いたまま量子対策でビットコイン送金を実証]]></title>
+        <id>https://coinpost.jp/?p=752857</id>
+        <link href="https://coinpost.jp/?p=752857"/>
+        <updated>2026-12-19T01:30:32.000Z</updated>
+        <summary type="html"><![CDATA[#cp-summary-2025{all:revert;box-sizing:border-box;width:100%;background:#f8f9fb;border-left:3pxsolid#0d2d4f;border-radiu...]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chrome脆弱性5件で仮想通貨盗難の恐れ、セキュリティ企業GoPlusが更新を促す]]></title>
+        <id>https://coinpost.jp/?p=752829</id>
+        <link href="https://coinpost.jp/?p=752829"/>
+        <updated>2026-12-19T01:00:11.000Z</updated>
+        <summary type="html"><![CDATA[セキュリティ企業のGoPlus Securityは18日、クロームの深刻度が高い脆弱性5件の修正を受け、バージョン159.0.8154.112以降への更新を呼びかけた。仮想通貨の盗難につながる恐れがあるという。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[11月のトークン化MMF純資産が初めて30億ドル超え、米SEC統計]]></title>
+        <id>https://coinpost.jp/?p=752830</id>
+        <link href="https://coinpost.jp/?p=752830"/>
+        <updated>2026-12-18T23:45:13.000Z</updated>
+        <summary type="html"><![CDATA[米SECの投資管理局分析室が19日に公表した統計で、SEC登録のトークン化MMFの11月の純資産残高が30億1,100万ドルとなり、初めて30億ドルを超えた。純流入額は5億1,000万ドルだった。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[イーサリアム開発者、スマコン不要の量子耐性アカウント採用を決定]]></title>
+        <id>https://coinpost.jp/?p=752831</id>
+        <link href="https://coinpost.jp/?p=752831"/>
+        <updated>2026-12-18T22:35:15.000Z</updated>
+        <summary type="html"><![CDATA[イーサリアムの開発者が17日、スマートコントラクトのコードを使わずに量子コンピュータに耐性のあるアカウントを使えるようにする更新を決めた。資産保管業者が避けたがるスマートコントラクトのウォレットを使わずに済むようにする。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[米当局の暫定措置、外国人投資家のステーキング報酬で源泉徴収を不要に]]></title>
         <id>https://coinpost.jp/?p=752832</id>

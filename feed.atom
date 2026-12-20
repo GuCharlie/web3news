@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://gucharlie.github.io/web3news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-19T22:44:04.134Z</updated>
+    <updated>2026-12-20T01:39:12.910Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://gucharlie.github.io/web3news/index.html"/>
     <link rel="self" href="https://gucharlie.github.io/web3news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[週刊仮想通貨ニュース（12/18）｜量子対策・半減期後のBTC採掘コスト・国税庁の取引調査のまとめ]]></title>
+        <id>https://coinpost.jp/?p=752743</id>
+        <link href="https://coinpost.jp/?p=752743"/>
+        <updated>2026-12-20T00:25:23.000Z</updated>
+        <summary type="html"><![CDATA[今週は、仮想通貨ビットコインの半減期前の価格パターン再出現、公開鍵が露出したビットコインの減少、半減期後のビットコイン採掘コストに関する記事が関心を集めた。]]></summary>
+        <author>
+            <name>CoinPost編集部</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ヴァンエック、ビットコインの12か月見通しは「慎重ながら楽観的」 耐量子化の進展が焦点]]></title>
         <id>https://coinpost.jp/?p=752863</id>
@@ -1547,56 +1557,6 @@
 投稿 メタプラネット、監査法人が退任しForvis Mazarsに交代｜同じ日に1,600BTCの移動も、株価は1カ月で約4割安 は CRYPTO TIMES に最初に表示されました。]]></summary>
         <author>
             <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットコインの耐量子化へ2段階案、強制移行なしのソフトフォーク]]></title>
-        <id>https://coinpost.jp/?p=752304</id>
-        <link href="https://coinpost.jp/?p=752304"/>
-        <updated>2026-12-15T13:30:56.000Z</updated>
-        <summary type="html"><![CDATA[ビットコイン開発者のオルロフスキー氏が、署名方式を強化するソフトフォーク案「Golditree」を提案した。鍵を隠す新出力形式とDecaf448署名を導入し、約6ヶ月後に耐量子のハッシュベース署名を加える2段階案で、移行は任意とする。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[米24州、予測市場めぐりCFTCを提訴　スポーツ契約容認の新規則に反発]]></title>
-        <id>https://coinpost.jp/?p=752300</id>
-        <link href="https://coinpost.jp/?p=752300"/>
-        <updated>2026-12-15T13:00:36.000Z</updated>
-        <summary type="html"><![CDATA[米24州が14日、スポーツのイベント契約を認めるCFTCの予測市場規則は違法だとして提訴した。マサチューセッツ州最高裁はカルシへの差し止めを支持し、NY市議会はポリマーケットやコインベースなど5社に広告手法を問いただした。]]></summary>
-        <author>
-            <name>Enzo</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ステーブルコイン大手テザー、ビットコインと金の下落で超過準備金が7割以上減少か]]></title>
-        <id>https://coinpost.jp/?p=752323</id>
-        <link href="https://coinpost.jp/?p=752323"/>
-        <updated>2026-12-15T12:55:22.000Z</updated>
-        <summary type="html"><![CDATA[ステーブルコイン大手テザーの超過準備金（資産が負債を上回る額）は、金とビットコインを直近の急落時の安値で評価し直すと約76％減る計算になる。ブルームバーグが15日に試算し、資産は負債を上回っていると伝えた。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットコイン、半減期前の価格パターンが再び出現＝グラスノード]]></title>
-        <id>https://coinpost.jp/?p=752202</id>
-        <link href="https://coinpost.jp/?p=752202"/>
-        <updated>2026-12-15T12:30:36.000Z</updated>
-        <summary type="html"><![CDATA[オンチェーン分析企業のグラスノードは14日、ビットコイン価格が実現価格を下回る動きが過去4回の半減期前と同様に再び現れたと指摘した。過去4回はいずれもその後に実現価格を上回っており、次回の半減期は2028年4月中旬ごろの見通しだ。]]></summary>
-        <author>
-            <name>菊谷ルイス</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【12/15話題】自民党PTがオンチェーン金融の第2次提言、スクエニとエネチェンジがOasys活用「Pocket Tree」提供へなど（音声ニュース）]]></title>
-        <id>https://www.neweconomy.jp/?p=634958</id>
-        <link href="https://www.neweconomy.jp/posts/634958"/>
-        <updated>2026-12-15T11:00:38.000Z</updated>
-        <summary type="html"><![CDATA[Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]]]></summary>
-        <author>
-            <name>NewEconomyPodcast</name>
         </author>
     </entry>
     <entry>

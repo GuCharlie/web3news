@@ -625,6 +625,81 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=753237",
+          "author": "K.Kobayashi",
+          "description": "資産運用会社ヴァンエックは、トークン化マネー・マーケット・ファンドVLTXXのローンチを発表。最初は仮想通貨イーサリアムのブロックチェーンを採用した。",
+          "link": "https://coinpost.jp/?p=753237",
+          "publishedOn": "2026-12-22T23:05:44.000Z",
+          "wordCount": 3196,
+          "title": "米ヴァンエック、公開型トークン化MMFをローンチ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/06/vaneck-new-etf-new-progress.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/06/vaneck-new-etf-new-progress.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753203",
+          "author": "菊谷ルイス",
+          "description": "アンソロピックが量子コンピュータ対策の電子署名SQIsignの暗号解析論文を公開した。仮想通貨保管企業アンカレッジ・デジタルの研究を引用している。論文は主にAIが書き、人間は未確認だと注記されている。",
+          "link": "https://coinpost.jp/?p=753203",
+          "publishedOn": "2026-12-22T22:50:42.000Z",
+          "wordCount": 3182,
+          "title": "アンソロピック、量子対策の電子署名を暗号解析した論文を公開",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/03/anthropic-mythos-.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/03/anthropic-mythos-.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753202",
+          "author": "菊谷ルイス",
+          "description": "アンソロピックがビットコインの量子対策案を分析した研究ノートを公開した。日常用の署名を無効にすると決済チャネルの資金を凍結される恐れがある一方、回避する設計と、分けて受け取った資金をまとめて使う取引を約90％縮小する案も示した。",
+          "link": "https://coinpost.jp/?p=753202",
+          "publishedOn": "2026-12-22T21:55:38.000Z",
+          "wordCount": 3180,
+          "title": "ビットコイン価格9%急騰し一時4万9000ドルに、アンソロピックの耐量子暗号技術の分析を受け",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin-risk.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin-risk.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753201",
+          "author": "菊谷ルイス",
+          "description": "オンチェーン分析企業のグラスノードは、ビットコインが年末年始も4万1,000ドルから5万1,000ドルのレンジで推移するとみている。急落後に上抜けた過去例の半数は3カ月以内にレンジの下限を割り込んでおり、同社は焦らず待つ姿勢が適切だと述べた。",
+          "link": "https://coinpost.jp/?p=753201",
+          "publishedOn": "2026-12-22T21:20:34.000Z",
+          "wordCount": 3252,
+          "title": "ビットコイン価格、年末年始も4万1000ドルから5万1000ドルで推移か＝レポート",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/01/bitcoin-world-marketcap-out-of-10.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/01/bitcoin-world-marketcap-out-of-10.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753206",
+          "author": "菊谷ルイス",
+          "description": "プライバシー重視の仮想通貨ジーキャッシュが、アンソロピックの研究ノート公開直後に600ドルから760ドルへ25％急騰した。ノートは量子コンピュータに耐える仕組みへの置き換え方を探る内容で、実際のアップグレード案は示していない。",
+          "link": "https://coinpost.jp/?p=753206",
+          "publishedOn": "2026-12-22T20:45:51.000Z",
+          "wordCount": 3173,
+          "title": "ZEC価格が25％急騰、アンソロピックが量子耐性研究でジーキャッシュの暗号技術を評価",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/11/zcash-new-new.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/11/zcash-new-new.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=753180",
           "author": "Enzo",
           "description": "グラスノードは21日、ビットコインの実現時価総額が月間6.2％減り、2020年初からの統計で最も速い縮小になったと報告した。価格が下げる中でもオプション建玉は約65万6,700BTCに拡大。現物ETFの流出や手数料の低下もあわせて伝える。",
@@ -1358,21 +1433,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752806",
-          "author": "Enzo",
-          "description": "日本暗号資産ビジネス協会（JCBA）は18日、金融庁の研究会で自己保管型ウォレットを対象とする「適格ウォレット制度」を提案した。DeFiなど仮想通貨のオンチェーン金融の入口となるウォレットを、当面は業法でなく民間認証で規律する構想だ。",
-          "link": "https://coinpost.jp/?p=752806",
-          "publishedOn": "2026-12-18T09:44:26.000Z",
-          "wordCount": 3199,
-          "title": "JCBA、自己保管型ウォレットに民間認証制度を提言　金融庁研究会",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2019/09/%E9%87%91%E8%9E%8D%E5%BA%81-e15241238226816-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2019/09/%E9%87%91%E8%9E%8D%E5%BA%81-e15241238226816-1.jpg"
         }
       ]
     },
@@ -1648,6 +1708,51 @@
       "feedUrl": "https://jp.cointelegraph.com/rss",
       "siteUrl": "https://cointelegraph.jp",
       "articles": [
+        {
+          "id": "https://cointelegraph.jp/news/south-korea-bitmax-sell-551-5-btc",
+          "author": "Cointelegraph by Helen Partz",
+          "description": "韓国上場企業のビットコイン保有量の約4割を占めるビットマックスが、全量を米ドル連動型のステーブルコインに換える方針を示した。発表翌日の株価は約3割上昇した。",
+          "link": "https://cointelegraph.jp/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-22T23:24:00.000Z",
+          "wordCount": 220,
+          "title": "韓国上場企業でビットコイン保有首位、全量売却へ ビットマックス、年内に551.5BTCをテザーに交換",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SNB5B19MZXHBMWJSW6SVAN/hi-coinbase-seeks-ipo-1.png",
+            "length": "1668860",
+            "type": "image/png"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SNB5B19MZXHBMWJSW6SVAN/hi-coinbase-seeks-ipo-1.png"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders",
+          "author": "Cointelegraph by Isabelle Castro",
+          "description": "法人顧客が銀行の営業時間外でも海外口座間で円やドルを移せるようになる。三菱商事はすでに米ドルの送金に採用し、国内の3メガバンクも円建てステーブルコインの実用化を急ぐ。",
+          "link": "https://cointelegraph.jp/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-22T22:48:00.000Z",
+          "wordCount": 228,
+          "title": "法人の海外送金、円もドルも24時間ほぼ即時に 日本の銀行がJPモルガンの決済網導入で合意と報道",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACZADGA32TZMZ0B1GED23KR/japanese-flag-edit.png",
+            "length": "3307835",
+            "type": "image/png"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACZADGA32TZMZ0B1GED23KR/japanese-flag-edit.png"
+        },
+        {
+          "id": "https://cointelegraph.jp/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs",
+          "author": "Cointelegraph by Zoltan Vardai",
+          "description": "ビットコイン保有者が損失を確定する動きは、過去3番目の長さを記録した。12月初めのパニック売りが一服した一方、新たな買い手は乏しいと暗号資産ファンドの運用責任者は指摘する。",
+          "link": "https://cointelegraph.jp/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-22T22:02:00.000Z",
+          "wordCount": 234,
+          "title": "ビットコイン、22日に4万5000ドル台を回復 45日続いた損失確定が一服、新規の買いは鈍く",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M72H4DJ226BDHE1MFZ2MJ0XJ/analysis-psychoanalyst2-1.jpg",
+            "length": "279835",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M72H4DJ226BDHE1MFZ2MJ0XJ/analysis-psychoanalyst2-1.jpg"
+        },
         {
           "id": "https://cointelegraph.jp/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything",
           "author": "Cointelegraph by Andrew Fenton",
@@ -2277,36 +2382,6 @@
             "type": "image/png"
           },
           "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0DK1MEVPJT6H4HB4B2BWJZ/congress-green-glow"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/tokenized-stocks-find-unlikely-growth-engine-memecoins",
-          "author": "Cointelegraph by Isabelle Castro",
-          "description": "分散型取引所での株式トークンの現物売買高は、2026年に898億ドル（約14兆5624億円）に膨らんだ。取引を押し上げたのは、企業の成長に期待する投資家ばかりではなかった。",
-          "link": "https://cointelegraph.jp/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-18T11:36:00.000Z",
-          "wordCount": 230,
-          "title": "DEXで株式トークンの現物売買高が約108倍 エヌビディア株トークンでミームコインを買う人たち",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XTT45HF7DNVDFWQYX09A81/memecoin-rain.png",
-            "length": "3898438",
-            "type": "image/png"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XTT45HF7DNVDFWQYX09A81/memecoin-rain.png"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
-          "author": "Cointelegraph by Nate Kostar",
-          "description": "イーサリアムのレイヤー2「Base」が、量子コンピューターに備えてウォレットやアプリの対応をそろえる。レジャーやユニスワップも参加し、1月に作業を始める。",
-          "link": "https://cointelegraph.jp/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-18T10:27:00.000Z",
-          "wordCount": 223,
-          "title": "Base、耐量子アカウントを2027年1～3月に導入へ コインベースなど33者が参加、今の資金移動は不要",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png",
-            "length": "1594635",
-            "type": "image/png"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png"
         }
       ]
     },
@@ -2714,66 +2789,6 @@
           "wordCount": 4855,
           "title": "仮想通貨ETF、NISA成長投資枠の対象外に｜2027年度税制改正大綱に明記、解禁後も非課税枠は使えず",
           "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MA52SF6N6RQKVVAES6SGN2WQ.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174310",
-          "author": "Crypto Times 編集部",
-          "description": "米投資会社モルガン・クリーク・キャピタルのマーク・ユスコCEOは、ビットコインを保有する上場企業の株や社債を割安な価格で買うファンドを年明けに立ち上げる可能性があると明らかにしました。米国時間17日に配信された仮想通貨番 […]\n投稿 投げ売りされたビットコイン保有企業を買うファンド、米著名投資家が検討 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-prominent-u-s-investor-considers-fund-to-buy-companies-holding-bitcoin-sold-at-fire-sale-prices/",
-          "publishedOn": "2026-12-18T11:40:54.000Z",
-          "wordCount": 4720,
-          "title": "投げ売りされたビットコイン保有企業を買うファンド、米著名投資家が検討",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M61MCCC4NTY4ESFVD09PR08S.01M61MCCK8C8YK3K5EP4PG5CK9.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174309",
-          "author": "Crypto Times 編集部",
-          "description": "米運用会社アーク・インベストのキャシー・ウッドCEOはAIによる暗号解読への懸念でビットコインが急落したあとも、仮想通貨関連株の持ち高をほとんど減らしていないと明かしました。 売ったのは確信度の低い銘柄のごく一部です。ウ […]\n投稿 米著名ファンド、ビットコイン急落でも仮想通貨関連株をほぼ売らず は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-ceo-of-prominent-u-s-fund-has-sold-almost-none-of-his-cryptocurrency-related-stocks-despite-bitcoins-sharp-drop/",
-          "publishedOn": "2026-12-18T11:21:59.000Z",
-          "wordCount": 4722,
-          "title": "米著名ファンド、ビットコイン急落でも仮想通貨関連株をほぼ売らず",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M61NRGG4ZHGBAQHV8V0NQRQQ.01M61NRGSEHR7ZDAAPGMVGCN2R.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174308",
-          "author": "Crypto Times 編集部",
-          "description": "メタプラネット（東証スタンダード：3350）は18日、同日開いた臨時株主総会で出席した株主の議決権が定足数に届かず、議案を審議できなかったと発表しました。総会は延期となり、12月30日午前10時からオンラインのみで延会を […]\n投稿 メタプラネット臨時株主総会、定足数に届かず12月30日に延会｜出席30.61%で37万個不足、事前行使の95%超は賛成 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-metaplanet-egm-quorum-adjourned-1218/",
-          "publishedOn": "2026-12-18T09:49:56.000Z",
-          "wordCount": 4880,
-          "title": "メタプラネット臨時株主総会、定足数に届かず12月30日に延会｜出席30.61%で37万個不足、事前行使の95%超は賛成",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MA48C81M6021FP1WSB9YDMPM.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174307",
-          "author": "Crypto Times 編集部",
-          "description": "米マイクロン・テクノロジーが日本時間18日朝に発表した2026年9〜11月期決算で、NAND型フラッシュメモリーの売上高は166億ドルと過去最高を更新しました。前四半期比18％増、前年同期比505％増です。 出荷量は供給 […]\n投稿 キオクシアに追い風？マイクロンのNAND売上が過去最高、スポット価格は2週間で26％安 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-a-tailwind-for-kioxia-microns-nand-sales-hit-record-high-spot-prices-down-26-in-two-weeks/",
-          "publishedOn": "2026-12-18T09:49:02.000Z",
-          "wordCount": 4728,
-          "title": "キオクシアに追い風？マイクロンのNAND売上が過去最高、スポット価格は2週間で26％安",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M40R7M7BDS48F3M2EHNMVB5B.01M40R7MC8MNDJBC7WSRRQY45X.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174306",
-          "author": "Crypto Times 編集部",
-          "description": "自民党と日本維新の会は12月18日、2027年度の与党税制改正大綱を決定し、信託型ステーブルコインの保有者に関する調書の提出義務を撤廃する方針を盛り込みました。 対象となるのは資金決済法上の「特定信託受益権」に係る信託で […]\n投稿 自民・維新、信託型ステーブルコインの調書提出義務を撤廃へ は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-ldp-and-japan-innovation-party-to-abolish-mandatory-reporting-requirements-for-trust-based-stablecoins/",
-          "publishedOn": "2026-12-18T08:51:28.000Z",
-          "wordCount": 4723,
-          "title": "自民・維新、信託型ステーブルコインの調書提出義務を撤廃へ",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MA45FZQW04RVRVTFT1X4HV2H.01MA45G5ZCAXFZ5NND5KYF64TG.jpeg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174305",
-          "author": "Crypto Times 編集部",
-          "description": "日本銀行は12月18日、金融政策決定会合で政策金利を従来の1.25％から1.5％へ引き上げることを決定しました。1995年以来、約31年ぶりの高水準となります。 利上げは今年9月以来3カ月ぶりで年間3回の利上げはバブル期 […]\n投稿 日銀、政策金利を1.5%に引き上げ｜約31年ぶりの高水準に は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-bank-of-japan-raises-policy-interest-rate-to-1-5/",
-          "publishedOn": "2026-12-18T08:14:24.000Z",
-          "wordCount": 4726,
-          "title": "日銀、政策金利を1.5%に引き上げ｜約31年ぶりの高水準に",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M682GB1F42117T6BREQAZZR4.01M682GB8RWQYX99QXJQ69GN93.webp-1536w.webp"
         }
       ]
     }

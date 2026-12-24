@@ -625,6 +625,126 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=753439",
+          "author": "菊谷ルイス",
+          "description": "データ分析企業クリプトクアントの22日付レポートによると、ビットコインの量子コンピュータ対策は主要2案に絞られた。新型アドレスなど3要素で一致する一方、現行の署名方式だけの送金を認めるかで対立が続く。導入時期は決まっていない。",
+          "link": "https://coinpost.jp/?p=753439",
+          "publishedOn": "2026-12-24T00:20:49.000Z",
+          "wordCount": 3191,
+          "title": "ビットコイン量子対策の主要2案、現行署名の扱いで対立＝クリプトクアント",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/12/quantum-chip-google.jpeg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/12/quantum-chip-google.jpeg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753442",
+          "author": "K.Kobayashi",
+          "description": "プロジェクト・イレブンは、仮想通貨イーサリアムの規格ERC-20で発行されるトークンのAI・量子リスクを調べることができるツールを発表。初期分析の結果も説明した。",
+          "link": "https://coinpost.jp/?p=753442",
+          "publishedOn": "2026-12-23T23:45:38.000Z",
+          "wordCount": 3177,
+          "title": "USDTなど80銘柄のERC-20トークンの管理者鍵に量子リスク、プロジェクト・イレブンが分析ツール発表",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-new-logo-sep19.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-new-logo-sep19.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753423",
+          "author": "菊谷ルイス",
+          "description": "米金融大手モルガン・スタンレーのストラテジストは、ビットコインの量子コンピュータ対策が、分散型の運営のためイーサリアムやソラナにやや後れていると述べた。デジタル資産の投資根拠は崩れないという。",
+          "link": "https://coinpost.jp/?p=753423",
+          "publishedOn": "2026-12-23T22:50:34.000Z",
+          "wordCount": 3183,
+          "title": "ビットコインの量子対策、分散型ゆえ他の主要銘柄にやや後れ＝モルガン・スタンレー",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2022/08/morgan_stanley1.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2022/08/morgan_stanley1.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753424",
+          "author": "菊谷ルイス",
+          "description": "国税庁が暗号資産の税務FAQを改訂した。2026年分以降、総平均法や移動平均法といった評価方法の届出や変更申請が、青色申告決算書や収支内訳書への記入でできる。",
+          "link": "https://coinpost.jp/?p=753424",
+          "publishedOn": "2026-12-23T21:55:36.000Z",
+          "wordCount": 3170,
+          "title": "暗号資産の損益計算方法の届出、確定申告書類で可能に＝国税庁",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/Tax040930_shutterstock_ID2559049173-1.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/Tax040930_shutterstock_ID2559049173-1.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753425",
+          "author": "菊谷ルイス",
+          "description": "ブロックストリームの研究責任者ジョナス・ニック氏は、アンソロピックのビットコイン量子対策研究の多くが、開発者の取り組みと重なると述べた。署名方式の安全性の証明には新しい成果もあるとしつつ、専門家の確認が必要だと指摘した。",
+          "link": "https://coinpost.jp/?p=753425",
+          "publishedOn": "2026-12-23T21:40:38.000Z",
+          "wordCount": 3182,
+          "title": "アンソロピックのビットコイン量子研究、多くは開発者が着手済み＝ブロックストリーム幹部",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/quantum-bitcoin-new-proposal.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/quantum-bitcoin-new-proposal.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753426",
+          "author": "菊谷ルイス",
+          "description": "米リップル社とXRPレジャー財団は、量子攻撃に備えた新たな電子署名を2027年3月末までにバリデーターの投票にかける目標を発表した。メインネットの全面移行は2027年を通じて進め、XRP保有者の対応は現時点で不要だ。",
+          "link": "https://coinpost.jp/?p=753426",
+          "publishedOn": "2026-12-23T21:25:40.000Z",
+          "wordCount": 3247,
+          "title": "XRPレジャー、耐量子署名の導入可否を2027年3月末までに投票へ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/HaPEW25WoAAu_pu.jpeg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/HaPEW25WoAAu_pu.jpeg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753427",
+          "author": "菊谷ルイス",
+          "description": "アンソロピックのAI「クロード」がビットコインの量子コンピュータ対策の旧案を分析し、予備の署名が形だけになりうる抜け道と、ブロックの検証時間が延びうる点を課題に挙げた。抜け道は18日公表の改訂版で解消している。",
+          "link": "https://coinpost.jp/?p=753427",
+          "publishedOn": "2026-12-23T20:50:42.000Z",
+          "wordCount": 3190,
+          "title": "アンソロピックのAI、ビットコイン量子攻撃対策の旧案に抜け道を指摘　改訂版で解消",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin-risk.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin-risk.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753417",
+          "author": "菊谷ルイス",
+          "description": "UAE王族側が、トランプ大統領の共同所有する仮想通貨企業ワールド・リバティの株式49％を米慈善信託に寄付したことが報じられた。米民主党は、年明けから議会でこの投資を調査する意向だ。",
+          "link": "https://coinpost.jp/?p=753417",
+          "publishedOn": "2026-12-23T20:00:48.000Z",
+          "wordCount": 3188,
+          "title": "UAE王族側、米民主党の調査を前にトランプ系仮想通貨企業の持ち株を全て寄付",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/02/world-liberty-ondo.jpeg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/02/world-liberty-ondo.jpeg"
+        },
+        {
           "id": "https://coinpost.jp/?p=753348",
           "author": "Enzo",
           "description": "バイナンスリサーチは23日、アンソロピックが公開したビットコイン量子対策案の検証ノートについて、主要9論点のうち5つは開発者が対応済みか作業中だと評価した。安全装置の削除など重なる論点と、検証用テストなど新たな貢献とされた4項目を整理する。",
@@ -1418,21 +1538,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/06/coinpost20200624_2.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/06/coinpost20200624_2.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=752863",
-          "author": "A.Yamada",
-          "description": "ヴァンエックはビットコインの12か月見通しを「慎重ながら楽観的」と発表。30日間で37%下落した背景を分析し、1月末の耐量子化の草案が試金石になると指摘した。",
-          "link": "https://coinpost.jp/?p=752863",
-          "publishedOn": "2026-12-19T11:00:49.000Z",
-          "wordCount": 3220,
-          "title": "ヴァンエック、ビットコインの12か月見通しは「慎重ながら楽観的」 耐量子化の進展が焦点",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/06/vaneck-new-etf-new-progress.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/06/vaneck-new-etf-new-progress.jpg"
         }
       ]
     },
@@ -1838,6 +1943,66 @@
       "feedUrl": "https://jp.cointelegraph.com/rss",
       "siteUrl": "https://cointelegraph.jp",
       "articles": [
+        {
+          "id": "https://cointelegraph.jp/markets/anthropic-stock-token-turnover-tops-nvidia-apple-tesla-combined-kraken",
+          "author": "Cointelegraph",
+          "description": "アンソロピックの株価に連動する「ANTx」の売買代金は、取引開始から12月23日までで米テック大手3社の株式トークンの合計を12.6％上回った。ただし、最初の2日分を除くと結果は逆転する。",
+          "link": "https://cointelegraph.jp/markets/anthropic-stock-token-turnover-tops-nvidia-apple-tesla-combined-kraken?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-24T00:12:00.000Z",
+          "wordCount": 261,
+          "title": "Claude開発元の株トークン、クラーケンで約152億円の売買 エヌビディア・アップル・テスラの合計超え",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHWM8W4Z7TB5815ZA3PP942/article-covers-213304-anthropic-183b-valuation-claude-ai-crypto-adoption-1.jpg",
+            "length": "363739",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHWM8W4Z7TB5815ZA3PP942/article-covers-213304-anthropic-183b-valuation-claude-ai-crypto-adoption-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report",
+          "author": "Cointelegraph by Nate Kostar",
+          "description": "野村ホールディングス傘下のレーザー・デジタルで、取引縮小後に幹部の退社が相次いだ。売却を検討していると報じられた同社は、暗号資産ファンドの運用や企業への投資を続けている。",
+          "link": "https://cointelegraph.jp/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-23T23:39:00.000Z",
+          "wordCount": 277,
+          "title": "野村の暗号資産子会社、取引の大半を停止 ドバイでは勤務中にラケット競技に興じる社員もと報道",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFBMWZVCCDM2Q76MAPH7M5C/hi-blockchain-in-sport-is-seeing-use-cases-now-not-just-talk-about-the-tech.png",
+            "length": "1790626",
+            "type": "image/png"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFBMWZVCCDM2Q76MAPH7M5C/hi-blockchain-in-sport-is-seeing-use-cases-now-not-just-talk-about-the-tech.png"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/paribu-13-6-million-hot-wallet-theft-withdrawals",
+          "author": "Cointelegraph by Helen Partz",
+          "description": "トルコの暗号資産取引所パリブが、不正出金で流出した約1360万ドル（約22億円）のうち約990万ドル（約16億円）がイーサリアム上の17のウォレットに残っていると明らかにした。",
+          "link": "https://cointelegraph.jp/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-23T22:51:00.000Z",
+          "wordCount": 264,
+          "title": "暗号資産取引所パリブで1360万ドル流出、12分間に39件 顧客の損失は全額補償、ビットコインなどの出金を再開",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAH8YFKQQPS3K33E9T54K2P2/hand-coin-laptop-hack-crypto.jpg",
+            "length": "574370",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAH8YFKQQPS3K33E9T54K2P2/hand-coin-laptop-hack-crypto.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review",
+          "author": "Cointelegraph by Zoltan Vardai",
+          "description": "アンソロピックがビットコインの予備署名案を検証した結果を公表。ビットコインは上げ幅を縮めた後も前日比5.7％高を保ち、ジーキャッシュは時価総額上位100銘柄で上昇率トップに立った。",
+          "link": "https://cointelegraph.jp/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-23T22:03:00.000Z",
+          "wordCount": 285,
+          "title": "ビットコイン、23日に一時4万9000ドル突破 Claudeが量子攻撃への備えを検証、ジーキャッシュは19％超上昇",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M45MNAH6T9X0V6SRTWP10EC6/bitcoin-lazer-eyes-and-bull-run-graph-6.jpg",
+            "length": "748491",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M45MNAH6T9X0V6SRTWP10EC6/bitcoin-lazer-eyes-and-bull-run-graph-6.jpg"
+        },
         {
           "id": "https://cointelegraph.jp/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov",
           "author": "Cointelegraph by Yohan Yu",
@@ -2647,36 +2812,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA502FRBQ7RZ74756ZM4KGB5/people-street-bitcoin.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia",
-          "author": "Cointelegraph by Felix Ng",
-          "description": "豪州で条件を満たす個人投資家は、ビットコインなどに加え、株式や原油、金に連動する先物を取引できる。レバレッジの上限は株式が5倍、商品が20倍となる。",
-          "link": "https://cointelegraph.jp/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-19T12:26:00.000Z",
-          "wordCount": 226,
-          "title": "コインベース、豪州の個人向けに無期限先物 暗号資産は最大2倍、テスラやスペースX、金も対象に",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg",
-            "length": "287166",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/perps-okx-22x-surge-europe-2026",
-          "author": "Cointelegraph by Helen Partz",
-          "description": "暗号資産取引所OKXの欧州法人は、規制下で4月に始めた先物「X-Perps」が取引高の伸びをけん引したと説明する。コインベースやクラーケンも同じ市場を狙う。",
-          "link": "https://cointelegraph.jp/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-19T09:58:00.000Z",
-          "wordCount": 223,
-          "title": "OKX、欧州の取引高が前年比22倍に 急増の主因は満期5年の先物、欧州法人トップが明かす",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu.jpg",
-            "length": "468073",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA44VTJNK152NDP15Y7MQENN/cross-border-transaction-crypto-eu.jpg"
         }
       ]
     },
@@ -2685,6 +2820,36 @@
       "feedUrl": "https://crypto-times.jp/feed",
       "siteUrl": "https://crypto-times.jp/",
       "articles": [
+        {
+          "id": "https://crypto-times.jp/?p=174372",
+          "author": "Crypto Times 編集部",
+          "description": "トルコの大手取引所Paribuは、ホットウォレットから約1,360万ドル、日本円で約22億円相当の資産が不正に引き出されたと明らかにしました。創業者でCEOのヤシン・オラル氏がXで説明したもので、損失は全額をParibu […]\n投稿 トルコの取引所Paribu、ホットウォレットから約1,360万ドル流出｜損失は全額補償、出金は順次再開 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-paribu-hot-wallet-hack-1224/",
+          "publishedOn": "2026-12-23T21:30:00.000Z",
+          "wordCount": 3715,
+          "title": "トルコの取引所Paribu、ホットウォレットから約1,360万ドル流出｜損失は全額補償、出金は順次再開",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAHY9MMZPX3JRHH912F8EH0J.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174371",
+          "author": "Crypto Times 編集部",
+          "description": "政府が2027年度予算案と同時にまとめる2026年度の第2次補正予算案は、一般会計の歳出総額が14兆1,000億円程度になる見通しです。共同通信とNHKが23日に報じました。 防衛力を強めるための「防衛力強化資金」に3兆 […]\n投稿 第2次補正予算案は14.1兆円｜防衛3.7兆円・ガソリン補助1.7兆円、個人向け国債は1,000円から は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-japan-second-supplementary-budget-jgb-retail-1224/",
+          "publishedOn": "2026-12-23T21:00:00.000Z",
+          "wordCount": 3728,
+          "title": "第2次補正予算案は14.1兆円｜防衛3.7兆円・ガソリン補助1.7兆円、個人向け国債は1,000円から",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAHY9KPTEBPGYABH7WHQ3M97.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174370",
+          "author": "Crypto Times 編集部",
+          "description": "SpaceXが2027年に約2,500億ドル、日本円で約40兆円分のエヌビディア製チップを買う見通しだと、米紙ニューヨーク・タイムズが米国時間23日に報じました。エヌビディアが見込む同年の売上高約7,000億ドルの約3分 […]\n投稿 SpaceX、2027年にエヌビディア製チップ2,500億ドル購入か｜NYT報道、売上高見通しの約3分の1 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-spacex-nvidia-250b-chips-2027-1224/",
+          "publishedOn": "2026-12-23T20:30:00.000Z",
+          "wordCount": 3739,
+          "title": "SpaceX、2027年にエヌビディア製チップ2,500億ドル購入か｜NYT報道、売上高見通しの約3分の1",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAHY9JXP6439DX7XD4Q8R19W.jpg-1536w.webp"
+        },
         {
           "id": "https://crypto-times.jp/?p=174369",
           "author": "Crypto Times 編集部",

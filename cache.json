@@ -625,6 +625,21 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=753632",
+          "author": "菊谷ルイス",
+          "description": "21sharesが、HYPEの2倍レバレッジ型など米国上場の仮想通貨ETF6本を清算すると発表した。取引は2027年1月4日に終了し、8日に清算する予定で、未売却の保有分は純資産価値で自動的に現金化される。",
+          "link": "https://coinpost.jp/?p=753632",
+          "publishedOn": "2026-12-24T19:00:13.000Z",
+          "wordCount": 3184,
+          "title": "21shares、HYPE2倍レバレッジ型など仮想通貨ETF6本を1月に提供終了へ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/06/bitcoin-etf-sosovalue-.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/06/bitcoin-etf-sosovalue-.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=753602",
           "author": "Enzo",
           "description": "ロシア最大手銀行スベルバンクは24日、銀行アプリでビットコイン（BTC）とイーサリアム（ETH）の売買を全顧客に開放したと発表。ウォレット開設の申請は4万件を超えた。USDTの追加時期や、一般投資家に課される年間購入上限も伝える。",
@@ -3267,66 +3282,6 @@
             "type": "image/png"
           },
           "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png"
-        },
-        {
-          "id": "https://cointelegraph.jp/markets/nvidia-stock-token-nvdax-dividend-three-weeks-before-payday",
-          "author": "Cointelegraph",
-          "description": "エヌビディア株に連動する「NVDAx」では、12月2日に配当分が保有残高に反映された。1株当たりの配当は前回と同額なのに、残高の増加率は9月の約1.43倍になった。",
-          "link": "https://cointelegraph.jp/markets/nvidia-stock-token-nvdax-dividend-three-weeks-before-payday?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-20T07:31:53.000Z",
-          "wordCount": 206,
-          "title": "エヌビディアの配当は23日 株トークンにはなぜ3週間も早く反映されたのか",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA93QPHZAH32X9PG2KS7YNKD/nvidia-stock-token-dividend-nvdax.jpg",
-            "length": "490290",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA93QPHZAH32X9PG2KS7YNKD/nvidia-stock-token-dividend-nvdax.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations",
-          "author": "Cointelegraph by Zoltan Vardai",
-          "description": "フランスの2027年予算から暗号資産を巡る3つの提案が外れた。別の法案では、自己管理ウォレットの申告基準を予算審議時の案の半額とし、年末以外の残高も対象にしている。",
-          "link": "https://cointelegraph.jp/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-20T05:41:00.000Z",
-          "wordCount": 236,
-          "title": "フランス、ステーブルコイン交換益への課税見送り 自己管理ウォレットの申告義務とともに別法案で再浮上",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg",
-            "length": "377012",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/markets/apple-stock-token-turnover-falls-89-percent-nvidia-trades-kraken",
-          "author": "Cointelegraph",
-          "description": "クラーケンで週末の24時間に成立したアップル株トークンの売買は、前週の約2億700万円から約2303万円に減った。前週に309回現れた同じ金額の組み合わせが、今回は一度も見られなかった。",
-          "link": "https://cointelegraph.jp/markets/apple-stock-token-turnover-falls-89-percent-nvidia-trades-kraken?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-20T04:19:45.000Z",
-          "wordCount": 206,
-          "title": "アップル株トークンの売買代金89％減 週末のクラーケン、取引件数でエヌビディアが逆転",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA8TPSZWQ0SS2R1DTD5H8DCN/apple-nvidia-weekend-stock-tokens.jpg",
-            "length": "217641",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA8TPSZWQ0SS2R1DTD5H8DCN/apple-nvidia-weekend-stock-tokens.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization",
-          "author": "Cointelegraph by Nate Kostar",
-          "description": "米ブリッシュとエクイニティが、証券口座で持つ株式とブロックチェーン上の株式をリアルタイムで相互に切り替える仕組みを開発した。株主の権利や発行済み株式数は変わらないという。",
-          "link": "https://cointelegraph.jp/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-20T03:06:00.000Z",
-          "wordCount": 223,
-          "title": "証券口座の株をウォレットに移す計画が前進 米SEC担当部門、条件付きで執行措置を勧告せず",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png",
-            "length": "1468212",
-            "type": "image/png"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png"
         }
       ]
     },
@@ -3335,6 +3290,46 @@
       "feedUrl": "https://crypto-times.jp/feed",
       "siteUrl": "https://crypto-times.jp/",
       "articles": [
+        {
+          "id": "https://crypto-times.jp/?p=174392",
+          "author": "よきょい",
+          "description": "12月24日、ビットコイン（BTC）の価格は763万円前後で推移しており、イーサリアム（ETH）は約24.8万円、ソラナ（SOL）は約9570円で取引されています。世界の暗号資産時価総額は293兆円で、ビットコインのドミ […]\n投稿 【今日の仮想通貨】クリスマスにBTC5万ドルなるか、サトシの110万BTCが動く日は来るか は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-crypto-update-20261224/",
+          "publishedOn": "2026-12-24T14:59:00.000Z",
+          "wordCount": 4831,
+          "title": "【今日の仮想通貨】クリスマスにBTC5万ドルなるか、サトシの110万BTCが動く日は来るか",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAMJPHH0YDBM0BW18V66KNDB.01MAMJPHYX62B48VYEGHJM86N4.png-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174391",
+          "author": "よきょい",
+          "description": "ビットコインは12月24日夜から25日未明（日本時間）にかけて上昇し、一時4万9,800ドル台（約808万円）を付けました。12月10日以来約2週間ぶりの高値圏です。節目の5万ドルが目前に迫るなか、25日午後5時には大規 […]\n投稿 クリスマスにビットコイン5万ドルなるか｜1.6兆円の満期が控える は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-bitcoin-50k-christmas-expiry/",
+          "publishedOn": "2026-12-24T14:43:00.000Z",
+          "wordCount": 4815,
+          "title": "クリスマスにビットコイン5万ドルなるか｜1.6兆円の満期が控える",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAMJCZ7PF1V009PE7JGC51HT.01MAMJCZMBTWBYSMB051C5MVW0.png-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174389",
+          "author": "よきょい",
+          "description": "ビットコインの生みの親サトシ・ナカモトが持つとされる約110万BTCについて、ブロックストリームのアダム・バックCEOが「彼は動かすと思う」との見方を示しました。12月20日のXへの投稿です。現在の価格では約8兆4,00 […]\n投稿 眠る8.4兆円のビットコイン、動かすのはサトシ本人なのか？ は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-adam-back-satoshi-coins/",
+          "publishedOn": "2026-12-24T14:34:00.000Z",
+          "wordCount": 4770,
+          "title": "眠る8.4兆円のビットコイン、動かすのはサトシ本人なのか？",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAMHWET7QG4YETH9HGBB8PAB.01MAMHWF0PR4JYDQ9N15NYHQS3.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174390",
+          "author": "よきょい",
+          "description": "GMOインターネットは12月24日、FXの自動売買などに使われるサービス「お名前.com デスクトップクラウド」を同日付で終了したと発表しました。10月の不正アクセスを受け全プランを停止していたものです。影響を受けた可能 […]\n投稿 FX自動売買のGMOサーバー終了、預けたデータは原則戻らず は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-gmo-desktop-cloud-shutdown/",
+          "publishedOn": "2026-12-24T14:00:00.000Z",
+          "wordCount": 2647,
+          "title": "FX自動売買のGMOサーバー終了、預けたデータは原則戻らず",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAGH4YGN75GFYF1AX4T3EZ0Z.01MAGH4YN6NMNP7436QP7ZJVJG.webp-1536w.webp"
+        },
         {
           "id": "https://crypto-times.jp/?p=174388",
           "author": "Crypto Times 編集部",
@@ -3984,26 +3979,6 @@
           "wordCount": 4715,
           "title": "仮想通貨の外部送金に制限か｜「適格ウォレット制度」提言",
           "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAB8C926P23WZW9B4QEEHEVW.01MAB8CA3XR2TJ9J458K7D9BR5.png-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174322",
-          "author": "Crypto Times 編集部",
-          "description": "今週の金融市場は、日本と欧州、英国の中央銀行の判断と、米国の半導体株の急反発が重なりました。18日までの1週間で、ナスダック総合指数は5.5%、S&P500は3.3%、ダウ平均は1.2%上げています。日経平均株価は週間で […]\n投稿 【今週のマクロ経済】日銀が1.5%に利上げ、日経平均は週間2,917円高で6万円台｜米株は半導体主導で反発、来週は米GDPとPCE は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-weekly-macro-20261220/",
-          "publishedOn": "2026-12-20T04:00:00.000Z",
-          "wordCount": 5062,
-          "title": "【今週のマクロ経済】日銀が1.5%に利上げ、日経平均は週間2,917円高で6万円台｜米株は半導体主導で反発、来週は米GDPとPCE",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MA8GZRVSQTPMY9JFC39MZG16.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174321",
-          "author": "Crypto Times 編集部",
-          "description": "今週の仮想通貨市場は、週の半ばに大きく下げた後、週末にかけて値を戻しました。ビットコインは17日3時ごろに4万2,667ドルまで下げた後に持ち直し、日本時間20日10時23分時点で4万6,932ドル、日本円で約759万円 […]\n投稿 【今週の相場】BTCは1週間で2%安の4.7万ドル前後｜一時4.3万ドル割れから持ち直し、ETFは5日間で約9億ドル流出 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-weekly-market-review-20261220/",
-          "publishedOn": "2026-12-20T03:00:00.000Z",
-          "wordCount": 4974,
-          "title": "【今週の相場】BTCは1週間で2%安の4.7万ドル前後｜一時4.3万ドル割れから持ち直し、ETFは5日間で約9億ドル流出",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MA8GZR4304FBFYV6XSKC5EX7.jpg-1536w.webp"
         }
       ]
     }

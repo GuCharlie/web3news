@@ -625,6 +625,81 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=753898",
+          "author": "菊谷ルイス",
+          "description": "ビットコイン採掘企業などが商業稼働させたAI向け設備が約1.5ギガワットに達した。貸し手6社の開示分では73％を米コアウィーブが借りており、米ライオットは契約容量の約2％でしか賃料収入を確認できていない。",
+          "link": "https://coinpost.jp/?p=753898",
+          "publishedOn": "2026-12-26T00:00:28.000Z",
+          "wordCount": 3176,
+          "title": "ビットコイン採掘企業のAIデータセンター、原発約1.5基分の規模が収益化＝2026年12月時点",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/bitcoin-mining-hashrate-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/bitcoin-mining-hashrate-1.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753900",
+          "author": "菊谷ルイス",
+          "description": "米銀大手JPモルガンが開示したストラテジー株は9月末に約85万株と、昨年末から約7割増えた。顧客の運用資産を含むためJPモルガン自体が強気とは限らず、その後の株価下落で評価額は6割近く減った計算だ。",
+          "link": "https://coinpost.jp/?p=753900",
+          "publishedOn": "2026-12-25T22:40:32.000Z",
+          "wordCount": 3175,
+          "title": "JPモルガンのストラテジー株保有、9カ月で7割増も強気とは限らず",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2022/02/JPMorgan-Logo.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2022/02/JPMorgan-Logo.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753901",
+          "author": "菊谷ルイス",
+          "description": "SBIグローバルアセットマネジメントは、円建てMMFをトークン化した「JYM」を2027年1月15日からシンガポールで提供する予定だ。海外の適格投資家が24時間365日取引でき、円建てステーブルコインJPYSCでの決済も検討する。",
+          "link": "https://coinpost.jp/?p=753901",
+          "publishedOn": "2026-12-25T22:15:33.000Z",
+          "wordCount": 3187,
+          "title": "SBI、海外投資家が24時間取引できる円建てMMFをブロックチェーン上で提供へ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2021/09/singapore0930211.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2021/09/singapore0930211.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753902",
+          "author": "菊谷ルイス",
+          "description": "政府は25日、暗号資産ETFをNISA成長投資枠から除外する2027年度税制改正大綱を閣議決定した。信託型ステーブルコインの調書提出は不要となり、海外金融機関が受け取る証拠金利子の非課税特例には一定の暗号資産デリバティブ取引が加わる。",
+          "link": "https://coinpost.jp/?p=753902",
+          "publishedOn": "2026-12-25T21:15:40.000Z",
+          "wordCount": 3169,
+          "title": "政府、暗号資産ETFをNISA成長投資枠から除外する税制改正大綱を閣議決定",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/japan-crypto-tax-2027.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/japan-crypto-tax-2027.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753897",
+          "author": "菊谷ルイス",
+          "description": "高市首相は25日、優先度の高い政府システムの暗号技術を、2031年までに量子コンピュータでも解読が困難な方式へ移行するよう指示した。ビットコインなど暗号資産にも共通する解読リスクへの備えで、政府は2026年度中に工程表を策定する方針だ。",
+          "link": "https://coinpost.jp/?p=753897",
+          "publishedOn": "2026-12-25T20:55:19.000Z",
+          "wordCount": 3181,
+          "title": "高市首相、優先度の高い政府システムに2031年までの量子コンピュータ対策を指示",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/07/Japan.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/07/Japan.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=753877",
           "author": "Enzo",
           "description": "オンチェーンアナリストのアクセル・アドラーJr.氏は25日、ビットコイン市場全体の含み損を示すMVRV Zスコアのマイナスが21日続いたと分析した。24日終値は4万9,213ドルで、短期保有者の実現価格を19.9％下回る。",
@@ -2500,26 +2575,6 @@
           "wordCount": 645,
           "title": "【12/21話題】ハイパーリキッドが耐量子署名方式をテストネットに導入、米SECが株式の注文保護規則を撤廃へなど（音声ニュース）",
           "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/21174732/424d390ea84e17198448e681b188790c.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=636077",
-          "author": "OtsugaShinya",
-          "description": "売上金を使って1円からZPGを取引可能に フリマアプリ「メルカリ」にて、暗号資産（仮想通貨）ジパングコイン（ZPG）の取引サービスが提供開始された。「メルカリ」提供のメルカリ社の子会社で、暗号資産やブロックチェーンに関す […]",
-          "link": "https://www.neweconomy.jp/posts/636077",
-          "publishedOn": "2026-12-21T09:10:38.000Z",
-          "wordCount": 618,
-          "title": "メルカリでジパングコイン（ZPG）取扱開始、コインチェック連携で計14銘柄に",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/21180937/aa9ed51b6767fe77bb6ea6188dde81d7.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=636065",
-          "author": "watanabeyousuke",
-          "description": "ロードマップ前倒しの発表から11日間で導入 金融機関向けのブロックチェーン「カントンネットワーク（Canton Network）」のメインネットで耐量子署名方式「ML-DSA-65」が利用可能になった。同チェーンの発展を […]",
-          "link": "https://www.neweconomy.jp/posts/636065",
-          "publishedOn": "2026-12-21T08:55:05.000Z",
-          "wordCount": 717,
-          "title": "カントンネットワーク、耐量子署名方式「ML-DSA-65」をメインネットに導入",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/21175501/00f5a7bd0b13d842080427097faf8b91.jpg"
         }
       ]
     },
@@ -2528,6 +2583,36 @@
       "feedUrl": "https://jp.cointelegraph.com/rss",
       "siteUrl": "https://cointelegraph.jp",
       "articles": [
+        {
+          "id": "https://cointelegraph.jp/news/coinbase-christmas-day-exploit-user-funds-safe",
+          "author": "Cointelegraph by Helen Partz",
+          "description": "米暗号資産取引所コインベースは25日、入金処理の不具合を悪用され、自社資金の一部を盗まれたと発表した。約8000万ドル（約129億円）の出金を指摘する報告との関連は明らかにしていない。",
+          "link": "https://cointelegraph.jp/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-25T23:23:00.000Z",
+          "wordCount": 279,
+          "title": "コインベース、入金処理の不具合で自社資金が流出 「顧客資産に影響なし」被害額は公表せず",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png",
+            "length": "2106210",
+            "type": "image/png"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png"
+        },
+        {
+          "id": "https://cointelegraph.jp/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in",
+          "author": "Cointelegraph by William Suberg",
+          "description": "ビットコインはクリスマスに一時5万667ドル（約820万円）まで上昇した。グラスノードの分析では、急落後にいったん上放れても、再び安値を割り込んだ例が目立つ。",
+          "link": "https://cointelegraph.jp/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-25T22:04:00.000Z",
+          "wordCount": 285,
+          "title": "ビットコイン、5万ドル回復でも底打ちに疑問 過去の急落後は7回中6回が3カ月以内に安値更新",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp",
+            "length": "143642",
+            "type": "image/webp"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp"
+        },
         {
           "id": "https://cointelegraph.jp/magazine/5-unsettling-ai-privacy-never-be-the-same",
           "author": "Cointelegraph by Felix Ng",
@@ -3562,21 +3647,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/markets/bitcoin-etf-inflows-one-percent-six-day-outflows",
-          "author": "Cointelegraph",
-          "description": "米ビットコイン現物ETFは18日、1260万ドル（約20億円）の流入超に転じた。週間純流出額9億240万ドル（約1454億円）の9割超を占めた2本が、金曜日には一転して流入を主導した。",
-          "link": "https://cointelegraph.jp/markets/bitcoin-etf-inflows-one-percent-six-day-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-21T10:37:00.000Z",
-          "wordCount": 204,
-          "title": "米ビットコインETF、7営業日ぶりに純流入 直前6営業日の流出分を埋めたのはわずか1.1％",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAA1V8X7GXC3XWHQSVQ7YFWV/bitcoin-etf-inflows-one-percent-six-day-outflows.jpg",
-            "length": "462159",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAA1V8X7GXC3XWHQSVQ7YFWV/bitcoin-etf-inflows-one-percent-six-day-outflows.jpg"
         }
       ]
     },
@@ -3585,6 +3655,26 @@
       "feedUrl": "https://crypto-times.jp/feed",
       "siteUrl": "https://crypto-times.jp/",
       "articles": [
+        {
+          "id": "https://crypto-times.jp/?p=174410",
+          "author": "Crypto Times 編集部",
+          "description": "高市早苗首相は25日、政府の情報システムで使う暗号を、量子コンピューターでも破られにくい新しい方式へ切り替えるよう関係閣僚に指示しました。優先度の高いシステムは2031年まで、それ以外も原則2035年までの移行を目指しま […]\n投稿 高市首相、政府の重要システムを2031年までに量子対策へ｜ビットコインと同じ種類の署名も置き換え対象 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-japan-government-post-quantum-2031-1226/",
+          "publishedOn": "2026-12-25T22:00:00.000Z",
+          "wordCount": 3763,
+          "title": "高市首相、政府の重要システムを2031年までに量子対策へ｜ビットコインと同じ種類の署名も置き換え対象",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAQ3P87CAKWT4FTAV8A6M1AP.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174411",
+          "author": "Crypto Times 編集部",
+          "description": "アラブ首長国連邦（UAE）の投資家が、トランプ家が計画する仮想通貨銀行の持株会社について、49%の持分を手放しました。CNBCが24日、事情を知る関係者の話として報じました。 この投資家は、UAEの国家安全保障顧問を務め […]\n投稿 UAEの投資家、トランプ家の仮想通貨銀行から撤退｜持分49%を手放す、WLFIは年初から95%安 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-uae-exits-trump-family-crypto-bank-wlfi-1226/",
+          "publishedOn": "2026-12-25T21:00:00.000Z",
+          "wordCount": 3784,
+          "title": "UAEの投資家、トランプ家の仮想通貨銀行から撤退｜持分49%を手放す、WLFIは年初から95%安",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAQ3P8ZD9FTCRW225JRXRFJT.jpg-1536w.webp"
+        },
         {
           "id": "https://crypto-times.jp/?p=174409",
           "author": "Crypto Times 編集部",

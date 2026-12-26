@@ -2,10 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://gucharlie.github.io/web3news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2026-12-26T18:36:41.913Z</updated>
+    <updated>2026-12-26T22:36:27.486Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://gucharlie.github.io/web3news/index.html"/>
     <link rel="self" href="https://gucharlie.github.io/web3news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[リドの委託先が不正アクセス被害 イーサリアムの検証業務を移管へ、stETH保有者の対応は不要]]></title>
+        <id>https://cointelegraph.jp/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach</id>
+        <link href="https://cointelegraph.jp/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound"/>
+        <updated>2026-12-26T22:03:00.000Z</updated>
+        <summary type="html"><![CDATA[リドがイーサリアムの検証を委託するローンチノーズで不正アクセスが発覚した。検証用の鍵に第三者がアクセスした形跡はない。被害拡大を防ぐために検証を止めた影響で、利用者のステーキング報酬が目減りする見通しだ。]]></summary>
+        <author>
+            <name>Cointelegraph by Ana Paula Pereira</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ビットコインが100万ドルになっても成功とは言えない？ ウォール街が買い進める今、問われる原点]]></title>
         <id>https://cointelegraph.jp/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary</id>
@@ -2744,170 +2754,6 @@
         <summary type="html"><![CDATA[暗号資産取引所ビットゲットの欧州法人が、EUの暗号資産市場規則に基づく認可を受けた。欧州経済領域でサービスを広げるための手続きを経て、専用の取引基盤を立ち上げる方針だ。]]></summary>
         <author>
             <name>Cointelegraph by Helen Partz</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[アプトス、耐量子署名の導入案に賛成100％ ウォレットのアドレスを変えずに移行可能へ]]></title>
-        <id>https://cointelegraph.jp/news/aptos-approves-post-quantum-signatures-100-support</id>
-        <link href="https://cointelegraph.jp/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound"/>
-        <updated>2026-12-22T09:24:00.000Z</updated>
-        <summary type="html"><![CDATA[アプトスの投票で3億990万APTを超える賛成票が集まった。新しい署名方式を利用するかは保有者自身が選べる。従来よりデータ量が増え、検証に時間がかかることが課題だ。]]></summary>
-        <author>
-            <name>Cointelegraph by Zoltan Vardai</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【今日の仮想通貨】株高でもBTCは戻らず、メタプラネット総会延期の注意事項とは]]></title>
-        <id>https://crypto-times.jp/?p=174351</id>
-        <link href="https://crypto-times.jp/news-crypto-update-20261222/"/>
-        <updated>2026-12-22T09:00:00.000Z</updated>
-        <summary type="html"><![CDATA[12月22日、ビットコイン（BTC）の価格は725万円前後で推移しており、イーサリアム（ETH）は約23.4万円、ソラナ（SOL）は約9200円で取引されています。世界の暗号資産時価総額は282兆円で、ビットコインのドミ […]
-投稿 【今日の仮想通貨】株高でもBTCは戻らず、メタプラネット総会延期の注意事項とは は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>よきょい</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットコインの暗号技術強化に向け2つの改良案「Waystone」と「Hashstone」公開]]></title>
-        <id>https://www.neweconomy.jp/?p=636365</id>
-        <link href="https://www.neweconomy.jp/posts/636365"/>
-        <updated>2026-12-22T08:53:15.000Z</updated>
-        <summary type="html"><![CDATA[コミュニティからの意見を受け提案内容を変更 ビットコイン（Bitcoin）の暗号技術のアップグレードを巡り、開発者らが2つの改良案「ウェイストーン（Waystone）」と「ハッシュストーン（Hashstone）」を公開し […]]]></summary>
-        <author>
-            <name>watanabeyousuke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[エヌビディアの配当はアップルより2セント少ない 株トークンの残高増加率はなぜ2.1倍になったのか]]></title>
-        <id>https://cointelegraph.jp/markets/nvidia-apple-dividends-stock-tokens-reinvestment</id>
-        <link href="https://cointelegraph.jp/markets/nvidia-apple-dividends-stock-tokens-reinvestment?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound"/>
-        <updated>2026-12-22T08:41:00.000Z</updated>
-        <summary type="html"><![CDATA[エヌビディアが23日に支払う配当は1株0.25ドル（約40円）。アップルの直近の配当を下回るが、株トークンで配当を再投資した際の残高の伸びは逆転した。米テック大手7社で年初からの増加率が首位だったのは、マイクロソフトだ。]]></summary>
-        <author>
-            <name>Cointelegraph</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[TISIとJDA、地域企業の社債ST活用拡大へ提携。2027年12月の発行目指す]]></title>
-        <id>https://www.neweconomy.jp/?p=636351</id>
-        <link href="https://www.neweconomy.jp/posts/636351"/>
-        <updated>2026-12-22T08:01:25.000Z</updated>
-        <summary type="html"><![CDATA[年間12件・100億円規模のST発行を目標に TISインテックグループのTISIとジャパンデジタルアセット（JDA）が、地域企業の資金調達を支援するため、業務提携契約を締結したと12月21日に発表した。両社は、セキュリテ […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[対中AI半導体「原則不許可」法案が可決、エヌビディアに逆風か]]></title>
-        <id>https://crypto-times.jp/?p=174349</id>
-        <link href="https://crypto-times.jp/news-us-ai-chip-export-bill/"/>
-        <updated>2026-12-22T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[米下院は12月21日（米国時間）、先端AI半導体の対中輸出を制限する「輸出管理近代化法案」を331対0で可決しました。上院は20日に全会一致で可決しており、法案はトランプ大統領の署名を待つ段階に入りました。反対票ゼロとい […]
-投稿 対中AI半導体「原則不許可」法案が可決、エヌビディアに逆風か は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>よきょい</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[32歳で急逝したオンド創業者の母に有利な判断 母親が自身をCEOに選任した手続きは有効と米紙報道]]></title>
-        <id>https://cointelegraph.jp/news/ondo-founder-mother-win-battle-control</id>
-        <link href="https://cointelegraph.jp/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound"/>
-        <updated>2026-12-22T07:58:00.000Z</updated>
-        <summary type="html"><![CDATA[オンド・ファイナンス創業者の死後、母親と経営陣の間で争いが続く。米紙によると、母親による取締役会の設置も有効とされた。CEO代行には引き続きイアン・デボーデ氏が就いている。]]></summary>
-        <author>
-            <name>Cointelegraph by Helen Partz</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[リミックスポイント、8000万円分のビットコイン追加購入。総保有量は約1686BTCに]]></title>
-        <id>https://www.neweconomy.jp/?p=636341</id>
-        <link href="https://www.neweconomy.jp/posts/636341"/>
-        <updated>2026-12-22T07:52:31.000Z</updated>
-        <summary type="html"><![CDATA[リミックスポイントがBTC追加購入 東証スタンダード上場企業のリミックスポイント（Remixpoint）が、暗号資産（仮想通貨）ビットコイン（BTC）を追加購入したと12月22日に発表した。 同社は10.73537310 […]]]></summary>
-        <author>
-            <name>TanakaShuya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットバンクとコインポスト、取扱銘柄の継続モニタリングで実証実験へ]]></title>
-        <id>https://www.neweconomy.jp/?p=636333</id>
-        <link href="https://www.neweconomy.jp/posts/636333"/>
-        <updated>2026-12-22T07:43:53.000Z</updated>
-        <summary type="html"><![CDATA[「CoinPost Terminal」で情報収集やリスク検知の実務利用を検証 国内暗号資産（仮想通貨）取引所を運営するビットバンクと、暗号資産・Web3メディア「コインポスト（CoinPost）」を運営するコインポストが […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[約500万円が245億円に、6年眠ったイーサリアム10万枚が移動]]></title>
-        <id>https://crypto-times.jp/?p=174348</id>
-        <link href="https://crypto-times.jp/news-ethereum-ico-whale-100k-eth/"/>
-        <updated>2026-12-22T07:43:18.000Z</updated>
-        <summary type="html"><![CDATA[6年以上動きのなかったイーサリアム（ETH）のウォレットから12月20日に10万ETHが移動しました。オンチェーン分析のルックオンチェーンが明らかにしたもので移動時の価値は約1億5,170万ドル（約245億円）です。 保 […]
-投稿 約500万円が245億円に、6年眠ったイーサリアム10万枚が移動 は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>よきょい</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[オープンAI、セキュリティ特化「GPT-6.2 Cyber」を一部顧客に提供開始]]></title>
-        <id>https://www.neweconomy.jp/?p=636327</id>
-        <link href="https://www.neweconomy.jp/posts/636327"/>
-        <updated>2026-12-22T07:36:37.000Z</updated>
-        <summary type="html"><![CDATA[ソースコードなしでも脆弱性の発見や修正に対応 米オープンAI（OpenAI）が、サイバーセキュリティに特化したAIモデル「GPT-6.2 Cyber」の一部顧客への提供開始を12月21日に発表した。 同モデルは、同社の汎 […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[キオクシア株、2.2兆円の自社株買い初日に逆行安｜なぜ下落？]]></title>
-        <id>https://crypto-times.jp/?p=174350</id>
-        <link href="https://crypto-times.jp/news-kioxia-stock-buyback-start-1221/"/>
-        <updated>2026-12-22T07:28:46.000Z</updated>
-        <summary type="html"><![CDATA[キオクシアホールディングスの株価は12月21日、前営業日比3.40%安の9,296円で取引を終えました。この日は、最大2.2兆円の自社株買いの取得期間が始まった初日です。朝方に9,833円まで上昇した後、下げに転じました […]
-投稿 キオクシア株、2.2兆円の自社株買い初日に逆行安｜なぜ下落？ は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>よきょい</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[メタプラ傘下の米スーパープラネット、ビットコイン追加購入。総保有数2176BTCに]]></title>
-        <id>https://www.neweconomy.jp/?p=636306</id>
-        <link href="https://www.neweconomy.jp/posts/636306"/>
-        <updated>2026-12-22T07:24:05.000Z</updated>
-        <summary type="html"><![CDATA[Superplanetが11週連続でBTC購入を開示 米ナスダック上場のスーパープラネット（Superplanet）が、暗号資産（仮想通貨）ビットコイン（BTC）を8BTC追加購入した。12月21日付で米証券取引委員会（ […]]]></summary>
-        <author>
-            <name>TanakaShuya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[アンソロピック、AIで発見した暗号技術の弱点を段階開示する枠組み策定中]]></title>
-        <id>https://www.neweconomy.jp/?p=636298</id>
-        <link href="https://www.neweconomy.jp/posts/636298"/>
-        <updated>2026-12-22T07:17:07.000Z</updated>
-        <summary type="html"><![CDATA[安全確保と暗号研究者への情報公開の両立を目指す 米AI開発企業のアンソロピック（Anthropic）が、暗号技術に関する研究成果を段階的に開示する枠組みを策定中であることを12月21日に明らかにした。 同社は、新たなAI […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[オープンAI、新プログラム「Voyager」発表。「GPT-Ada」を企業などに限定提供]]></title>
-        <id>https://www.neweconomy.jp/?p=636290</id>
-        <link href="https://www.neweconomy.jp/posts/636290"/>
-        <updated>2026-12-22T07:04:12.000Z</updated>
-        <summary type="html"><![CDATA[先端AIの活用と共同開発を支援 米AI開発企業オープンAI（OpenAI）が、企業や研究機関向けの新プログラム「オープンAIボイジャー（OpenAI Voyager）」を12月21日に発表した。同プログラムでは、最初のモ […]]]></summary>
-        <author>
-            <name>OtsugaShinya</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[パンテラ、仮想通貨は「恐怖のピーク」に近いと分析　一段安の可能性も]]></title>
-        <id>https://coinpost.jp/?p=753159</id>
-        <link href="https://coinpost.jp/?p=753159"/>
-        <updated>2026-12-22T07:00:36.000Z</updated>
-        <summary type="html"><![CDATA[パンテラ・キャピタルは12月の投資家向けレターで、AIが暗号技術を破るとの懸念について仮想通貨市場は「恐怖のピーク」に近いとの見方を示した。価格がさらに悪化する可能性にも言及。3つの脅威と耐量子暗号への移行を巡る同社の主張を整理する。]]></summary>
-        <author>
-            <name>Enzo</name>
         </author>
     </entry>
     <entry>

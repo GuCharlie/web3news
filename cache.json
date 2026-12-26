@@ -625,6 +625,21 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=753923",
+          "author": "菊谷ルイス",
+          "description": "将来の量子攻撃リスクがあるビットコイン約562万BTCのうち、27.2％の約153万BTCが289のアドレスに集中していることが、23日公開の調査で分かった。新しいアドレスへ移せば、リスクのある量を減らせる。",
+          "link": "https://coinpost.jp/?p=753923",
+          "publishedOn": "2026-12-26T07:00:31.000Z",
+          "wordCount": 3176,
+          "title": "将来の量子攻撃リスクがあるビットコイン、27％が289アドレスに集中",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin-risk.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin-risk.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=753914",
           "author": "A.Yamada",
           "description": "Four Pillarsが2026年の仮想通貨市場を振り返り、投機的取引と金融インフラへの成長集中や収益重視の傾向を指摘した。ビットコインの量子耐性の課題も解説する。",
@@ -1868,186 +1883,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/02/slack-imgs.com_.png"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/02/slack-imgs.com_.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753056",
-          "author": "Enzo",
-          "description": "イーサリアムのICO参加者とみられるウォレットが、10万ETH（約245億円）を20の新しいアドレスへ移した。動きは6年以上ぶり。取得額は約3万1,600ドルで、売却は確認されていない。12月に相次ぐ休眠仮想通貨の移動もまとめた。",
-          "link": "https://coinpost.jp/?p=753056",
-          "publishedOn": "2026-12-22T01:00:55.000Z",
-          "wordCount": 3267,
-          "title": "休眠6年超のイーサリアム10万ETH移動　約245億円相当",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/03/ethereum-whale-dumping_.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/03/ethereum-whale-dumping_.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753051",
-          "author": "A.Yamada",
-          "description": "米下院は、戦争や暗殺、個人の死に関する予測市場の賭けを禁じる法案を可決した。上院は通過済みで、今後は大統領の対応が焦点となる。予測市場めぐる管轄権争いも解説する。",
-          "link": "https://coinpost.jp/?p=753051",
-          "publishedOn": "2026-12-22T00:40:15.000Z",
-          "wordCount": 3188,
-          "title": "米下院、予測市場でテロや戦争などに関する賭けを禁止する法案可決",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2023/06/dc-new-bill-crypto.jpeg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2023/06/dc-new-bill-crypto.jpeg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753034",
-          "author": "菊谷ルイス",
-          "description": "仮想通貨の保管やウォレット基盤を提供するビットゴーは21日、保管するビットコインの87％超で量子コンピュータへの対策が済んだと公表した。2027年第1四半期に100％とする目標や、第2四半期末までの耐量子署名の本番運用を目指す計画を示した。",
-          "link": "https://coinpost.jp/?p=753034",
-          "publishedOn": "2026-12-22T00:15:23.000Z",
-          "wordCount": 3267,
-          "title": "ビットゴー、保管ビットコイン8割超が量子対策済み",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/08/bitgo-nydig-trading.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/08/bitgo-nydig-trading.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753036",
-          "author": "K.Kobayashi",
-          "description": "仮想通貨ビットコインの財務企業キャピタルBは、3.88BTCを買い増ししたことを発表。これで保有数は、先週14日時点の3,567BTCから3,571BTCに増加した。",
-          "link": "https://coinpost.jp/?p=753036",
-          "publishedOn": "2026-12-21T23:15:40.000Z",
-          "wordCount": 3191,
-          "title": "キャピタルB、3110万円超相当のビットコインを追加取得",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/04/bitcoin-2025-new-2.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/04/bitcoin-2025-new-2.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753012",
-          "author": "菊谷ルイス",
-          "description": "ビットコインの量子コンピュータ対策案『ハッシュストーン』が19日に登場した。先行案『ウェイストーン』との最大の違いは現行の署名方式を単独で使えるかで、ハッシュストーンは認め、ウェイストーンは認めない。",
-          "link": "https://coinpost.jp/?p=753012",
-          "publishedOn": "2026-12-21T23:00:59.000Z",
-          "wordCount": 3198,
-          "title": "ビットコイン量子対策に新案『ハッシュストーン』、先行案『ウェイストーン』との違いは？",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/quantum-bitcoin-new-proposal.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/quantum-bitcoin-new-proposal.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753024",
-          "author": "菊谷ルイス",
-          "description": "カスペルスキーは21日、攻撃ツールCorunaとDarkSwordによるiPhone攻撃を確認した。未更新の端末はウェブ閲覧だけで感染し、仮想通貨ウォレットが狙われる。アップルは脆弱性を修正済みで、カスペルスキーは再起動と更新を勧めている。",
-          "link": "https://coinpost.jp/?p=753024",
-          "publishedOn": "2026-12-21T22:45:20.000Z",
-          "wordCount": 3195,
-          "title": "未更新iPhoneは閲覧だけで感染、仮想通貨窃取の攻撃をカスペルスキーが確認",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/hack-warning-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/hack-warning-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753010",
-          "author": "菊谷ルイス",
-          "description": "大和証券グループ本社の荻野社長が、2027年度に暗号資産交換業への登録を目指すと明らかにした。機関投資家向けに売買サービスを提供する体制を整え、2028年にも見込まれる暗号資産ETFの解禁に備える。",
-          "link": "https://coinpost.jp/?p=753010",
-          "publishedOn": "2026-12-21T22:35:55.000Z",
-          "wordCount": 3173,
-          "title": "大和証券グループ、暗号資産ETFに備え交換業登録を27年度に目指す",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/daiwa-securities-2027.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/daiwa-securities-2027.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753011",
-          "author": "菊谷ルイス",
-          "description": "米上場のアンソロピックは21日、未公開のAIモデルの試験で見つかった暗号の弱点を段階的に開示する枠組みを策定中だと明らかにした。暗号解析への懸念が続く中、国家安全保障と暗号研究者の公開要求のバランスを取るという。",
-          "link": "https://coinpost.jp/?p=753011",
-          "publishedOn": "2026-12-21T22:00:57.000Z",
-          "wordCount": 3203,
-          "title": "アンソロピック、暗号の弱点を段階開示する枠組みを策定中",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/anthropic-december-anthropic-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/anthropic-december-anthropic-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753023",
-          "author": "菊谷ルイス",
-          "description": "ブロックチェーン企業ブロックストリームのCEO、アダム・バック氏がサトシ・ナカモトのビットコインはいずれ動くと予想した。売却懸念に賛否が分かれており、アーカムが推計する保有量は21日の相場で約8兆円にのぼる。",
-          "link": "https://coinpost.jp/?p=753023",
-          "publishedOn": "2026-12-21T21:30:18.000Z",
-          "wordCount": 3199,
-          "title": "アダム・バックがサトシのビットコイン移動を予想、売却懸念に賛否",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/04/satoshi-new-film.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/04/satoshi-new-film.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753013",
-          "author": "菊谷ルイス",
-          "description": "米上場のビットマインは21日、過去1週間に6,548ETHのイーサリアムを追加購入した。保有量は611万5,953ETHで、総供給量の5.00％に到達した。同社は76週連続で購入を続けている。",
-          "link": "https://coinpost.jp/?p=753013",
-          "publishedOn": "2026-12-21T21:10:03.000Z",
-          "wordCount": 3201,
-          "title": "ビットマイン、15億円相当のイーサリアム追加購入　「インフレ率はビットコイン並み」＝リー会長",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2019/05/tomlee2_0530.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2019/05/tomlee2_0530.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753014",
-          "author": "菊谷ルイス",
-          "description": "メタプラネット傘下で米ナスダック上場のスーパープラネットが14日から18日に8BTCのビットコインを追加購入した。購入の開示は11週連続となる。",
-          "link": "https://coinpost.jp/?p=753014",
-          "publishedOn": "2026-12-21T20:55:05.000Z",
-          "wordCount": 3197,
-          "title": "メタプラネット傘下スーパープラネットが8BTC追加購入、11週連続買い増し",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/superplanet-1222.jpeg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/superplanet-1222.jpeg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753015",
-          "author": "菊谷ルイス",
-          "description": "米ストラテジーは21日、14日から20日に1,500BTCのビットコインを買い増したと明らかにした。保有量は855,000BTCとなり、価格4万4,748ドルで計算した含み損は約262億ドル。米ストライブも40BTCを買い増した。",
-          "link": "https://coinpost.jp/?p=753015",
-          "publishedOn": "2026-12-21T20:45:07.000Z",
-          "wordCount": 3200,
-          "title": "ストラテジーが1500BTCを追加購入、2位のストライブも買い増し",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/06/strategy-bitcoin-new-image.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/06/strategy-bitcoin-new-image.jpg"
         }
       ]
     },
@@ -2573,6 +2408,66 @@
       "feedUrl": "https://jp.cointelegraph.com/rss",
       "siteUrl": "https://cointelegraph.jp",
       "articles": [
+        {
+          "id": "https://cointelegraph.jp/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
+          "author": "Cointelegraph by Nate Kostar",
+          "description": "米ビットコイン現物ETFの保有残高に占めるプロ投資家の比率は過去最高の26.5％に達した。金融機関を介さずにお金を動かせる仕組みが、金融機関に歓迎される時代。ビットコインは何を手に入れ、何を失いつつあるのか。",
+          "link": "https://cointelegraph.jp/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-26T11:47:00.000Z",
+          "wordCount": 282,
+          "title": "ビットコインが100万ドルになっても成功とは言えない？ ウォール街が買い進める今、問われる原点",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACY27H3SVWGH3JYRKSZPH8H/hi-true-or-false-91-of-surveys-about-bitcoin-and-crypto-are-totally-wrong.jpg",
+            "length": "368670",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACY27H3SVWGH3JYRKSZPH8H/hi-true-or-false-91-of-surveys-about-bitcoin-and-crypto-are-totally-wrong.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/bitcoin-1630-btc-four-transfers-christmas-9855-satoshi-fees",
+          "author": "Cointelegraph",
+          "description": "410枚、410枚、410枚、そして400枚。12月25日、同じアドレスに計1630BTCが届いた。4件の取引記録をたどると、約3万8407BTCの大口資金が小分けにされる様子が見えてくる。",
+          "link": "https://cointelegraph.jp/news/bitcoin-1630-btc-four-transfers-christmas-9855-satoshi-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-26T10:37:00.000Z",
+          "wordCount": 257,
+          "title": "約130億円分のビットコイン、手数料は計約786円 クリスマスに同じアドレスへ4回の送金",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAR214YK3H0S4SRXEDJEGT68/article-covers-72629-bitcoin-worth-2-billion-moves-for-just-78-cents-1.jpg",
+            "length": "329040",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAR214YK3H0S4SRXEDJEGT68/article-covers-72629-bitcoin-worth-2-billion-moves-for-just-78-cents-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/markets/bitcoin-50000-christmas-44-five-minute-closes-three-exchanges",
+          "author": "Cointelegraph",
+          "description": "25日、ビットコインは3取引所でほぼ同時に5万ドル（約809万円）を回復した。最初の2回は次の5分足で大台を割り込んだ。3度目は44本連続で3社の終値が大台を上回った。",
+          "link": "https://cointelegraph.jp/markets/bitcoin-50000-christmas-44-five-minute-closes-three-exchanges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-26T09:19:00.000Z",
+          "wordCount": 256,
+          "title": "ビットコインの5万ドル回復、どれだけ続いた？ 3取引所で終値がそろって上回ったのは最長3時間40分",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQTHMCETDQ279MN0SSBCWM8/article-covers-124395-bitcoin-btc-trades-above-50k-why-its-different-1.jpg",
+            "length": "1069541",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQTHMCETDQ279MN0SSBCWM8/article-covers-124395-bitcoin-btc-trades-above-50k-why-its-different-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/magazine/6-of-the-biggest-crypto-security-questions-this-year",
+          "author": "Cointelegraph by Felix Ng",
+          "description": "ハードウェアウォレットはどこまで信用できるのか。AIに売買を任せるときに何が起きるのか。暗号資産の盗難被害が過去最悪となった2026年、利用者が抱く6つの疑問を専門家にぶつけた。",
+          "link": "https://cointelegraph.jp/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-26T07:12:00.000Z",
+          "wordCount": 303,
+          "title": "暗号資産、取引所にいくら残すべきか 年間の盗難被害は96億ドル超、専門家に聞いた6つの疑問",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W0QDTN1QHQPDM9HFNBKK8T/hi-quadrigacx-ceo-died-what-next.jpg",
+            "length": "341263",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W0QDTN1QHQPDM9HFNBKK8T/hi-quadrigacx-ceo-died-what-next.jpg"
+        },
         {
           "id": "https://cointelegraph.jp/news/japan-crypto-exchanges-yen-withdrawal-deadlines-new-year-2026-2027",
           "author": "Cointelegraph",
@@ -3652,66 +3547,6 @@
             "type": "image/png"
           },
           "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC5H1BVAFS68NTXYTPAVKYM/3333.png"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
-          "author": "Cointelegraph by Zoltan Vardai",
-          "description": "香港の証券先物委員会が、顧客資産をまとめて管理する口座から不正に出金された4件を検証した。外部に業務を委託していても、資産が口座を離れる前に異常を検知し、送金を止められる体制を求めている。",
-          "link": "https://cointelegraph.jp/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-22T00:54:00.000Z",
-          "wordCount": 231,
-          "title": "香港、暗号資産の仲介業者に出金停止を要請 不正送金を防ぐ基準を満たせない場合に限定",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2.jpg",
-            "length": "390754",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/markets/weekend-stock-tokens-us-market-open-nvidia-apple",
-          "author": "Cointelegraph",
-          "description": "米国株が動き出す前に、週末の株トークンから月曜日の値動きを読めたのか。クラーケンの10銘柄を調べると、月曜午前に米国市場の寄り付きと方向が一致したのは4銘柄。夜には10銘柄すべてが一致した。",
-          "link": "https://cointelegraph.jp/markets/weekend-stock-tokens-us-market-open-nvidia-apple?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-22T00:06:00.000Z",
-          "wordCount": 202,
-          "title": "週末の株トークンは月曜の米国株を先読みできたか エヌビディアなど10銘柄中6銘柄が逆方向",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4525XQ0CWP5J7P1KKQ3CD7J/stock-trading.jpg",
-            "length": "471378",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4525XQ0CWP5J7P1KKQ3CD7J/stock-trading.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
-          "author": "Cointelegraph by Zoltan Vardai",
-          "description": "米ビットコイン現物ETFから先週約9億200万ドル（約1459億円）が流出した一方、イーサの現物ETFは12週ぶりの流入超に転じた。クリスマス週は23日に米物価統計、25日に大型のオプション満期を控える。",
-          "link": "https://cointelegraph.jp/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-21T23:18:00.000Z",
-          "wordCount": 222,
-          "title": "ビットコイン、21日に4万6000ドル割れ クリスマスに95億ドル分のオプションが満期",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4YSG3DXFXJ6NSHP3JM0EBPS/stocks.jpg",
-            "length": "383622",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4YSG3DXFXJ6NSHP3JM0EBPS/stocks.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/strategy-500-btc-buy-stock-sales-raise-630-million",
-          "author": "Cointelegraph by Helen Partz",
-          "description": "ストラテジーは普通株の売却で6億2950万ドル（約1018億円）を調達した。ビットコインの購入に6830万ドル（約110億円）を投じる一方、調達額の半分以上を優先株の買い戻しに充てた。",
-          "link": "https://cointelegraph.jp/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-21T22:03:00.000Z",
-          "wordCount": 219,
-          "title": "ストラテジー、ビットコイン購入量を3倍に 1500BTCを追加、優先株にはその約5倍の資金",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg",
-            "length": "284631",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg"
         }
       ]
     },
@@ -3720,6 +3555,106 @@
       "feedUrl": "https://crypto-times.jp/feed",
       "siteUrl": "https://crypto-times.jp/",
       "articles": [
+        {
+          "id": "https://crypto-times.jp/?p=174431",
+          "author": "よきょい",
+          "description": "12月26日、ビットコイン（BTC）の価格は792万円前後で推移しており、イーサリアム（ETH）は約25.2万円、ソラナ（SOL）は約9700円で取引されています。世界の暗号資産時価総額は306兆円で、ビットコインのドミ […]\n投稿 【今日の仮想通貨】次期マイナカードはBTCと同系統の暗号、確定申告が不要になる可能性 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-crypto-update-20261226/",
+          "publishedOn": "2026-12-26T10:00:00.000Z",
+          "wordCount": 4835,
+          "title": "【今日の仮想通貨】次期マイナカードはBTCと同系統の暗号、確定申告が不要になる可能性",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MARQ2W21GGTV79RV75HRPQ4H.01MARQ2W6ZE2H7S5FGHRE421RE.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174427",
+          "author": "Crypto Times 編集部",
+          "description": "映画「マネー・ショート」のモデルになった投資家マイケル・バーリ氏が、エヌビディアへの投資をやめ、ブロードコムに乗り換えました。23日に自身の有料ニュースレターで、ブロードコムの株と、1年以上先まで使える買う権利を購入した […]\n投稿 「マネー・ショート」のバーリ氏、エヌビディアを売りブロードコムへ｜「AIバブルは弾けた」と主張しつつ乗り換え は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-michael-burry-nvidia-broadcom-switch-1226/",
+          "publishedOn": "2026-12-26T09:00:00.000Z",
+          "wordCount": 3798,
+          "title": "「マネー・ショート」のバーリ氏、エヌビディアを売りブロードコムへ｜「AIバブルは弾けた」と主張しつつ乗り換え",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MARG8RYTGRT7ATVSM4QM0K16.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174423",
+          "author": "よきょい",
+          "description": "不正アクセスで止まっていた競輪が12月25日夜に再開しました。西武園と別府の「ミッドナイト競輪」から始まり、26日は6場で開催されています。競輪を統括するJKAは26日以降を予定通り開催するとしています。30日のKEIR […]\n投稿 競輪、不正アクセスから一部復旧｜30日グランプリは開催の見通し は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-keirin-resumes-ctc-outage/",
+          "publishedOn": "2026-12-26T08:30:00.000Z",
+          "wordCount": 4723,
+          "title": "競輪、不正アクセスから一部復旧｜30日グランプリは開催の見通し",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAREYX2FC2ZG4PS0KFNYQJSA.01MAREYX6GJEWJAJY3BB2ES7EE.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174426",
+          "author": "Crypto Times 編集部",
+          "description": "エヌビディアが、AI半導体を売り切る商売から、自社で持ったまま貸し出す商売へ踏み出します。ジェンスン・フアンCEOは22日公開のポッドキャストで、転売の心配がある相手には所有権を渡さず、貸し出しに切り替える考えを説明しま […]\n投稿 エヌビディア、AI半導体を「売る」から「貸す」へ｜1基で年約590万円の収入も、値下がりの負担は自社に は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-nvidia-rent-gpus-instead-of-selling-1226/",
+          "publishedOn": "2026-12-26T08:15:00.000Z",
+          "wordCount": 3785,
+          "title": "エヌビディア、AI半導体を「売る」から「貸す」へ｜1基で年約590万円の収入も、値下がりの負担は自社に",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MARG8R0KAZYGYXW8ZKGAMP8M.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174430",
+          "author": "Crypto Times 編集部",
+          "description": "Press Release ※本記事はプレスリリース記事となります。サービスのご利用、お問い合わせは直接ご提供元にご連絡ください。 暗号資産取引所BTCCは、2026年12月度の準備金証明（PoR）レポートを公開しました […]\n投稿 BTCC、年末キャンペーン中に2026年12月の準備金証明（PoR）を発表：総準備率134%を記録  は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/press-btcc-por-december-2026/",
+          "publishedOn": "2026-12-26T07:38:16.000Z",
+          "wordCount": 4769,
+          "title": "BTCC、年末キャンペーン中に2026年12月の準備金証明（PoR）を発表：総準備率134%を記録",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MARMD5E460RXAQ5H125FJE6V.01MARMD5STZGK3NMM4JDM8B4BP.png-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174428",
+          "author": "Crypto Times 編集部",
+          "description": "北朝鮮のハッカーが、Gemini、ChatGPT、Claude、Grokという米国のAIを使い、仮想通貨の窃盗を進めていたことが分かりました。米ウォール・ストリート・ジャーナルが25日、ハッカー側のサーバーに残った記録を […]\n投稿 北朝鮮ハッカー、GeminiやChatGPTで仮想通貨を窃盗か｜被害は4億ドル超、バイナンス役員の端末にも侵入 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-north-korea-hackers-ai-gemini-chatgpt-binance-1226/",
+          "publishedOn": "2026-12-26T07:30:00.000Z",
+          "wordCount": 3795,
+          "title": "北朝鮮ハッカー、GeminiやChatGPTで仮想通貨を窃盗か｜被害は4億ドル超、バイナンス役員の端末にも侵入",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MARG8SPHVPY95S0MG4ZQZSY7.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174422",
+          "author": "よきょい",
+          "description": "中国の国家発展改革委員会は12月22日、仮想通貨マイニング（計算作業の報酬として新しいコインを得る仕組み）の定義を明確にする通知案を公表しました。採掘機を動かす行為だけでなく、機器の製造や販売、修理まで対象に含めています […]\n投稿 中国、ビットコイン採掘機の製造も規制へ｜99%握る3社に影響か は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-china-bitcoin-miner-production/",
+          "publishedOn": "2026-12-26T07:30:00.000Z",
+          "wordCount": 4723,
+          "title": "中国、ビットコイン採掘機の製造も規制へ｜99%握る3社に影響か",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAREDKBD4QD48BNN1MKCFCYP.01MAREDKGV72JXB791FCS8KJJJ.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174425",
+          "author": "よきょい",
+          "description": "副業の収入が年20万円を超える人は領収書や請求書の保存が義務になる見通しです。政府が2026年12月25日に閣議決定した、2027年度の税制改正大綱に盛り込まれました。現在の対象は収入300万円超で基準が一気に下がります […]\n投稿 副業20万円超で領収書保存が義務へ｜仮想通貨の利益は対象外か は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-side-job-receipt-200k-rule/",
+          "publishedOn": "2026-12-26T07:15:00.000Z",
+          "wordCount": 4723,
+          "title": "副業20万円超で領収書保存が義務へ｜仮想通貨の利益は対象外か",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MARG7SQ583RSZNE96S3TM10W.01MARG7SZB9YKJ7EE17QFGQ1NA.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174429",
+          "author": "Crypto Times 編集部",
+          "description": "メガネ店の「Zoff」は26日、配送を任せている佐川急便への不正アクセスにより、客の氏名、住所、電話番号が外部に流出した可能性があると発表しました。東京都やシャープ、カインズ、プロ野球のNPB公式通販も、24日から25日 […]\n投稿 Zoffやシャープの客情報も流出か、佐川急便への不正アクセスで公表相次ぐ｜6〜9月の通販利用者は偽の連絡に注意 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-sagawa-breach-zoff-sharp-cainz-customer-data-1226/",
+          "publishedOn": "2026-12-26T06:45:00.000Z",
+          "wordCount": 3766,
+          "title": "Zoffやシャープの客情報も流出か、佐川急便への不正アクセスで公表相次ぐ｜6〜9月の通販利用者は偽の連絡に注意",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MARG8TG98C462A65KCR4Z6B5.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174421",
+          "author": "よきょい",
+          "description": "トランプ米大統領は米国時間12月24日、中国への半導体輸出を厳しくする法案に署名する考えを示しました。NBCニュースの電話取材に、拒否権は使わないと明言しています。前日までは大規模な貿易戦争を招きかねないと批判しており、 […]\n投稿 米中貿易休戦に黄信号？トランプ氏が対中半導体規制に署名へ は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-nvidia-china-export-curbs/",
+          "publishedOn": "2026-12-26T06:30:00.000Z",
+          "wordCount": 4723,
+          "title": "米中貿易休戦に黄信号？トランプ氏が対中半導体規制に署名へ",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAR9910MSK9QNM1DV0BN63BT.01MAR991A453764ZMA78ZWBZRY.webp-1536w.webp"
+        },
         {
           "id": "https://crypto-times.jp/?p=174424",
           "author": "よきょい",
@@ -4499,16 +4434,6 @@
           "wordCount": 4713,
           "title": "三井住友信託で最大377万件漏えいか、勤務先の年金経由でも対象に",
           "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MADST76P41VKXQS1KCPCX3CH.01MADST7TJ2QGKSVJEBK5G79QS.png-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174343",
-          "author": "Crypto Times 編集部",
-          "description": "米JPモルガンが、ブロックチェーンを使った預金口座の決済基盤を日本の銀行に提供すると、日本経済新聞が21日に報じました。8つの通貨で、国境をまたぐ決済を24時間365日行えるようになります。報道によると、すでに国内の1行 […]\n投稿 JPモルガン、ブロックチェーン預金の決済基盤を日本の銀行に提供へ｜8通貨で24時間決済、1行が申し込みと日経 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-jpmorgan-kinexys-japan-banks-1222/",
-          "publishedOn": "2026-12-21T18:30:00.000Z",
-          "wordCount": 3724,
-          "title": "JPモルガン、ブロックチェーン預金の決済基盤を日本の銀行に提供へ｜8通貨で24時間決済、1行が申し込みと日経",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MACJSKTK9YR2KJMJD4NEHN8B.jpg-1536w.webp"
         }
       ]
     }

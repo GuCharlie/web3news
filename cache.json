@@ -625,6 +625,21 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=753682",
+          "author": "CoinPost編集部",
+          "description": "今週は、仮想通貨ビットコイン保有者の含み損分析、アンソロピックによるビットコインの耐量子対策案分析の公開、ビットコインの耐量子対策内容に関する記事が関心を集めた。",
+          "link": "https://coinpost.jp/?p=753682",
+          "publishedOn": "2026-12-27T00:25:10.000Z",
+          "wordCount": 3025,
+          "title": "週刊仮想通貨ニュース（12/25）｜量子脅威・BTC含み損額・10万ETH移動・ZEC急騰のまとめ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/06/coinpost20200624_2.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/06/coinpost20200624_2.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=753923",
           "author": "菊谷ルイス",
           "description": "将来の量子攻撃リスクがあるビットコイン約562万BTCのうち、27.2％の約153万BTCが289のアドレスに集中していることが、23日公開の調査で分かった。新しいアドレスへ移せば、リスクのある量を減らせる。",
@@ -1733,36 +1748,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/11/zcash-new-new.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/11/zcash-new-new.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753180",
-          "author": "Enzo",
-          "description": "グラスノードは21日、ビットコインの実現時価総額が月間6.2％減り、2020年初からの統計で最も速い縮小になったと報告した。価格が下げる中でもオプション建玉は約65万6,700BTCに拡大。現物ETFの流出や手数料の低下もあわせて伝える。",
-          "link": "https://coinpost.jp/?p=753180",
-          "publishedOn": "2026-12-22T13:30:12.000Z",
-          "wordCount": 3251,
-          "title": "ビットコインの資金流出、2020年以降で最大ペース＝グラスノード",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753167",
-          "author": "Enzo",
-          "description": "クリプトクアントのアナリスト、ダークフォスト氏は22日、ステーブルコインの時価総額が約2,800億ドルから約2,500億ドルに縮小したと指摘した。5月以降の推移と、ディファイラマの集計で見たUSDT・USDCの増減を伝える。",
-          "link": "https://coinpost.jp/?p=753167",
-          "publishedOn": "2026-12-22T13:00:13.000Z",
-          "wordCount": 3188,
-          "title": "ステーブルコイン時価総額、5月比で約4.8兆円減　流出続く＝アナリスト",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/02/stablecoin-new-report.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/02/stablecoin-new-report.jpg"
         }
       ]
     },
@@ -2180,16 +2165,6 @@
           "wordCount": 644,
           "title": "【12/22話題】大和証券が来年度半ばに暗号資産交換業の登録か、バイナンスJP元代表が「JDAP」設立、ビットマインがETH総供給量5％保有達成など（音声ニュース）",
           "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/22180310/8442cad761146863edbe902268c1a1c8.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=636375",
-          "author": "watanabeyousuke",
-          "description": "既存アカウントの署名方式を変更可能に レイヤー1ブロックチェーン「アプトス（Aptos）」のメインネットで、アカウント向けの耐量子署名方式が12月21日に有効化された。同チェーンのガバナンス提案第208号が可決され、実行 […]",
-          "link": "https://www.neweconomy.jp/posts/636375",
-          "publishedOn": "2026-12-22T10:43:10.000Z",
-          "wordCount": 653,
-          "title": "アプトス、メインネットで耐量子署名に対応",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/22194250/013e70823ac2e89dc2ee80208a7b3633.jpg"
         }
       ]
     },
@@ -2198,6 +2173,36 @@
       "feedUrl": "https://jp.cointelegraph.com/rss",
       "siteUrl": "https://cointelegraph.jp",
       "articles": [
+        {
+          "id": "https://cointelegraph.jp/markets/xrp-bitcoin-jpy-turnover-reversal-bitbank-2026",
+          "author": "Cointelegraph",
+          "description": "国内取引所ビットバンクで、年初から12月25日までのXRPの円建て売買代金は推計約5006億円。前年同期から約66％減り、昨年は大差をつけていたビットコインに約1089億円の差をつけられた。",
+          "link": "https://cointelegraph.jp/markets/xrp-bitcoin-jpy-turnover-reversal-bitbank-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-27T01:12:00.000Z",
+          "wordCount": 252,
+          "title": "XRPとビットコイン、円建て売買代金が逆転 ビットバンクで今年はビットコインが約1100億円上回る",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7ST9K94P23VYY6WAJG2/article-covers-163447-xrp-price-surge-trump-win-sec-legal-battle-1.jpg",
+            "length": "800532",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7ST9K94P23VYY6WAJG2/article-covers-163447-xrp-price-surge-trump-win-sec-legal-battle-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/markets/bitcoin-kraken-51340-price-spike-352-trades-103-milliseconds",
+          "author": "Cointelegraph",
+          "description": "26日朝、ビットコインのドル建て価格が暗号資産取引所クラーケンで一時5万1340ドル（約831万円）まで跳ねた。同じ5分間、コインベースとビットスタンプの高値はともに5万240ドル（約813万円）前後だった。",
+          "link": "https://cointelegraph.jp/markets/bitcoin-kraken-51340-price-spike-352-trades-103-milliseconds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-26T23:37:00.000Z",
+          "wordCount": 252,
+          "title": "ビットコインが一瞬で5万1340ドルに クラーケンで5万1000ドル以上の約定352件が約0.1秒に集中",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7TC784DTBR62XGRSFWC/article-covers-164539-bitcoin-spinning-top-candle-targets-115-k-after-recent-15-btc-flash-crash-1.jpg",
+            "length": "726883",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7TC784DTBR62XGRSFWC/article-covers-164539-bitcoin-spinning-top-candle-targets-115-k-after-recent-15-btc-flash-crash-1.jpg"
+        },
         {
           "id": "https://cointelegraph.jp/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
           "author": "Cointelegraph by Ana Paula Pereira",
@@ -3202,36 +3207,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M72H4DJ226BDHE1MFZ2MJ0XJ/analysis-psychoanalyst2-1.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything",
-          "author": "Cointelegraph by Andrew Fenton",
-          "description": "米国の現物ETFや上場企業が買い支えれば、今度こそビットコインは4年周期を抜け出せる。年初の期待を裏切ったのは、中東の戦争、米議会の行き詰まり、そしてAIを巡る不安だった。暗号資産の2026年を振り返る。",
-          "link": "https://cointelegraph.jp/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-22T12:17:00.000Z",
-          "wordCount": 260,
-          "title": "ビットコインはなぜ9万ドルから急落したのか 2026年、ETFの買いでも崩れなかった「4年周期説」",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0M82T6GJT83ZQSGFCH1S1H/2026-year-in-review.png",
-            "length": "7198684",
-            "type": "image/png"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0M82T6GJT83ZQSGFCH1S1H/2026-year-in-review.png"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/bitget-mica-austria-european-expansion",
-          "author": "Cointelegraph by Helen Partz",
-          "description": "暗号資産取引所ビットゲットの欧州法人が、EUの暗号資産市場規則に基づく認可を受けた。欧州経済領域でサービスを広げるための手続きを経て、専用の取引基盤を立ち上げる方針だ。",
-          "link": "https://cointelegraph.jp/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-22T10:43:00.000Z",
-          "wordCount": 218,
-          "title": "ビットゲット、オーストリアでEUの暗号資産免許を取得と発表 欧州向けに現物・信用取引や積み立てを計画",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABSJ91A6GJW278BBYXTJVWE/bitget-logo-on-box.jpeg",
-            "length": "365781",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABSJ91A6GJW278BBYXTJVWE/bitget-logo-on-box.jpeg"
         }
       ]
     },

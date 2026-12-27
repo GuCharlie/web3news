@@ -625,6 +625,21 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=753858",
+          "author": "CoinPost編集部",
+          "description": "bitbankアナリスト長谷川氏が今週のビットコイン相場を解説。アンソロピックの耐量子暗号研究公表で暗号解読懸念が後退し、BTCは急反発。米中貿易休戦延長も追い風となり800万円台を回復した。年末にかけて5万ドルを明確に上抜けられるか、FOMC議事要旨と市場センチメントの変化に注目が集まる。",
+          "link": "https://coinpost.jp/?p=753858",
+          "publishedOn": "2026-12-27T02:30:15.000Z",
+          "wordCount": 2994,
+          "title": "ビットコイン、暗号解読懸念後退で800万円台　年末の5万ドル突破が焦点｜bitbankアナリスト寄稿",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/04/bitcoin_0331-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/04/bitcoin_0331-1.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=753682",
           "author": "CoinPost編集部",
           "description": "今週は、仮想通貨ビットコイン保有者の含み損分析、アンソロピックによるビットコインの耐量子対策案分析の公開、ビットコインの耐量子対策内容に関する記事が関心を集めた。",
@@ -1643,111 +1658,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/JPYC-%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BAB.png"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/JPYC-%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BAB.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753205",
-          "author": "菊谷ルイス",
-          "description": "ビットマインは22日、コインベースやクラーケンなど8社とポスト量子機関連合を結成した。機関投資家向けの保管事業者が、量子コンピュータの攻撃に耐えるイーサリアムの鍵へ移行できるよう備える。",
-          "link": "https://coinpost.jp/?p=753205",
-          "publishedOn": "2026-12-23T00:30:48.000Z",
-          "wordCount": 3180,
-          "title": "ビットマインやコインベースなど9社、イーサリアムの量子対策で連携へ",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/11/bitmine-eth-down-bad.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/11/bitmine-eth-down-bad.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753260",
-          "author": "CoinPost編集部",
-          "description": "仮想通貨ビットコインは22日、一時4万4,000ドル台まで下落したものの、23日早朝に急反発し、約2週間ぶりに4万9,000ドル台を回復した。執筆時点では4万8,000ドル付近で推移している。今回の上昇は、米AI開発企業アンソロピックがビットコインの量子耐性強化に関する研究資料を公表したことが好感されたとみられる。",
-          "link": "https://coinpost.jp/?p=753260",
-          "publishedOn": "2026-12-23T00:15:44.000Z",
-          "wordCount": 2996,
-          "title": "ビットコイン、5万ドル回復なるか　クリスマスに約94億ドルのオプション満期｜仮想NISHI",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/12/IMG_0557.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/12/IMG_0557.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753237",
-          "author": "K.Kobayashi",
-          "description": "資産運用会社ヴァンエックは、トークン化マネー・マーケット・ファンドVLTXXのローンチを発表。最初は仮想通貨イーサリアムのブロックチェーンを採用した。",
-          "link": "https://coinpost.jp/?p=753237",
-          "publishedOn": "2026-12-22T23:05:44.000Z",
-          "wordCount": 3196,
-          "title": "米ヴァンエック、公開型トークン化MMFをローンチ",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/06/vaneck-new-etf-new-progress.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/06/vaneck-new-etf-new-progress.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753203",
-          "author": "菊谷ルイス",
-          "description": "アンソロピックが量子コンピュータ対策の電子署名SQIsignの暗号解析論文を公開した。仮想通貨保管企業アンカレッジ・デジタルの研究を引用している。論文は主にAIが書き、人間は未確認だと注記されている。",
-          "link": "https://coinpost.jp/?p=753203",
-          "publishedOn": "2026-12-22T22:50:42.000Z",
-          "wordCount": 3182,
-          "title": "アンソロピック、量子対策の電子署名を暗号解析した論文を公開",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/03/anthropic-mythos-.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/03/anthropic-mythos-.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753202",
-          "author": "菊谷ルイス",
-          "description": "アンソロピックがビットコインの量子対策案を分析した研究ノートを公開した。日常用の署名を無効にすると決済チャネルの資金を凍結される恐れがある一方、回避する設計と、分けて受け取った資金をまとめて使う取引を約90％縮小する案も示した。",
-          "link": "https://coinpost.jp/?p=753202",
-          "publishedOn": "2026-12-22T21:55:38.000Z",
-          "wordCount": 3180,
-          "title": "ビットコイン価格9%急騰し一時4万9000ドルに、アンソロピックの耐量子暗号技術の分析を受け",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin-risk.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin-risk.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753201",
-          "author": "菊谷ルイス",
-          "description": "オンチェーン分析企業のグラスノードは、ビットコインが年末年始も4万1,000ドルから5万1,000ドルのレンジで推移するとみている。急落後に上抜けた過去例の半数は3カ月以内にレンジの下限を割り込んでおり、同社は焦らず待つ姿勢が適切だと述べた。",
-          "link": "https://coinpost.jp/?p=753201",
-          "publishedOn": "2026-12-22T21:20:34.000Z",
-          "wordCount": 3252,
-          "title": "ビットコイン価格、年末年始も4万1000ドルから5万1000ドルで推移か＝レポート",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/01/bitcoin-world-marketcap-out-of-10.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/01/bitcoin-world-marketcap-out-of-10.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753206",
-          "author": "菊谷ルイス",
-          "description": "プライバシー重視の仮想通貨ジーキャッシュが、アンソロピックの研究ノート公開直後に600ドルから760ドルへ25％急騰した。ノートは量子コンピュータに耐える仕組みへの置き換え方を探る内容で、実際のアップグレード案は示していない。",
-          "link": "https://coinpost.jp/?p=753206",
-          "publishedOn": "2026-12-22T20:45:51.000Z",
-          "wordCount": 3173,
-          "title": "ZEC価格が25％急騰、アンソロピックが量子耐性研究でジーキャッシュの暗号技術を評価",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/11/zcash-new-new.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/11/zcash-new-new.jpg"
         }
       ]
     },
@@ -2155,16 +2065,6 @@
           "wordCount": 607,
           "title": "JPYC、シリーズB累計約66億円に。ペガサスから追加調達",
           "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/23121612/6c477e90d08a6560cb1ff3a1d7043888.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=636372",
-          "author": "NewEconomyPodcast",
-          "description": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]",
-          "link": "https://www.neweconomy.jp/posts/636372",
-          "publishedOn": "2026-12-22T16:50:14.000Z",
-          "wordCount": 644,
-          "title": "【12/22話題】大和証券が来年度半ばに暗号資産交換業の登録か、バイナンスJP元代表が「JDAP」設立、ビットマインがETH総供給量5％保有達成など（音声ニュース）",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/22180310/8442cad761146863edbe902268c1a1c8.jpg"
         }
       ]
     },
@@ -2173,6 +2073,111 @@
       "feedUrl": "https://jp.cointelegraph.com/rss",
       "siteUrl": "https://cointelegraph.jp",
       "articles": [
+        {
+          "id": "https://cointelegraph.jp/markets/zcash-58-percent-gain-bitcoin-43-percent-decline-2026",
+          "author": "Cointelegraph",
+          "description": "ジーキャッシュは昨年末から約6割上昇しながら、9月のピークからは約5割下落している。12月にも直近1週間で2割上がったのに、月初からの下げを埋めきれていない。値動きの分かれ目はどこだったのか。",
+          "link": "https://cointelegraph.jp/markets/zcash-58-percent-gain-bitcoin-43-percent-decline-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-27T11:43:00.000Z",
+          "wordCount": 246,
+          "title": "ビットコインが年初来43％安の裏でジーキャッシュは58％高 9月の高値からは半値に",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7HY6EM781PCD84JCR88/bitcoin-vs-zcash-1.jpg",
+            "length": "284369",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7HY6EM781PCD84JCR88/bitcoin-vs-zcash-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/tesla-grok-voice-fsd-15-2-musk-rollout",
+          "author": "Cointelegraph",
+          "description": "テスラの運転支援「FSD」を声で起動した利用者が、別の行き先を告げると車は動かなかったと明かした。マスク氏の投稿は436万回以上表示された。27日朝の調査で対応版を導入していたのは約67万台のうち0.1％未満だった。",
+          "link": "https://cointelegraph.jp/news/tesla-grok-voice-fsd-15-2-musk-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-27T10:16:00.000Z",
+          "wordCount": 261,
+          "title": "「Grok、スーパーまで」でテスラが発進 マスク氏が紹介した運転支援、別の場面では「ナビ設定だけ」",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MATG456VMT45B5M23EJQBF88/article-covers-63026-elon-musk-says-tesla-now-accepts-bitcoin-from-us-customers-1.jpg",
+            "length": "315826",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MATG456VMT45B5M23EJQBF88/article-covers-63026-elon-musk-says-tesla-now-accepts-bitcoin-from-us-customers-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/bitcoin-702000-transactions-average-fee-21-yen-december-26",
+          "author": "Cointelegraph",
+          "description": "26日にビットコインのブロックチェーンに記録された取引は、前日より約14万7000件増えた。一方、手数料の総額は約1000万円減少。取引1件が占める容量と、容量当たりの手数料がともに下がっていた。",
+          "link": "https://cointelegraph.jp/news/bitcoin-702000-transactions-average-fee-21-yen-december-26?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-27T08:32:00.000Z",
+          "wordCount": 258,
+          "title": "ビットコインの取引が1日70万件超に 平均手数料は約45円から約21円に半減、なぜ安くなった？",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7SSVG4PJ0YN74X4CJ0N/article-covers-128456-bitcoin-mining-revenue-107-m-ath-btc-halving-day-1.jpg",
+            "length": "333910",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7SSVG4PJ0YN74X4CJ0N/article-covers-128456-bitcoin-mining-revenue-107-m-ath-btc-halving-day-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/claude-pro-annual-vs-monthly-iphone-prices-38-countries-japan",
+          "author": "Cointelegraph",
+          "description": "Claude Proの月額と年額を38カ国のApp Storeで比べた。日本で年払いにすると1年で1000円安くなる。英国では約2カ月分が浮く一方、メキシコでは年払いが4.4％高かった。",
+          "link": "https://cointelegraph.jp/news/claude-pro-annual-vs-monthly-iphone-prices-38-countries-japan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-27T06:38:00.000Z",
+          "wordCount": 288,
+          "title": "Claude Pro、日本のiPhone版は年払いでも月83円の差 38カ国中5カ国では月払いより割高に",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASKG4W57G0DBYZ3A2PVRV7Q/alice03-1.jpg",
+            "length": "349707",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASKG4W57G0DBYZ3A2PVRV7Q/alice03-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/markets/nvidia-amd-micron-chip-stock-token-volume-december-2026",
+          "author": "Cointelegraph",
+          "description": "クラーケンで取引される半導体大手5社の株トークンを比べると、12月25日までの売買代金はエヌビディアが2位のAMDの約5倍に達した。ところが価格はエヌビディアが8％下落し、AMDは11％上昇した。",
+          "link": "https://cointelegraph.jp/markets/nvidia-amd-micron-chip-stock-token-volume-december-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-27T05:09:00.000Z",
+          "wordCount": 246,
+          "title": "エヌビディア株トークン、売買代金は半導体5銘柄の73％ 12月の騰落率は最下位、首位はAMD",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7SWR9QHK0B8M9JMMW5J/article-covers-135307-nvidia-world-most-valuable-publicly-traded-company-1.jpg",
+            "length": "382748",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7SWR9QHK0B8M9JMMW5J/article-covers-135307-nvidia-world-most-valuable-publicly-traded-company-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/meta-muse-chatgpt-iphone-ipad-app-store-g7-japan",
+          "author": "Cointelegraph",
+          "description": "MetaのAI「Muse」がドイツ、フランス、イタリアでiPhoneの無料アプリランキング首位に立った。iPadでもトップ10に入ったのは、主要7カ国のうち日本だけだった。",
+          "link": "https://cointelegraph.jp/news/meta-muse-chatgpt-iphone-ipad-app-store-g7-japan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-27T03:52:00.000Z",
+          "wordCount": 261,
+          "title": "MetaのAI「Muse」、iPhone無料アプリでChatGPT超え G7全カ国でトップ5、日本は2位",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASHRFYX3GZ0KSTMWZ8M1B9Q/article-covers-157036-meta-strikes-its-first-ai-news-deal-with-reuters-report-1.jpg",
+            "length": "421747",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASHRFYX3GZ0KSTMWZ8M1B9Q/article-covers-157036-meta-strikes-its-first-ai-news-deal-with-reuters-report-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/magazine/eu-mica-register-cracks-two-years-rollout",
+          "author": "Cointelegraph by Helen Partz",
+          "description": "取引先が認可を受けているか、欧州の監督当局が確認を呼びかける公式の台帳。ところが、認可が有効なまま業者名が消えたり、掲載までに約4カ月かかったりした例がある。各国から集まる情報を誰が点検するのか。",
+          "link": "https://cointelegraph.jp/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-27T02:41:00.000Z",
+          "wordCount": 262,
+          "title": "EUの暗号資産台帳、白書リンクの約1割に不備 認可を受けた業者が一覧から消えた例も",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png",
+            "length": "3283807",
+            "type": "image/png"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png"
+        },
         {
           "id": "https://cointelegraph.jp/markets/xrp-bitcoin-jpy-turnover-reversal-bitbank-2026",
           "author": "Cointelegraph",
@@ -3162,51 +3167,6 @@
             "type": "image/png"
           },
           "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACTJRXCKP8VF41FCJQKE949/hi-how-to-buy-ethereum-with-bitmine.png"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/south-korea-bitmax-sell-551-5-btc",
-          "author": "Cointelegraph by Helen Partz",
-          "description": "韓国上場企業のビットコイン保有量の約4割を占めるビットマックスが、全量を米ドル連動型のステーブルコインに換える方針を示した。発表翌日の株価は約3割上昇した。",
-          "link": "https://cointelegraph.jp/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-22T23:24:00.000Z",
-          "wordCount": 220,
-          "title": "韓国上場企業でビットコイン保有首位、全量売却へ ビットマックス、年内に551.5BTCをテザーに交換",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SNB5B19MZXHBMWJSW6SVAN/hi-coinbase-seeks-ipo-1.png",
-            "length": "1668860",
-            "type": "image/png"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SNB5B19MZXHBMWJSW6SVAN/hi-coinbase-seeks-ipo-1.png"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders",
-          "author": "Cointelegraph by Isabelle Castro",
-          "description": "法人顧客が銀行の営業時間外でも海外口座間で円やドルを移せるようになる。三菱商事はすでに米ドルの送金に採用し、国内の3メガバンクも円建てステーブルコインの実用化を急ぐ。",
-          "link": "https://cointelegraph.jp/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-22T22:48:00.000Z",
-          "wordCount": 228,
-          "title": "法人の海外送金、円もドルも24時間ほぼ即時に 日本の銀行がJPモルガンの決済網導入で合意と報道",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACZADGA32TZMZ0B1GED23KR/japanese-flag-edit.png",
-            "length": "3307835",
-            "type": "image/png"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACZADGA32TZMZ0B1GED23KR/japanese-flag-edit.png"
-        },
-        {
-          "id": "https://cointelegraph.jp/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs",
-          "author": "Cointelegraph by Zoltan Vardai",
-          "description": "ビットコイン保有者が損失を確定する動きは、過去3番目の長さを記録した。12月初めのパニック売りが一服した一方、新たな買い手は乏しいと暗号資産ファンドの運用責任者は指摘する。",
-          "link": "https://cointelegraph.jp/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-22T22:02:00.000Z",
-          "wordCount": 234,
-          "title": "ビットコイン、22日に4万5000ドル台を回復 45日続いた損失確定が一服、新規の買いは鈍く",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M72H4DJ226BDHE1MFZ2MJ0XJ/analysis-psychoanalyst2-1.jpg",
-            "length": "279835",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M72H4DJ226BDHE1MFZ2MJ0XJ/analysis-psychoanalyst2-1.jpg"
         }
       ]
     },

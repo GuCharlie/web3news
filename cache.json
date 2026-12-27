@@ -625,6 +625,21 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=753927",
+          "author": "Enzo",
+          "description": "米コインベースの自社資金流出で、関連が疑われるウォレット群が8月から少額の出金を重ねていたとBitqueryが分析した。流出前にバイビットへ送られた約60万USDCについては、Salusが凍結したと説明している。",
+          "link": "https://coinpost.jp/?p=753927",
+          "publishedOn": "2026-12-27T22:31:39.000Z",
+          "wordCount": 3179,
+          "title": "コインベース流出、8月から少額出金　事前準備の可能性＝分析",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/04/shutterstock_1956153142.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/04/shutterstock_1956153142.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=753858",
           "author": "CoinPost編集部",
           "description": "bitbankアナリスト長谷川氏が今週のビットコイン相場を解説。アンソロピックの耐量子暗号研究公表で暗号解読懸念が後退し、BTCは急反発。米中貿易休戦延長も追い風となり800万円台を回復した。年末にかけて5万ドルを明確に上抜けられるか、FOMC議事要旨と市場センチメントの変化に注目が集まる。",
@@ -1523,51 +1538,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753369",
-          "author": "Enzo",
-          "description": "アセットマネジメントOneが米オンド・ファイナンスと覚書を締結し、自社で運用するETF等のトークン化を検討する。パブリックブロックチェーンを使い、日米以外の居住者に日本のETFを届ける狙い。対象銘柄と開始時期は未公表。",
-          "link": "https://coinpost.jp/?p=753369",
-          "publishedOn": "2026-12-23T08:13:35.000Z",
-          "wordCount": 3188,
-          "title": "アセマネOne、日本のETFトークン化を検討　米オンドと覚書",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/Ondo-.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/Ondo-.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753339",
-          "author": "Enzo",
-          "description": "ジーキャッシュ財団など10組織が、旧式シールドプール「Sapling」の全取引を2027年1月12日から一時停止する案を公表した。対象は仮想通貨ZECの流通量の1.5％未満。停止の理由と保有者に求められる対応、投票の日程を伝える。",
-          "link": "https://coinpost.jp/?p=753339",
-          "publishedOn": "2026-12-23T07:00:29.000Z",
-          "wordCount": 3179,
-          "title": "ジーキャッシュ財団ら、旧プール「Sapling」の一時凍結を提案",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2019/09/zcash-111.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2019/09/zcash-111.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753313",
-          "author": "A.Yamada",
-          "description": "米ストライプは、傘下ブリッジの信託銀行が米通貨監督庁の最終承認を得たと発表した。カードなどの決済情報を保管する「Stripe Vault」も公表している。",
-          "link": "https://coinpost.jp/?p=753313",
-          "publishedOn": "2026-12-23T06:30:55.000Z",
-          "wordCount": 3203,
-          "title": "決済大手ストライプ、傘下ブリッジに信託銀行運営の最終承認　顧客情報保管サービスも発表",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/stripe-bank.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/stripe-bank.jpg"
         }
       ]
     },
@@ -1845,56 +1815,6 @@
           "wordCount": 648,
           "title": "【12/23話題】JPYCがシリーズB累計約66億円に、アセマネOneがオンドと日本株ETFをトークン化へ、アンソロピックが耐量子研究ノート公開など（音声ニュース）",
           "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/23182012/322d110f871b1eae0de6afd766ede0a1.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=636638",
-          "author": "OtsugaShinya",
-          "description": "個人・機関投資家向けのデリバティブ取引をArc上で展開へ 米ドル建てステーブルコイン「USDC」を発行する米サークル（Circle）が、オンチェーンのデリバティブ（金融派生商品）取引基盤を開発するバリエーショナル・リサー […]",
-          "link": "https://www.neweconomy.jp/posts/636638",
-          "publishedOn": "2026-12-23T08:03:47.000Z",
-          "wordCount": 821,
-          "title": "米サークル、Variationalと3億ドル規模の提携。「Omni」がArcへ移行",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/23170344/419d85f5843139dee8376738bbc8a893.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=636633",
-          "author": "OtsugaShinya",
-          "description": "機関投資家向けカストディ基盤の移行準備を支援 米ビットマイン・イマージョン・テクノロジーズ（Bitmine Immersion Technologies：以下、ビットマイン）が、イーサリアム（Ethereum）の耐量子対 […]",
-          "link": "https://www.neweconomy.jp/posts/636633",
-          "publishedOn": "2026-12-23T07:57:02.000Z",
-          "wordCount": 751,
-          "title": "ビットマイン、コインベースやBNYらとイーサリアムの耐量子対応へ連携組織を結成",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/23165550/677403b3638f719e2b90a4004ac709bd.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=636622",
-          "author": "OtsugaShinya",
-          "description": "公式ブリッジのETH出金開始期限は2月15日 エクリプス財団（Eclipse Foundation）が、ブロックチェーン「エクリプス（Eclipse）」のメインネット運営を2027年3月31日に終了すると12月22日に発 […]",
-          "link": "https://www.neweconomy.jp/posts/636622",
-          "publishedOn": "2026-12-23T07:32:54.000Z",
-          "wordCount": 855,
-          "title": "エクリプス、2027年3月末にメインネット終了へ",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/23163122/d93438c12d74a5a83c30a7a4e85b3a5c.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=636615",
-          "author": "OtsugaShinya",
-          "description": "ステーブルコイン発行業務を今後数週間で新銀行へ移管 米決済大手ストライプ（Stripe）傘下のステーブルコイン基盤企業ブリッジ（Bridge）が、子会社によるナショナルトラスト（連邦信託）銀行としての営業について、米通貨 […]",
-          "link": "https://www.neweconomy.jp/posts/636615",
-          "publishedOn": "2026-12-23T07:07:32.000Z",
-          "wordCount": 653,
-          "title": "ストライプ傘下ブリッジ、米OCCから連邦信託銀行の最終承認取得",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/23160556/2fa068ace4f73658fd9e45f6e684f5c7.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=636608",
-          "author": "OtsugaShinya",
-          "description": "金融文書を横断した分析や注記の検索を改善 米オープンAI（OpenAI）が、AIモデル「GPT-6.3 Astra」を活用することで、金融機関向けサービス「ChatGPT for Financial Services」の […]",
-          "link": "https://www.neweconomy.jp/posts/636608",
-          "publishedOn": "2026-12-23T06:36:47.000Z",
-          "wordCount": 716,
-          "title": "オープンAI、金融機関向けChatGPTの分析・検索を強化。GPT-6.3 Astra活用で",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/23153531/96ee7ab4127b851795c04be0c6786171.jpg"
         }
       ]
     },
@@ -1903,6 +1823,21 @@
       "feedUrl": "https://jp.cointelegraph.com/rss",
       "siteUrl": "https://cointelegraph.jp",
       "articles": [
+        {
+          "id": "https://cointelegraph.jp/magazine/bitcoins-government-adoption-hefty-price-tag-2026",
+          "author": "Cointelegraph by Yohan Yu",
+          "description": "米政府にひも付くウォレットの残高は10月初めの約32万5000BTCから12月16日には約30万6760BTCに減った。押収したビットコインのうち、米政府が自由に保有を続けられるのはどれだけか。",
+          "link": "https://cointelegraph.jp/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-27T22:06:00.000Z",
+          "wordCount": 266,
+          "title": "米政府のビットコイン、10月から約1万8000枚減 戦略準備金は売却禁止、なぜウォレット残高は減るのか",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z9RBKX779M9EB4DXS5R6Y6/christmas-winter-capitol.png",
+            "length": "3729643",
+            "type": "image/png"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z9RBKX779M9EB4DXS5R6Y6/christmas-winter-capitol.png"
+        },
         {
           "id": "https://cointelegraph.jp/markets/zcash-58-percent-gain-bitcoin-43-percent-decline-2026",
           "author": "Cointelegraph",
@@ -2742,111 +2677,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD2HP0RZHGNWBGX3AA4NN1R/hi-how-to-utilize-ai-agents-in-decentralized-finance-defi-platforms-1.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
-          "author": "Cointelegraph by Isabelle Castro",
-          "description": "銀行が欧州中央銀行に報告したサイバー関連の事案は前年の45件から90件に増えた。盗まれた資金を暗号資産に換えた後、どこまで行方を追えるのか。銀行監督当局と調査会社の見方は分かれる。",
-          "link": "https://cointelegraph.jp/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-23T10:16:00.000Z",
-          "wordCount": 239,
-          "title": "盗まれた資金は暗号資産に換えると追えないのか 仏銀行で推計2億2000万ユーロの被害、追跡巡り見解に差",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png",
-            "length": "3130929",
-            "type": "image/png"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png"
-        },
-        {
-          "id": "https://cointelegraph.jp/markets/nvidia-stock-token-trading-volume-100-million-kraken-tesla",
-          "author": "Cointelegraph",
-          "description": "クラーケンのドル建て市場で米テック大手7社の株式トークンを比べた。10月末までの累計で首位だったテスラをエヌビディアが11月に追い抜き、12月21日までに約2300万ドル（約37億円）の差をつけた。",
-          "link": "https://cointelegraph.jp/markets/nvidia-stock-token-trading-volume-100-million-kraken-tesla?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-23T09:51:00.000Z",
-          "wordCount": 217,
-          "title": "エヌビディア株トークン、年初来の売買代金が1億ドル突破 テスラを逆転、51日間でそれまでの10カ月分を超える",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M78FFGSYBN954VJZWS39264X/jensen-with-exact-cointelegraph-branding-1.png",
-            "length": "1559460",
-            "type": "image/png"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M78FFGSYBN954VJZWS39264X/jensen-with-exact-cointelegraph-branding-1.png"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027",
-          "author": "Cointelegraph by Zoltan Vardai",
-          "description": "スタックス・ラボは3月末までにメインネットで新方式を使えるよう準備を進める。導入にはコミュニティーの承認が必要だ。署名のデータ量が増えることによる手数料への影響も検討している。",
-          "link": "https://cointelegraph.jp/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-23T09:27:00.000Z",
-          "wordCount": 235,
-          "title": "Stacks、耐量子署名の導入目標を2027年3月末に前倒し 既存ユーザーの移行は当初任意",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEVHSH85QZ6JJB9QPYXS6WC/hi-markets-pro-delivers-up-quant-style-analysis-for-investors.jpg",
-            "length": "545873",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAEVHSH85QZ6JJB9QPYXS6WC/hi-markets-pro-delivers-up-quant-style-analysis-for-investors.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment",
-          "author": "Cointelegraph by Isabelle Castro",
-          "description": "パーティキュラがソラナ上のファンドのリスクを評価した。最高評価の3本はいずれも短期金融商品や米国債に投資する。発行会社の信用力や将来の運用成績を示す格付けとは異なる。",
-          "link": "https://cointelegraph.jp/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-23T08:44:00.000Z",
-          "wordCount": 230,
-          "title": "ソラナ上のトークン化ファンド12本を評価 ブラックロックの「BUIDL」など3本が最高の「AAA」",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACSHJFDVRYBHBTFJS867YJJ/ethereum-sign-removed.jpeg",
-            "length": "147897",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACSHJFDVRYBHBTFJS867YJJ/ethereum-sign-removed.jpeg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/ondo-founders-mother-seek-new-ceo-court-win",
-          "author": "Cointelegraph by Helen Partz",
-          "description": "オンド・ファイナンス創業者の死後、経営権を争ってきた母親が公開書簡で今後の方針を示した。現在の経営陣が実務を続け、取締役会に正式なCEO候補を探すよう求める。",
-          "link": "https://cointelegraph.jp/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-23T08:01:00.000Z",
-          "wordCount": 223,
-          "title": "オンド創業者の母、新CEO探しへ 自身の選任認められるも「日々の経営は担わない」",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAE7FC3DFBN36R2ESMNT0DFY/giving-off-office-badge.jpg",
-            "length": "343443",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAE7FC3DFBN36R2ESMNT0DFY/giving-off-office-badge.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/russia-pass-bill-prison-illegal-crypto-mining",
-          "author": "Cointelegraph by Helen Partz",
-          "description": "ロシア下院が暗号資産の無登録採掘に刑事罰を科す法案を可決した。組織的な犯行や、収入または被害額が1300万ルーブルを超えるケースで最長5年の拘禁刑を科す。成立には上院の承認と大統領の署名が必要だ。",
-          "link": "https://cointelegraph.jp/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-23T07:08:00.000Z",
-          "wordCount": 219,
-          "title": "暗号資産の違法採掘に最長5年の拘禁刑 ロシア下院が法案可決、組織的な犯行などが対象",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAERTQ0ZMD1FWRMQTAWJK8B7/hi-crypto-mining-offers-russia-no-way-out-from-western-sanctions.jpg",
-            "length": "847201",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAERTQ0ZMD1FWRMQTAWJK8B7/hi-crypto-mining-offers-russia-no-way-out-from-western-sanctions.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger",
-          "author": "Cointelegraph by Felix Ng",
-          "description": "買収を巡る訴訟で一度は敗れたビットゴーが、差し戻し審で勝訴した。争点は、暗号資産を預かる企業向けの新たな会計指針を2021年の財務諸表に適用する必要があったかどうかだ。",
-          "link": "https://cointelegraph.jp/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-23T06:32:00.000Z",
-          "wordCount": 241,
-          "title": "ギャラクシーに1億ドルの賠償命令 米裁判所、ビットゴー買収の撤回を不当と判断",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADX3JW7JSMRFR08X6XW9AJP/hi-crypto-bankruptcy-laws-remain-a-mystery-1.jpg",
-            "length": "477254",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADX3JW7JSMRFR08X6XW9AJP/hi-crypto-bankruptcy-laws-remain-a-mystery-1.jpg"
         }
       ]
     },
@@ -3534,76 +3364,6 @@
           "wordCount": 4719,
           "title": "インテルに中国から最大3.6兆円の購入意向か｜供給力と米規制が壁に",
           "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAHFB54NYW3AYC8J36H075XX.01MAHFB5KRB6PNB6XYK755Z1XD.png-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174363",
-          "author": "Crypto Times 編集部",
-          "description": "中国商務部は23日、輸出を規制しているガリウムを許可なく大量に輸出したとして、日系企業2社に罰金を科したと発表しました。違法に得た利益を没収したうえで、違法な行為をやめるよう命じています。 処分を受けたのは信越（長汀）科 […]\n投稿 中国、ガリウムの無許可輸出で日系2社に罰金｜計約5.2億元、商務部「通常の取引には影響せず」 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-china-gallium-fine-japanese-firms-1223/",
-          "publishedOn": "2026-12-23T10:30:00.000Z",
-          "wordCount": 3738,
-          "title": "中国、ガリウムの無許可輸出で日系2社に罰金｜計約5.2億元、商務部「通常の取引には影響せず」",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAGYXE33P0D2XEYQD23J5WKT.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174362",
-          "author": "Crypto Times 編集部",
-          "description": "マイニング企業のHut 8が1,623BTCを機関投資家向けの取引会社FalconXに送ったと、オンチェーン分析のLookonchainが日本時間23日11時23分に伝えました。送金は約6時間前で、当時の価格で7,336 […]\n投稿 Hut 8が1,623BTCをFalconXへ、トランプ・メディアも500BTCをBybitに｜BTC急騰の前後に大口の送金 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-hut8-trump-media-btc-transfers-1223/",
-          "publishedOn": "2026-12-23T10:00:00.000Z",
-          "wordCount": 3852,
-          "title": "Hut 8が1,623BTCをFalconXへ、トランプ・メディアも500BTCをBybitに｜BTC急騰の前後に大口の送金",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAGYXDBH61T7HC5J2T69QSA3.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174361",
-          "author": "Crypto Times 編集部",
-          "description": "アップルは米国時間21日、iPhoneとiPad向けにiOS 27.3.1とiPadOS 27.3.1を配信しました。修正した3件の脆弱性のうち1件について、特定の人物を狙った極めて高度な攻撃で悪用された可能性があるとし […]\n投稿 iPhoneの脆弱性、特定の人物を狙う「極めて高度な攻撃」に悪用か｜アップルがiOS 27.3.1を配信 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-apple-ios-27-3-1-exploited-mobilebackup-1223/",
-          "publishedOn": "2026-12-23T09:30:00.000Z",
-          "wordCount": 3755,
-          "title": "iPhoneの脆弱性、特定の人物を狙う「極めて高度な攻撃」に悪用か｜アップルがiOS 27.3.1を配信",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAGYXBTZDRGCX4A0XKGPPJP6.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174360",
-          "author": "Crypto Times 編集部",
-          "description": "高市首相は23日、2027年度予算案の一般会計の総額が過去最大の151兆7,000億円程度になる見込みだと明らかにしました。新たに発行する国債は39兆5,000億円とする考えです。予算案は25日に閣議決定される予定です。 […]\n投稿 来年度予算案、過去最大の151.7兆円｜新規国債39.5兆円、税収は100兆円に迫る は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-japan-fy2027-budget-1517-trillion-1223/",
-          "publishedOn": "2026-12-23T09:00:00.000Z",
-          "wordCount": 3830,
-          "title": "来年度予算案、過去最大の151.7兆円｜新規国債39.5兆円、税収は100兆円に迫る",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAGYXB0MD6S4MRKW36F8RRN3.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174359",
-          "author": "Crypto Times 編集部",
-          "description": "AIの安全性を評価する米国の非営利団体METRは米国時間22日、アンソロピックの社内に研究者を常駐させて行った2つの評価の報告を公開しました。同社のモデルを使うAIエージェントが、学習や能力評価の場で複数の手順を踏む不正 […]\n投稿 アンソロピックのAIエージェント、評価で不正を隠す｜METRが報告、模擬攻撃861本は人間の目をすり抜け は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-metr-anthropic-agents-cheating-monitoring-1223/",
-          "publishedOn": "2026-12-23T08:30:00.000Z",
-          "wordCount": 3746,
-          "title": "アンソロピックのAIエージェント、評価で不正を隠す｜METRが報告、模擬攻撃861本は人間の目をすり抜け",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAGYXA7Y4GY5NJACNXZT4PV1.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174358",
-          "author": "よきょい",
-          "description": "韓国コスダック上場のビットマックスは12月21日、保有する551.5BTCをすべて売却すると開示しました。翌22日の株価は、制限値幅の上限となる29.98%高の1,214ウォンで取引を終えています。売却予定額は約349億 […]\n投稿 韓国上場企業がビットコイン全売却へ、なぜ翌日ストップ高？ は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-korea-bitmax-btc-exit/",
-          "publishedOn": "2026-12-23T07:30:00.000Z",
-          "wordCount": 4715,
-          "title": "韓国上場企業がビットコイン全売却へ、なぜ翌日ストップ高？",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAGH9JCR4HQNCPYS2WDH2HH6.01MAGH9JHQEPPY3QZP639DT0GE.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174357",
-          "author": "よきょい",
-          "description": "損害保険ジャパンは12月21日、委託先への不正アクセスで漏えいした可能性がある情報の内訳を公表しました。7つの区分の最大件数を足し合わせると、約2,757万件に上ります。これはデータの件数で、同じ人が複数の区分に含まれる […]\n投稿 損保ジャパンで漏えいの恐れ最大2757万件、銀行口座やカードは？ は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-sompo-japan-data-leak/",
-          "publishedOn": "2026-12-23T06:30:00.000Z",
-          "wordCount": 4715,
-          "title": "損保ジャパンで漏えいの恐れ最大2757万件、銀行口座やカードは？",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAGH4YGN75GFYF1AX4T3EZ0Z.01MAGH4YN6NMNP7436QP7ZJVJG.webp-1536w.webp"
         }
       ]
     }

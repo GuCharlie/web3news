@@ -625,6 +625,66 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=753945",
+          "author": "Enzo",
+          "description": "グーグルが生成AI「ジェミニ」の暗号解読への利用を制限した。アンソロピック、オープンAIに続く措置で、米AI大手3社の対応が出そろった。3社の制限範囲の違いと、ビットコインにも使われる楕円曲線暗号を巡る経緯を整理する。",
+          "link": "https://coinpost.jp/?p=753945",
+          "publishedOn": "2026-12-28T01:41:19.000Z",
+          "wordCount": 3199,
+          "title": "グーグル、ジェミニの暗号解読利用を制限　米AI大手3社の対応出そろう",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2022/05/Google-Logo-Web3.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2022/05/Google-Logo-Web3.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753939",
+          "author": "A.Yamada",
+          "description": "米コインベース幹部が仮想通貨ビットコインのホワイトペーパーPDF3点の識別子を検証した。サトシ・ナカモトの特定につながり得るアカウント名は確認されていない。",
+          "link": "https://coinpost.jp/?p=753939",
+          "publishedOn": "2026-12-28T01:00:59.000Z",
+          "wordCount": 3191,
+          "title": "コインベース幹部、サトシ・ナカモトの正体に迫る手がかりの一つを検証",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/10/who-is-satoshiii.jpeg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/10/who-is-satoshiii.jpeg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753934",
+          "author": "Enzo",
+          "description": "仮想通貨アナリストのKilla氏は、ビットコインが2027年に8万ドル台後半まで上昇する可能性を示した。過去の相場サイクルとフィボナッチ比率に基づく分析で、戻りの目安は8万2,000から8万4,000ドル。安値を再び更新する余地にも触れた。",
+          "link": "https://coinpost.jp/?p=753934",
+          "publishedOn": "2026-12-27T23:55:17.000Z",
+          "wordCount": 3256,
+          "title": "ビットコイン、27年に8万ドル台後半も　過去サイクル分析＝アナリスト",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/last-bitcoin-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/last-bitcoin-1.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=753931",
+          "author": "Enzo",
+          "description": "ビットコインの弱気相場が過去最長となった。アナリストのDarkfost氏によると、2025年10月の最高値から12月5日の安値まで425日で、従来の406日を上回る。過去サイクルの日数や下落率との違いをグラスノードの分析も交えて整理する。",
+          "link": "https://coinpost.jp/?p=753931",
+          "publishedOn": "2026-12-27T23:03:53.000Z",
+          "wordCount": 3188,
+          "title": "ビットコイン弱気相場、最高値から425日で過去最長に＝アナリスト",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=753927",
           "author": "Enzo",
           "description": "米コインベースの自社資金流出で、関連が疑われるウォレット群が8月から少額の出金を重ねていたとBitqueryが分析した。流出前にバイビットへ送られた約60万USDCについては、Salusが凍結したと説明している。",
@@ -1508,36 +1568,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/02/world-liberty-ondo.jpeg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/02/world-liberty-ondo.jpeg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753348",
-          "author": "Enzo",
-          "description": "バイナンスリサーチは23日、アンソロピックが公開したビットコイン量子対策案の検証ノートについて、主要9論点のうち5つは開発者が対応済みか作業中だと評価した。安全装置の削除など重なる論点と、検証用テストなど新たな貢献とされた4項目を整理する。",
-          "link": "https://coinpost.jp/?p=753348",
-          "publishedOn": "2026-12-23T13:30:52.000Z",
-          "wordCount": 3260,
-          "title": "ビットコイン量子対策の9論点、5つは開発者着手済み＝バイナンスリサーチ",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/nvidia-bitcoin.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/nvidia-bitcoin.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753332",
-          "author": "Enzo",
-          "description": "大和総研は12月21日、AIと量子コンピューターが暗号技術に与える影響をまとめた。ビットコインへの実用的な攻撃は確認されていないと整理。開発者9人が進める耐量子署名の提案や、移行しないBTCの扱いなどの課題を伝える。",
-          "link": "https://coinpost.jp/?p=753332",
-          "publishedOn": "2026-12-23T13:00:20.000Z",
-          "wordCount": 3258,
-          "title": "ビットコイン暗号への実用的な攻撃は未確認、大和総研が量子リスクを整理",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
         }
       ]
     },
@@ -1805,16 +1835,6 @@
           "wordCount": 650,
           "title": "JOC、「Shapella」アップグレードを1/26実施へ",
           "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/24115530/27eadad6110fc42a4aa77102c701a446.jpg"
-        },
-        {
-          "id": "https://www.neweconomy.jp/?p=636655",
-          "author": "NewEconomyPodcast",
-          "description": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]",
-          "link": "https://www.neweconomy.jp/posts/636655",
-          "publishedOn": "2026-12-23T11:14:23.000Z",
-          "wordCount": 648,
-          "title": "【12/23話題】JPYCがシリーズB累計約66億円に、アセマネOneがオンドと日本株ETFをトークン化へ、アンソロピックが耐量子研究ノート公開など（音声ニュース）",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/23182012/322d110f871b1eae0de6afd766ede0a1.jpg"
         }
       ]
     },
@@ -1823,6 +1843,36 @@
       "feedUrl": "https://jp.cointelegraph.com/rss",
       "siteUrl": "https://cointelegraph.jp",
       "articles": [
+        {
+          "id": "https://cointelegraph.jp/markets/xrp-ether-won-turnover-reversal-upbit-december-27",
+          "author": "Cointelegraph",
+          "description": "韓国のアップビットで27日、イーサリアムのウォン建て売買代金がXRPを約45億ウォン上回った。昼まで先行していたXRPが、午後に入って追い抜かれた。",
+          "link": "https://cointelegraph.jp/markets/xrp-ether-won-turnover-reversal-upbit-december-27?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-28T01:32:00.000Z",
+          "wordCount": 252,
+          "title": "XRPとイーサリアム、韓国で売買代金が逆転 アップビットで12月に入って2度目",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAW3K9XW9B5GTR4BXK0SSMHF/article-covers-185416-81-6-of-xrp-supply-is-in-profit-but-traders-in-korea-are-turning-bearish-here-is-1.jpg",
+            "length": "745385",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAW3K9XW9B5GTR4BXK0SSMHF/article-covers-185416-81-6-of-xrp-supply-is-in-profit-but-traders-in-korea-are-turning-bearish-here-is-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/markets/bitcoin-yen-8-million-dollar-50000-five-minute-closes-dec-27",
+          "author": "Cointelegraph",
+          "description": "27日のビットコイン相場は、円建てとドル建てで節目の見え方が分かれた。5万ドルに相当する水準まで円建ての基準を引き上げると、差は一気に縮まった。",
+          "link": "https://cointelegraph.jp/markets/bitcoin-yen-8-million-dollar-50000-five-minute-closes-dec-27?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-27T23:41:00.000Z",
+          "wordCount": 252,
+          "title": "ビットコイン、800万円以上で引けた5分足は176本 5万ドル以上は海外3市場で各2本だけ",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAW3K9CT9JKR7KR608JC9G7K/article-covers-60999-bitcoin-hits-50-000-a-new-historic-milestone-for-btc-price-1.jpeg",
+            "length": "413881",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAW3K9CT9JKR7KR608JC9G7K/article-covers-60999-bitcoin-hits-50-000-a-new-historic-milestone-for-btc-price-1.jpeg"
+        },
         {
           "id": "https://cointelegraph.jp/magazine/bitcoins-government-adoption-hefty-price-tag-2026",
           "author": "Cointelegraph by Yohan Yu",
@@ -2617,66 +2667,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M45MNAH6T9X0V6SRTWP10EC6/bitcoin-lazer-eyes-and-bull-run-graph-6.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov",
-          "author": "Cointelegraph by Yohan Yu",
-          "description": "量子コンピューターによる盗難を防ぐためなら、長く動いていないビットコインの送金を制限してもいいのか。ファイアブロックスの共同創業者は、意見の対立がネットワークの分裂に発展するとみている。",
-          "link": "https://cointelegraph.jp/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-23T13:26:00.000Z",
-          "wordCount": 233,
-          "title": "ビットコインは二つに分かれるのか 量子攻撃に備えた資産凍結案、サトシの110万BTCも焦点に",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBK3F7ZWPJDR2NN6MFN02A/fireblocks-shaulov-magazine.png",
-            "length": "6104527",
-            "type": "image/png"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBK3F7ZWPJDR2NN6MFN02A/fireblocks-shaulov-magazine.png"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/banks-vs-crypto-ai-quantum-threats",
-          "author": "Cointelegraph by Helen Partz",
-          "description": "銀行は本人確認をやり直し、口座を復旧できる。暗号資産を自分で管理する場合、誰が被害を補償するのか。暗号技術が破られた場合に利用者を守る仕組みの違いを、研究者らに聞いた。",
-          "link": "https://cointelegraph.jp/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-23T12:29:00.000Z",
-          "wordCount": 221,
-          "title": "銀行預金と暗号資産、盗まれたお金は取り戻せるか AIと量子時代に問われる補償の範囲",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4A5ARWYH7C24N91EZN6F03/hi-traditional-banks-are-headed-towards-failure.jpg",
-            "length": "722943",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4A5ARWYH7C24N91EZN6F03/hi-traditional-banks-are-headed-towards-failure.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears",
-          "author": "Cointelegraph by Felix Ng",
-          "description": "中央銀行の警告を受け、同じようなソフトウエアを使う銀行にも予防的なサービス停止が広がった。全面再開に踏み切った銀行がある一方、一部では取引制限が続く。",
-          "link": "https://cointelegraph.jp/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-23T11:41:00.000Z",
-          "wordCount": 233,
-          "title": "バングラデシュの銀行、ネット取引を順次再開 サイバー攻撃を警戒し数十行が制限、重大な被害報告なし",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADFFNJ9PER53VPX2VNXTV95/bank-1.jpg",
-            "length": "322139",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MADFFNJ9PER53VPX2VNXTV95/bank-1.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/ai-models-cast-doubt-agentic-payments-traction-2027",
-          "author": "Cointelegraph by Jona Jaupi",
-          "description": "香港科技大学とハッシュキーが480のAIエージェントに来年の業界予測を評価させた。AIが自ら支払う仕組みの普及を巡り、企業が繰り返し使う理由やコストを削減できるかに疑問が集まった。",
-          "link": "https://cointelegraph.jp/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-23T10:53:00.000Z",
-          "wordCount": 224,
-          "title": "AI同士の決済、2027年に商用化へ近づくか ChatGPTなど6モデルの予想は平均43.9％",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD2HP0RZHGNWBGX3AA4NN1R/hi-how-to-utilize-ai-agents-in-decentralized-finance-defi-platforms-1.jpg",
-            "length": "600125",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD2HP0RZHGNWBGX3AA4NN1R/hi-how-to-utilize-ai-agents-in-decentralized-finance-defi-platforms-1.jpg"
         }
       ]
     },
@@ -3324,46 +3314,6 @@
           "wordCount": 3753,
           "title": "【速報】XRP Ledger、耐量子署名への移行を2027年に前倒し｜3月末までにバリデーター投票へ",
           "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAHY9H3P4KCPP1D8M0HCQFN7.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174367",
-          "author": "よきょい",
-          "description": "国税庁は12月23日、仮想通貨の税務に関するFAQを改訂。2026年分の確定申告から青色申告決算書か収支内訳書の所定の欄に書く方法で、評価方法を届け出られるようになります。専用の届出書を別に出す手間が省ける変更です。ただ […]\n投稿 仮想通貨の確定申告、一部で専用の届出書が不要に｜2026年分から は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-nta-crypto-tax-faq-2026/",
-          "publishedOn": "2026-12-23T14:30:00.000Z",
-          "wordCount": 4716,
-          "title": "仮想通貨の確定申告、一部で専用の届出書が不要に｜2026年分から",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAHG2QMQTJ0D43E3GB2MGPX4.01MAHG2R18ZVS0515W4ZGT123G.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174366",
-          "author": "よきょい",
-          "description": "三菱UFJ銀行と三井住友銀行は12月23日から、iOS 18未満のiPhoneを対象に、銀行アプリや一部取引の制限を順次始めました。みずほ銀行も25日以降に続きます。止まる範囲は銀行によって異なります。年末の振り込みを控 […]\n投稿 古いiPhoneで銀行アプリが使えない？3メガ銀行が順次制限へ は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-old-iphone-bank-app-limit/",
-          "publishedOn": "2026-12-23T14:00:00.000Z",
-          "wordCount": 4725,
-          "title": "古いiPhoneで銀行アプリが使えない？3メガ銀行が順次制限へ",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAHFGMWECMQ7DEASJ4EXWSGY.01MAHFGN9XY0QJJBC02R8MDP3J.png-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174364",
-          "author": "よきょい",
-          "description": "中東で米軍を攻撃したイラン製の無人機からエヌビディアの小型AIコンピューター「Jetson」が見つかったと、匿名の米当局者が証言しています。同社は敵対する軍による自社製品の利用に反対する立場を示しました。同社がイランに直 […]\n投稿 イラン無人機からエヌビディア製品か、禁輸をどうすり抜けた？ は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-nvidia-iran-drone-chips/",
-          "publishedOn": "2026-12-23T14:00:00.000Z",
-          "wordCount": 4717,
-          "title": "イラン無人機からエヌビディア製品か、禁輸をどうすり抜けた？",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M76P6K6A748X82YNEQFRYDGG.01M76P6KC38PCTV2S7W8VNM7EZ.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174365",
-          "author": "よきょい",
-          "description": "中国のIT大手がインテルの新しいAI半導体「Crescent Island」に大規模な購入意向を示しているとされます。規模は200万個超、金額で160億〜220億ドル（約2兆6,000億〜3兆6,000億円）です。ただし […]\n投稿 インテルに中国から最大3.6兆円の購入意向か｜供給力と米規制が壁に は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-intel-china-ai-chip-demand/",
-          "publishedOn": "2026-12-23T12:52:44.000Z",
-          "wordCount": 4719,
-          "title": "インテルに中国から最大3.6兆円の購入意向か｜供給力と米規制が壁に",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAHFB54NYW3AYC8J36H075XX.01MAHFB5KRB6PNB6XYK755Z1XD.png-1536w.webp"
         }
       ]
     }

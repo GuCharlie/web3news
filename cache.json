@@ -625,6 +625,66 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=754034",
+          "author": "Enzo",
+          "description": "ビットコインの量子対策「BIP-360」に対応するウォレット規格の草案が28日に公開された。既存ソフトの検証で判明した読み取り拒否などを避けるため、署名前データの共通形式「PSBT」に専用の2項目を設ける。草案の内容と現在の段階を伝える。",
+          "link": "https://coinpost.jp/?p=754034",
+          "publishedOn": "2026-12-29T14:00:19.000Z",
+          "wordCount": 3187,
+          "title": "ビットコイン量子対策、ウォレット間の署名前データ規格に草案",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/nvidia-bitcoin.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/nvidia-bitcoin.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=754016",
+          "author": "幸田直子",
+          "description": "ビットワイズのドラゴシュ氏が、ビットコインの「失われた10年」入りの可能性を指摘した。国家の準備資産採用の遅れや量子リスクを挙げる一方、複数のモデルは「極めて割安」を示すと分析している。",
+          "link": "https://coinpost.jp/?p=754016",
+          "publishedOn": "2026-12-29T13:30:21.000Z",
+          "wordCount": 3210,
+          "title": "ビットコインは「失われた10年」か、価格は極めて割安＝ビットワイズ幹部",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/quantum-bitcoin.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=754019",
+          "author": "Enzo",
+          "description": "SoSoValueは28日、2026年初めにアルトコイン86銘柄へ同額ずつ投資した場合の検証結果を公表した。46銘柄が半値以下となり、1万ドルは5,813ドルに減少。HYPEを除くとビットコインの成績を下回る。",
+          "link": "https://coinpost.jp/?p=754019",
+          "publishedOn": "2026-12-29T13:00:09.000Z",
+          "wordCount": 3189,
+          "title": "アルト86銘柄の過半が半値以下、HYPE除くとBTC下回る＝SoSoValue",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2023/10/CryptoCurrency_1003-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2023/10/CryptoCurrency_1003-1.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=754038",
+          "author": "Enzo",
+          "description": "メタプラネットがビットコイン還元型クレジットカード「METAPLANETカード」の提供予定を発表。発行元のナッジには子会社を通じて出資する。事前登録は29日に開始したが、還元率や年会費は未定。還元の仕組みと各社の役割を整理する。",
+          "link": "https://coinpost.jp/?p=754038",
+          "publishedOn": "2026-12-29T09:00:34.000Z",
+          "wordCount": 3190,
+          "title": "メタプラネット、ビットコインが貯まるクレジットカードを提供へ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/04/0605_metaplanetC-1.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/04/0605_metaplanetC-1.png"
+        },
+        {
           "id": "https://coinpost.jp/?p=754028",
           "author": "Enzo",
           "description": "SBI金融経済研究所が28日に公表した日米調査で、仮想通貨を知る人のうち投資経験がある割合は日本12％、米国45％だった。日本の20代は26％に上る。ステーブルコインの認知度や保有目的、金融資産に占める現預金の比率にも日米の違いが表れた。",
@@ -1208,186 +1268,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/04/FSA-%E9%87%91%E8%9E%8D%E5%BA%81.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/04/FSA-%E9%87%91%E8%9E%8D%E5%BA%81.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753725",
-          "author": "A.Yamada",
-          "description": "スタークウェアのエリ・ベン＝サッソンCEOがスタークネットについて2027年の予測を投稿した。ハッシュ暗号の採用、RWAとステーブルコインの追加などを挙げている。",
-          "link": "https://coinpost.jp/?p=753725",
-          "publishedOn": "2026-12-25T03:35:02.000Z",
-          "wordCount": 3177,
-          "title": "スタークウェアCEO、スタークネットの2027年予測を公開　耐量子L1立ち上げ予定",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2023/04/Starknet_0425-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2023/04/Starknet_0425-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753741",
-          "author": "Enzo",
-          "description": "バーチャルオフィス運営のワンストップビジネスセンターがJPYC社と業務提携。2027年2月頃から全国51拠点の月額利用料を円建てステーブルコインJPYCで支払えるようにする。会員向け割引の予定や、社内の経費精算での活用もまとめた。",
-          "link": "https://coinpost.jp/?p=753741",
-          "publishedOn": "2026-12-25T03:00:11.000Z",
-          "wordCount": 3186,
-          "title": "バーチャルオフィス料金、JPYC払いに対応へ　51拠点で27年2月頃",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/virtual-JPYC.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/virtual-JPYC.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753657",
-          "author": "菊谷ルイス",
-          "description": "仮想通貨アルゴランド（ALGO）が、量子コンピュータによる解読に備えた署名方式を1種類から5種類に増やす計画だ。2027年1月初旬のアップデートを予定し、既存のアカウントも資金を移さずに切り替えられる。",
-          "link": "https://coinpost.jp/?p=753657",
-          "publishedOn": "2026-12-25T02:30:55.000Z",
-          "wordCount": 3171,
-          "title": "アルゴランド、耐量子署名方式を1種類から5種類に拡充へ",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2022/05/wormhole-algorand-1.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2022/05/wormhole-algorand-1.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753678",
-          "author": "A.Yamada",
-          "description": "仮想通貨交換サービスのButter Networkでコントラクト承認を悪用した攻撃が発生。推計約320万ドル超が流出し、利用者に承認の取り消しが呼びかけられている。",
-          "link": "https://coinpost.jp/?p=753678",
-          "publishedOn": "2026-12-25T01:00:08.000Z",
-          "wordCount": 3186,
-          "title": "仮想通貨スワップ「バターネットワーク」に攻撃、推計5億円超が流出",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2022/10/hacking_exploit2.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2022/10/hacking_exploit2.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753658",
-          "author": "菊谷ルイス",
-          "description": "米財務省は23日、ジーニアス法に基づく最終規則を公表した。流通額100億ドル以下のステーブルコイン発行企業が州の監督を選ぶための基準を定め、州認可の既存企業には2027年1月から最長12カ月の猶予を設けた。",
-          "link": "https://coinpost.jp/?p=753658",
-          "publishedOn": "2026-12-25T00:35:57.000Z",
-          "wordCount": 3171,
-          "title": "米財務省、2027年1月18日施行の「ジーニアス法」でステーブルコイン州規制の最終規則を決定",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/japan-treasury-depart.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/japan-treasury-depart.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753671",
-          "author": "CoinPost編集部",
-          "description": "仮想通貨ビットコインは25日未明に心理的節目の5万ドル近くまで上昇し、執筆時点では4万8,800ドル付近で推移している。今回の反発局面では、現物市場の取引高の増加に加え、先物市場におけるショートポジションの強制決済に伴う買い戻しが上昇に寄与したとみられる。",
-          "link": "https://coinpost.jp/?p=753671",
-          "publishedOn": "2026-12-25T00:00:32.000Z",
-          "wordCount": 2995,
-          "title": "ビットコイン、現物買い主導で5万ドルに迫る　メジャーSQの需給に注目｜仮想NISHI",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/12/IMG_0557.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/12/IMG_0557.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753659",
-          "author": "菊谷ルイス",
-          "description": "ビットコインが使う暗号技術SHA-256で、全64段階の計算を42段階に減らした簡略版が突破された。異なるデータから同じ計算結果が出る例が見つかったもので、論文は仮想通貨ビットコインも使う完全版には影響しないとしている。",
-          "link": "https://coinpost.jp/?p=753659",
-          "publishedOn": "2026-12-24T23:05:59.000Z",
-          "wordCount": 3195,
-          "title": "ビットコイン暗号技術SHA-256、42段階の簡略版が突破されるも完全版に影響なし",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/quantum-bitcoin-new-proposal.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/quantum-bitcoin-new-proposal.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753638",
-          "author": "菊谷ルイス",
-          "description": "仮想通貨取引所大手バイナンスが、量子コンピュータの脅威に備え、6日から12日にかけて50万6,000BTCを新しいアドレスへ移した。公開鍵が露出した使い回しのアドレスに置かれた割合は、3週間足らずで保有分の81％から21％に下がった。",
-          "link": "https://coinpost.jp/?p=753638",
-          "publishedOn": "2026-12-24T22:40:36.000Z",
-          "wordCount": 3179,
-          "title": "バイナンス、量子対策で1週間に50万BTCを移動、リスクのある保有分は21％まで減少",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2021/08/binance-us-funding-.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2021/08/binance-us-funding-.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753639",
-          "author": "菊谷ルイス",
-          "description": "日銀の植田総裁は24日、AIを巡る動向を利上げの時期やペースを検討する重要な点検ポイントの一つに挙げ、サイバーセキュリティの脅威の高まりも指摘した。暗号資産でもハッキング被害が過去最大となり、量子コンピュータへの備えが進んでいる。",
-          "link": "https://coinpost.jp/?p=753639",
-          "publishedOn": "2026-12-24T22:05:39.000Z",
-          "wordCount": 3189,
-          "title": "日銀の植田総裁、AI動向を利上げ判断の点検ポイントに　サイバー脅威も指摘",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/tokyo-a16z-PM-takaichi-.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/05/tokyo-a16z-PM-takaichi-.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753640",
-          "author": "菊谷ルイス",
-          "description": "ストラテジーのセイラー会長が、最後のビットコインが採掘される2140年の予測をXに投稿した。新規発行の終了後もネットワークは強くなり続けると話した。一方、ヴィタリック・ブテリン氏は過去にマイナーの手数料収入の不足を指摘していた。",
-          "link": "https://coinpost.jp/?p=753640",
-          "publishedOn": "2026-12-24T21:40:42.000Z",
-          "wordCount": 3245,
-          "title": "セイラー会長が予測「最後のビットコイン採掘後の2140年もネットワークは強固」",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/last-bitcoin-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/last-bitcoin-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753641",
-          "author": "菊谷ルイス",
-          "description": "仮想通貨のウォレットとアプリをつなぐWalletConnectが、社内システムへの不正アクセスを公表した。決済サービスの一部利用者の個人情報が対象で、ウォレット接続や取引が侵害された形跡は現時点で見つかっていない。",
-          "link": "https://coinpost.jp/?p=753641",
-          "publishedOn": "2026-12-24T21:20:44.000Z",
-          "wordCount": 3167,
-          "title": "仮想通貨ウォレット接続サービスWalletConnectに不正アクセス、決済利用者の個人情報が対象に",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/hack-warning-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/hack-warning-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753642",
-          "author": "菊谷ルイス",
-          "description": "米国の仮想通貨現物ETFは2026年、ビットコインから約78億ドルが流出した一方、XRPやソラナは流入超を保った。累積流入額はXRPがソラナを超え、1本当たりの月平均流入額ではジーキャッシュが両銘柄を上回った。",
-          "link": "https://coinpost.jp/?p=753642",
-          "publishedOn": "2026-12-24T21:00:46.000Z",
-          "wordCount": 3194,
-          "title": "XRPやソラナの現物ETFは2026年も流入超、ビットコインは1.2億兆円流出",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/11/xrp-etf-etf-etf-win-win-win.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/11/xrp-etf-etf-etf-win-win-win.jpg"
         }
       ]
     },
@@ -1523,6 +1403,96 @@
       "feedUrl": "https://jp.cointelegraph.com/rss",
       "siteUrl": "https://cointelegraph.jp",
       "articles": [
+        {
+          "id": "https://cointelegraph.jp/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest",
+          "author": "Cointelegraph by Felix Ng",
+          "description": "クリスマスにビットコインが一時5万ドル（約813万円）を回復した週、主要アルトコインではジーキャッシュが18.5％上げた。米コインベースの資金流出からイーサリアムの耐量子化まで、先週の動きを振り返る。",
+          "link": "https://cointelegraph.jp/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-29T13:57:00.000Z",
+          "wordCount": 385,
+          "title": "ビットコインは週間5.9％高、イーサとXRPも上昇 主要アルトコインの上昇率・下落率上位3銘柄は？",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png",
+            "length": "3103150",
+            "type": "image/png"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style.png"
+        },
+        {
+          "id": "https://cointelegraph.jp/magazine/the-10b-question-where-crypto-safe-after-2026",
+          "author": "Cointelegraph by Isabelle Castro",
+          "description": "取引所に預けても、自分で鍵を持っても被害が出た2026年。AIで攻撃が速まる中、一度の被害で全てを失わないために何ができるか。ウォレットや取引所の安全を担う専門家に聞いた。",
+          "link": "https://cointelegraph.jp/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-29T12:48:00.000Z",
+          "wordCount": 400,
+          "title": "暗号資産の盗難が年100億ドル突破 取引所も専用端末も被害、専門家は資産をどう分ける？",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png",
+            "length": "2282740",
+            "type": "image/png"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png"
+        },
+        {
+          "id": "https://cointelegraph.jp/magazine/is-bitcoin-too-volatile-to-risk-your-retirement-on",
+          "author": "Cointelegraph by Christina Comben",
+          "description": "ビットコインの値下がりが一時的でも、生活費のために今月売らなければならない人には、回復を待つ余裕がない。老後の資産にどこまで組み入れるか。米国の専門家で答えが分かれた。",
+          "link": "https://cointelegraph.jp/magazine/is-bitcoin-too-volatile-to-risk-your-retirement-on?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-29T11:37:00.000Z",
+          "wordCount": 358,
+          "title": "老後資金の何％をビットコインに？ MIT教授が「ゼロ」と答えた理由",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1ZBNEHJ54QYSM9PS5HZF0CH/magazine-retire-early-with-crypto.jpg",
+            "length": "507904",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1ZBNEHJ54QYSM9PS5HZF0CH/magazine-retire-early-with-crypto.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/magazine/self-custody-hardware-wallets-next-decade",
+          "author": "Cointelegraph by Helen Partz",
+          "description": "ビットコインが取引所から消えても、その先で秘密鍵を握っているのが個人か保管業者かは分からない。相次ぐ端末の改ざんや復元の難しさを前に、暗号資産の自己管理は今後10年でどう変わるのか。",
+          "link": "https://cointelegraph.jp/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-29T10:28:00.000Z",
+          "wordCount": 286,
+          "title": "取引所のビットコインはピークから41万枚減 自分で保管する人が増えたとは言い切れない理由",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JAWJ0BDTNGY0NZXAEJWN1Y/1-46.png",
+            "length": "3247219",
+            "type": "image/png"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JAWJ0BDTNGY0NZXAEJWN1Y/1-46.png"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high",
+          "author": "Cointelegraph by Felix Ng",
+          "description": "12月24～26日に暗号資産業界でサイバー攻撃が相次いだ。被害は判明分だけで13億円超。流動性を失い、事業の終了を決めたプロジェクトもある。",
+          "link": "https://cointelegraph.jp/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-29T09:16:00.000Z",
+          "wordCount": 433,
+          "title": "クリスマスの3日間に暗号資産13事業が被害 損失800万ドル超、コインベースの被害額は未公表",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg",
+            "length": "368373",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAXFP256FZ5CM1672YEZQGRQ/hi-new-year-x-mas-santa-krampus.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/uk-tokenized-fund-tax-rules-05-transfer-tax",
+          "author": "Cointelegraph by Helen Partz",
+          "description": "英歳入関税庁がトークン化ファンドの税務上の扱いを明確にした。運用会社に売買を通知し、保有者名簿を更新すれば、通常は印紙税に相当する0.5％の課税が免除される。",
+          "link": "https://cointelegraph.jp/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-29T08:29:00.000Z",
+          "wordCount": 283,
+          "title": "トークン化ファンドの売買、0.5％の税がかかるのはいつか 英国で分かれ目になる名簿の更新",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY2GCERNXRVFSCSED3Q245G/hi-how-you-could-save-money-when-reporting-crypto-taxes.jpg",
+            "length": "546418",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY2GCERNXRVFSCSED3Q245G/hi-how-you-could-save-money-when-reporting-crypto-taxes.jpg"
+        },
         {
           "id": "https://cointelegraph.jp/news/vietnam-first-crypto-exchange-license-scex",
           "author": "Cointelegraph by Helen Partz",
@@ -2287,111 +2257,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAKJHV4MKKGJ8FJHE6W1G4D6/hi-bitcoin-vs-gold-who-wins-the-christmas-rally.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr",
-          "author": "Cointelegraph by Felix Ng",
-          "description": "分散型ネットワークのEvernodeは、2044口座から暗号資産が流出し、さらに4時間で268万EVRが不正に支払われたと説明した。攻撃前の残高をもとに再出発を図る。",
-          "link": "https://cointelegraph.jp/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-25T03:44:00.000Z",
-          "wordCount": 282,
-          "title": "Evernode、攻撃受けネットワーク停止へ EVRの購入を控えるよう呼びかけ、新トークンで再始動を計画",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJTDWS015EBRKM2T5WZGG3N/not-like-before-digital-currencies-debut-amid-covid-19.jpg",
-            "length": "350687",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJTDWS015EBRKM2T5WZGG3N/not-like-before-digital-currencies-debut-amid-covid-19.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
-          "author": "Cointelegraph by Zoltan Vardai",
-          "description": "米国で決済用ステーブルコインを発行する企業が州の監督下にとどまるための基準が決まった。州の制度が審査を受ける間、一部の発行会社は業務を継続できる。",
-          "link": "https://cointelegraph.jp/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-25T02:51:00.000Z",
-          "wordCount": 279,
-          "title": "米財務省、ステーブルコインの州監督基準を決定 条件を満たす既存の発行会社に最長12カ月の猶予",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAKQXQGRZ857JDM6TK6AQRMJ/hi-us-stablecoin-bills-compared-genius-act.jpg",
-            "length": "772714",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAKQXQGRZ857JDM6TK6AQRMJ/hi-us-stablecoin-bills-compared-genius-act.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/markets/bitcoin-holds-gains-us-core-us-inflation-rises",
-          "author": "Cointelegraph by Jona Jaupi",
-          "description": "米国の11月の個人消費支出物価指数は市場予想を上回った。翌1月に米連邦準備制度理事会が0.25ポイント利上げする確率は、先物市場で1カ月前の63.2％から85％に上がった。",
-          "link": "https://cointelegraph.jp/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-25T01:32:00.000Z",
-          "wordCount": 269,
-          "title": "米コアPCE、11月は前年比3.4％上昇 1月の利上げ観測強まる、ビットコインは24日未明に4万7000ドル近辺",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KK0Y54WJHFMWNR7WW9P8FT/hi-crypto-trading-basics-a-beginners-guide-to-cryptocurrency-order-types1-4.jpg",
-            "length": "1057996",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3KK0Y54WJHFMWNR7WW9P8FT/hi-crypto-trading-basics-a-beginners-guide-to-cryptocurrency-order-types1-4.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours",
-          "author": "Cointelegraph by Felix Ng",
-          "description": "複数のウォレットを転々とした暗号資産は、米ドル連動型のUSDTに交換され、最後は一つのウォレットに集まった。シンガポール警察が被害額の約96％を回収した。",
-          "link": "https://cointelegraph.jp/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-25T00:49:00.000Z",
-          "wordCount": 280,
-          "title": "盗まれた暗号資産、通報から6時間以内に約384万ドルを回収 シンガポール警察とテザーが連携",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7WNFYH0FRWPZX615E3RNKNQ/sponsored-marina-bay-sand-singapore-light-water11-1.jpg",
-            "length": "619850",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7WNFYH0FRWPZX615E3RNKNQ/sponsored-marina-bay-sand-singapore-light-water11-1.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/russia-sberbank-bitcoin-trading-live",
-          "author": "Cointelegraph by Helen Partz",
-          "description": "ロシアのズベルバンクが銀行アプリに暗号資産の売買機能を組み込んだ。ビットコインとイーサをルーブルで取引でき、利用には投資家向けのテストに合格する必要がある。",
-          "link": "https://cointelegraph.jp/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-24T23:37:00.000Z",
-          "wordCount": 267,
-          "title": "ビットコインを銀行アプリで500ルーブルから ロシア最大手のズベルバンク、ウォレットの申し込みは4万件超",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4AKW3XPT7HT038RPJCR9B5F/digital-bank-russia.jpg",
-            "length": "322470",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4AKW3XPT7HT038RPJCR9B5F/digital-bank-russia.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million",
-          "author": "Cointelegraph by Jona Jaupi",
-          "description": "複数のブロックチェーンで暗号資産が不正に引き出された。バイナンスウォレットは新たな承認を遮断したが、利用者が以前に与えた権限は残るという。",
-          "link": "https://cointelegraph.jp/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-24T22:43:00.000Z",
-          "wordCount": 287,
-          "title": "Butter Networkで約320万ドル流出か 過去に利用した人にもトークンの承認取り消しを要請",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RTGB6W8ZNJPV69XHVA5WD7/hi-crypto-mixers-and-crosschain-bridges-how-hackers-hide-stolen-assets.jpg",
-            "length": "466821",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RTGB6W8ZNJPV69XHVA5WD7/hi-crypto-mixers-and-crosschain-bridges-how-hackers-hide-stolen-assets.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
-          "author": "Cointelegraph by Jona Jaupi",
-          "description": "ビットコインは4万9756ドル（約806万円）まで上昇した。米国とイランの緊張が和らぎ、米中の貿易休戦も延長されたが、米国の現物ETFは初の年間純流出に向かっている。",
-          "link": "https://cointelegraph.jp/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-24T22:02:00.000Z",
-          "wordCount": 273,
-          "title": "ビットコイン、25日未明に5万ドル目前 95億ドル分のオプション満期、クリスマスの薄商いに警戒",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAMDNQYCWT459JS6SWVFKV2A/hi-can-bitcoins-hard-cap-of-21-million-be-changed-1.jpg",
-            "length": "447343",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAMDNQYCWT459JS6SWVFKV2A/hi-can-bitcoins-hard-cap-of-21-million-be-changed-1.jpg"
         }
       ]
     },
@@ -2400,6 +2265,36 @@
       "feedUrl": "https://crypto-times.jp/feed",
       "siteUrl": "https://crypto-times.jp/",
       "articles": [
+        {
+          "id": "https://crypto-times.jp/?p=174462",
+          "author": "Crypto Times 編集部",
+          "description": "韓国の情報機関である国家情報院は29日、北朝鮮が2026年に、Binanceなど海外の複数の仮想通貨事業者から合わせて9.3兆ウォン相当の仮想通貨を盗んだと発表しました。29日のレートで約1.1兆円にあたり、同院は過去最 […]\n投稿 北朝鮮、2026年に仮想通貨9.3兆ウォンを窃取｜韓国の国家情報院が発表、Binanceなどから過去最高額 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-north-korea-crypto-theft-9-3-trillion-won-nis-1229/",
+          "publishedOn": "2026-12-29T12:53:00.000Z",
+          "wordCount": 3774,
+          "title": "北朝鮮、2026年に仮想通貨9.3兆ウォンを窃取｜韓国の国家情報院が発表、Binanceなどから過去最高額",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MB0VH72WR4T5NAC9RY4PD9FV.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174463",
+          "author": "Crypto Times 編集部",
+          "description": "メタプラネットは29日、利用額に応じてビットコインで還元するクレジットカード「METAPLANETカード」を提供する予定だと発表し、同じ日に事前登録の受付を始めました。発行はカード会社のナッジが担い、国際ブランドはVis […]\n投稿 メタプラネット、ビットコインが貯まるクレジットカードの事前登録を開始｜ナッジが発行、3月に予告した還元率1.6%は示さず は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-metaplanet-card-bitcoin-rewards-nudge-preregistration-1229/",
+          "publishedOn": "2026-12-29T12:38:00.000Z",
+          "wordCount": 3759,
+          "title": "メタプラネット、ビットコインが貯まるクレジットカードの事前登録を開始｜ナッジが発行、3月に予告した還元率1.6%は示さず",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MB0VH7WV71VKESCWN7Q5NZ4Q.jpg-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174464",
+          "author": "Crypto Times 編集部",
+          "description": "米国の10年債の利回りが29日、一時5.09%台まで上がりました。12月3日以来の高い水準です。28日の終値は5.04%で、21日から5営業日続けて5%を上回っています。 28日に行われた2年債と5年債の入札は、どちらも […]\n投稿 米10年債利回りが一時5.09%台、12月3日以来の高さ｜2年債と5年債の入札は応札倍率が低下、ビットコインは4万8,000ドル台 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-us-10-year-yield-5-09-treasury-auction-bitcoin-1229/",
+          "publishedOn": "2026-12-29T12:22:30.000Z",
+          "wordCount": 3855,
+          "title": "米10年債利回りが一時5.09%台、12月3日以来の高さ｜2年債と5年債の入札は応札倍率が低下、ビットコインは4万8,000ドル台",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MB0VH8X3DDXGRNE44CVY5X2V.jpg-1536w.webp"
+        },
         {
           "id": "https://crypto-times.jp/?p=174460",
           "author": "Crypto Times 編集部",
@@ -3039,16 +2934,6 @@
           "wordCount": 3770,
           "title": "トランプ氏、AI半導体の対中輸出を制限する法案に「署名する」｜東京エレクトロンなど装置株に売り、中国は対抗を警告",
           "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MANNK9W01ZEDEE9T2FWQ0D9T.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174393",
-          "author": "Crypto Times 編集部",
-          "description": "政府が2025年12月26日に閣議決定した2026年度（令和8年度）予算案で、経済産業省のAI・半導体関連予算が前年度当初の3,328億円から1兆2,390億円に増えました。増加額は9,062億円、伸び率は272.3%で […]\n投稿 AI・半導体予算を3.7倍の1.2兆円に｜フィジカルAI開発に新規3873億円 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-japanese-government-increases-ai-and-semiconductor-budget-3-7-fold-to-1-2-trillion-yen/",
-          "publishedOn": "2026-12-25T03:41:56.000Z",
-          "wordCount": 4729,
-          "title": "AI・半導体予算を3.7倍の1.2兆円に｜フィジカルAI開発に新規3873億円",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MANMHYZKG9ZG7KPVSM3PK70W.01MANMHZJHQJ9W1SQRW1D4M3GX.jpeg-1536w.webp"
         }
       ]
     }

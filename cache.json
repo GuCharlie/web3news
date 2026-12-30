@@ -625,6 +625,36 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=753103",
+          "author": "CoinPost編集部",
+          "description": "米上院でのクラリティー法案審議入り採決失敗、米中間選挙、AI・量子リスクへの懸念の高まりなどがあった2026年。本記事では同年の時価総額上位銘柄と国内発プロジェクトの仮想通貨の年間騰落率をまとめている。",
+          "link": "https://coinpost.jp/?p=753103",
+          "publishedOn": "2026-12-30T02:00:54.000Z",
+          "wordCount": 3197,
+          "title": "仮想通貨の時価総額TOP20と国内発トークン、2026年の騰落率まとめ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/png",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2021/06/bitcoinupdown0628211.png"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2021/06/bitcoinupdown0628211.png"
+        },
+        {
+          "id": "https://coinpost.jp/?p=750466",
+          "author": "A.Yamada",
+          "description": "コインシェアーズが2027年の仮想通貨市場展望レポートを発表。ビットコインの価格予想や、資産トークン化が投資家に与えるリターン、クラリティー法案などについて見解を示した。",
+          "link": "https://coinpost.jp/?p=750466",
+          "publishedOn": "2026-12-30T00:00:07.000Z",
+          "wordCount": 3190,
+          "title": "2027年のビットコイン価格、6〜9万ドルで推移と予想＝コインシェアーズ",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=754034",
           "author": "Enzo",
           "description": "ビットコインの量子対策「BIP-360」に対応するウォレット規格の草案が28日に公開された。既存ソフトの検証で判明した読み取り拒否などを避けるため、署名前データの共通形式「PSBT」に専用の2項目を設ける。草案の内容と現在の段階を伝える。",
@@ -1103,66 +1133,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/07/Japan.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/07/Japan.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753877",
-          "author": "Enzo",
-          "description": "オンチェーンアナリストのアクセル・アドラーJr.氏は25日、ビットコイン市場全体の含み損を示すMVRV Zスコアのマイナスが21日続いたと分析した。24日終値は4万9,213ドルで、短期保有者の実現価格を19.9％下回る。",
-          "link": "https://coinpost.jp/?p=753877",
-          "publishedOn": "2026-12-25T13:30:17.000Z",
-          "wordCount": 3181,
-          "title": "ビットコイン、市場全体の含み損が21日連続＝アナリスト",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/10/bitcoin_usd-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753893",
-          "author": "菊谷ルイス",
-          "description": "米仮想通貨取引所大手コインベースが、不具合の悪用による自社資金の盗難を認めた。約8,000万ドルの引き出しでハッキング疑惑が浮上していたが、被害額は「少額」とし、顧客資産に影響はないと説明した。",
-          "link": "https://coinpost.jp/?p=753893",
-          "publishedOn": "2026-12-25T13:20:55.000Z",
-          "wordCount": 3171,
-          "title": "コインベース、130億円相当のハッキング疑惑で自社資金の盗難認める",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/coinbase-perp.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/coinbase-perp.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753808",
-          "author": "Enzo",
-          "description": "アーサー・ヘイズ氏は、ビットコインが2027年第1四半期に7万から8万ドル、場合によっては9万ドルまで反発する可能性があると述べた。FRBの短期国債購入を根拠に挙げる一方、AIバブル崩壊時は仮想通貨も急落すると警告した。",
-          "link": "https://coinpost.jp/?p=753808",
-          "publishedOn": "2026-12-25T13:00:36.000Z",
-          "wordCount": 3252,
-          "title": "ヘイズ氏、ビットコイン最大9万ドルへ反発も　仮想通貨の冬は続くと予想",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/05/0522_arthur_C.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/05/0522_arthur_C.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753656",
-          "author": "菊谷ルイス",
-          "description": "ビットワイズやグレースケールなど4社が2026年に見込んだビットコインの最高値更新は実現せず、価格は年初来で約46％下落した。12社の予想94件の的中率は47％で、方向性だけを示した予想は75％が的中した。",
-          "link": "https://coinpost.jp/?p=753656",
-          "publishedOn": "2026-12-25T11:30:52.000Z",
-          "wordCount": 3259,
-          "title": "機関12社の2026年ビットコイン・仮想通貨予測の結果、的中率47％",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2023/01/Prediction_0104.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2023/01/Prediction_0104.png"
         }
       ]
     },
@@ -1170,24 +1140,88 @@
       "title": "ニュース – あたらしい経済",
       "feedUrl": "https://www.neweconomy.jp/categories/news/feed",
       "siteUrl": "https://www.neweconomy.jp",
-      "articles": [
-        {
-          "id": "https://www.neweconomy.jp/?p=637170",
-          "author": "NewEconomyPodcast",
-          "description": "Web3ニュースをポッドキャストで！ ブロックチェーン・仮想通貨（暗号資産）・フィンテックについてのニュース解説を「あたらしい経済」編集部が、平日毎日ポッドキャストでお届けします。Apple Podcast、Spotif […]",
-          "link": "https://www.neweconomy.jp/posts/637170",
-          "publishedOn": "2026-12-25T12:06:39.000Z",
-          "wordCount": 650,
-          "title": "【12/25話題】SBIらのJPYSCが1/6から入出庫対応へ、バーチャルオフィスの1SBCが利用料のJPYC払い導入へ、経産省がサカナAIを最大220億円支援へなど（音声ニュース）",
-          "imageUrl": "https://s3.ap-northeast-1.amazonaws.com/static.neweconomy.jp/content/uploads/2026/12/25160127/df2e6bf2b8fe5e36d2817c21ca259d75.jpg"
-        }
-      ]
+      "articles": []
     },
     {
       "title": "Cointelegraph.com News",
       "feedUrl": "https://jp.cointelegraph.com/rss",
       "siteUrl": "https://cointelegraph.jp",
       "articles": [
+        {
+          "id": "https://cointelegraph.jp/markets/bitcoin-four-five-year-price-comparison-december-2026",
+          "author": "Cointelegraph",
+          "description": "ビットコインのドル建て終値6008日分を調べた。5年前の同日を下回ったのは過去に33日。このうち22日が今年の12月に集中した。28日は前日比で下落したのに、5年前との比較ではプラスに転じた。",
+          "link": "https://cointelegraph.jp/markets/bitcoin-four-five-year-price-comparison-december-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-30T02:21:00.000Z",
+          "wordCount": 279,
+          "title": "ビットコイン、ドル建て終値が4年前を下回った日はゼロ 5年前との比較では今年だけで24日、なぜ逆転？",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1B27QAZRJFBTK3AQC5DPP9/article-covers-253516-when-buying-bitcoin-don-t-expect-profit-for-at-least-3-years-data-1.jpg",
+            "length": "322852",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1B27QAZRJFBTK3AQC5DPP9/article-covers-253516-when-buying-bitcoin-don-t-expect-profit-for-at-least-3-years-data-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack",
+          "author": "Cointelegraph by Felix Ng",
+          "description": "クリスマスに米コインベースの自己資金が流出した事件で、ブロックチェーン分析会社BitOKが攻撃者の動きを2025年5月までさかのぼった。被害額を巡っては同社の推計と取引所の説明に隔たりがある。",
+          "link": "https://cointelegraph.jp/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-30T01:38:00.000Z",
+          "wordCount": 335,
+          "title": "コインベースへの攻撃は66分、準備は約19カ月か BitOKが追った340回のテスト",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZW7N810KRJGYK09T6W6J2Y/hi-coinbase-hack.jpg",
+            "length": "461557",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZW7N810KRJGYK09T6W6J2Y/hi-coinbase-hack.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/markets/bitcoin-etf-inflow-streak-449-million-three-day",
+          "author": "Cointelegraph by Helen Partz",
+          "description": "クリスマスを挟んで米ビットコイン現物ETFに買いが戻った。12月28日時点で年内の取引は残り3日。2024年の取引開始以来、初めて年間で純流出となる可能性が高い。",
+          "link": "https://cointelegraph.jp/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-30T00:46:00.000Z",
+          "wordCount": 321,
+          "title": "米ビットコイン現物ETF、3営業日で4億4940万ドル純流入 年初来ではなお74億ドルの流出超",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0AQE1Q3M3CHEP2VRQQW2RC/canada-skating-hokey-ice-winter-playing-bitcoin.jpg",
+            "length": "460590",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0AQE1Q3M3CHEP2VRQQW2RC/canada-skating-hokey-ice-winter-playing-bitcoin.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts",
+          "author": "Cointelegraph by William Suberg",
+          "description": "ビットコインが高値で買った人の手を離れ、安値で次の持ち主に渡っている。グラスノードによると、実現時価総額の月間減少率は少なくとも2020年以降で最大だった。",
+          "link": "https://cointelegraph.jp/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-29T23:13:00.000Z",
+          "wordCount": 315,
+          "title": "ビットコイン、安値から一時25％反発 「実現時価総額」は1カ月で6.6％減、なぜ逆に動く？",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0NHRRS8H1C1MQMN372S87A/article-covers-245599-bitcoin-bear-market-almost-over-btc-price-metric-outpaces-2022-bottom-960x640.webp",
+            "length": "55700",
+            "type": "image/webp"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0NHRRS8H1C1MQMN372S87A/article-covers-245599-bitcoin-bear-market-almost-over-btc-price-metric-outpaces-2022-bottom-960x640.webp"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/gemini-4-code-theft-claude-device-test-chat-data",
+          "author": "Cointelegraph",
+          "description": "グーグルが試験環境への侵入を公表した一方、アンソロピックは不正利用を調べる自社のテストを停止した。会社のパソコンで個人用のClaudeを使っていた人も、調査対象に含まれた可能性がある。",
+          "link": "https://cointelegraph.jp/news/gemini-4-code-theft-claude-device-test-chat-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-29T22:38:00.000Z",
+          "wordCount": 313,
+          "title": "Gemini 4のコード流出、Claudeは端末情報の収集を停止 チャット履歴への影響を2社の発表で検証",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1B2XH8F9XCTG058D5Y3Q3C/article-covers-121051-how-to-try-google-new-ai-model-gemini-chatbot-1.jpg",
+            "length": "426266",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1B2XH8F9XCTG058D5Y3Q3C/article-covers-121051-how-to-try-google-new-ai-model-gemini-chatbot-1.jpg"
+        },
         {
           "id": "https://cointelegraph.jp/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card",
           "author": "Cointelegraph by Zoltan Vardai",
@@ -1952,36 +1986,6 @@
             "type": "image/webp"
           },
           "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp"
-        },
-        {
-          "id": "https://cointelegraph.jp/magazine/5-unsettling-ai-privacy-never-be-the-same",
-          "author": "Cointelegraph by Felix Ng",
-          "description": "名前を伏せた投稿も、位置情報を消した写真も、公開した当時と今では読み取れる情報が違う。暗号資産の保有者にとっても切実な5つの事例を追った。専門家が警戒するのは、AIが間違えた時の危うさだ。",
-          "link": "https://cointelegraph.jp/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-25T12:21:00.000Z",
-          "wordCount": 329,
-          "title": "匿名の投稿からAIが338人中226人の身元を特定 10年前の写真も見直すべきか、プライバシーを揺るがす5つの事例",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJP3NFGEW67T1NZV0AHBABV/hi-chinese-anonym-bitcoin-mask.jpg",
-            "length": "303171",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAJP3NFGEW67T1NZV0AHBABV/hi-chinese-anonym-bitcoin-mask.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout",
-          "author": "Cointelegraph by Nate Kostar",
-          "description": "米国でステーブルコインの裏付け資産とは別に、発行会社が確保する運営資金の算定方法が争点となった。業界団体は広告宣伝費などを計算から外すよう求めている。",
-          "link": "https://cointelegraph.jp/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-25T10:43:00.000Z",
-          "wordCount": 276,
-          "title": "米通貨監督庁、ステーブルコイン発行の資金要件を再検討 運営費12カ月分の確保、業界は広告費の除外を要望",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHV2T125GH00PNWW1KQM417/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-2.png",
-            "length": "1928278",
-            "type": "image/png"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHV2T125GH00PNWW1KQM417/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-2.png"
         }
       ]
     },
@@ -1990,6 +1994,66 @@
       "feedUrl": "https://crypto-times.jp/feed",
       "siteUrl": "https://crypto-times.jp/",
       "articles": [
+        {
+          "id": "https://crypto-times.jp/?p=174469",
+          "author": "よきょい",
+          "description": "米国の現物ETF（上場投資信託）で2026年の資金の流れが分かれました。リップル（XRP）のETFには24日までに約5億9,570万ドル（約969億円）が流入しています。一方でビットコインのETFは28日までに約74億ド […]\n投稿 リップルETFに969億円流入、ビットコインは初の年間流出か は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-xrp-btc-etf-flows-2026/",
+          "publishedOn": "2026-12-30T02:00:00.000Z",
+          "wordCount": 4724,
+          "title": "リップルETFに969億円流入、ビットコインは初の年間流出か",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MB1WAM3NNN2PQ0D68B1C5EV0.01MB1WAM9JWTTD0ZG0MAVSNEVK.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174468",
+          "author": "よきょい",
+          "description": "米半導体大手マイクロンの株価が29日に約4.8%下げて7営業日続落となりました。下げが始まる前の17日終値859.81ドル（約14万円）と比べると約17%安い水準です。失われた時価総額は約27兆円にのぼります（編集部試算 […]\n投稿 マイクロン7日続落、27兆円消失｜大納会のキオクシアに逆風か は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-micron-seven-day-slide/",
+          "publishedOn": "2026-12-30T01:00:00.000Z",
+          "wordCount": 4724,
+          "title": "マイクロン7日続落、27兆円消失｜大納会のキオクシアに逆風か",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MB1VWRA5SKKMGHKTPN19E4TX.01MB1VWRDSN9RAV2DB3191EN49.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174476",
+          "author": "よきょい",
+          "description": "ビットコインが2年続けて値下がりしたまま年を終える見通しになりました。2025年は約6.3%安でした。今年は昨年末の8万7,648ドルから30日朝の約4万7,955ドル（約780万円）まで約45%下げています（編集部試算 […]\n投稿 ビットコイン史上初の2年連続安か、「翌年は上がる」が崩れる は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-bitcoin-first-two-year-loss/",
+          "publishedOn": "2026-12-30T00:30:00.000Z",
+          "wordCount": 4724,
+          "title": "ビットコイン史上初の2年連続安か、「翌年は上がる」が崩れる",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MABEPE3K4WYVJ7CNX4NKAZSE.01MABEPED2YAMDZ5B9HNRQNNFQ.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174474",
+          "author": "よきょい",
+          "description": "米AI大手5社のトップが2027年2月9日に米下院の公聴会で証言します。出席するのはSpaceXのマスク氏、OpenAIのアルトマン氏、Anthropicのアモデイ氏、Googleのピチャイ氏、Metaのザッカーバーグ氏 […]\n投稿 マスク氏らAI大手5社トップ、米議会で初めてそろって証言へ は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-ai-ceos-house-hearing-1230/",
+          "publishedOn": "2026-12-29T23:30:00.000Z",
+          "wordCount": 4724,
+          "title": "マスク氏らAI大手5社トップ、米議会で初めてそろって証言へ",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MB1XCA27VGDDY8N2Z6B3YWZA.01MB1XCA5SVP63YY0KSQWAV018.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174467",
+          "author": "よきょい",
+          "description": "硬貨の形をした「物理ビットコイン」103枚から16日間で1,012BTCが引き出されました。約4,980万ドル（約81億円）にあたります。米ギャラクシー・デジタルの調査責任者アレックス・ソーン氏が29日に明らかにしたもの […]\n投稿 13年眠った物理ビットコイン81億円分が動く｜持ち主は1人か は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-casascius-103-coins-1229/",
+          "publishedOn": "2026-12-29T23:00:00.000Z",
+          "wordCount": 4724,
+          "title": "13年眠った物理ビットコイン81億円分が動く｜持ち主は1人か",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MB1VRHKPPB1H1KHM63YFPQ8H.01MB1VRHQKJ3VNKWZQ407Y6E5N.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174475",
+          "author": "よきょい",
+          "description": "米連邦準備理事会（FRB）が日本時間31日午前4時に12月会合の議事要旨を公表します。年内に残る主な経済イベントの一つです。ビットコインは30日午前5時すぎに約4万7,955ドル（約780万円）をつけました。前日から約1 […]\n投稿 ビットコイン5万ドル回復なるか｜31日午前4時にFRB議事要旨 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-btc-fomc-minutes-1230/",
+          "publishedOn": "2026-12-29T22:24:53.000Z",
+          "wordCount": 4724,
+          "title": "ビットコイン5万ドル回復なるか｜31日午前4時にFRB議事要旨",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MB1YFBHY1458BF2685481HWP.01MB1YFBQW37GK2VCE48BAXVGA.webp-1536w.webp"
+        },
         {
           "id": "https://crypto-times.jp/?p=174465",
           "author": "よきょい",
@@ -2539,36 +2603,6 @@
           "wordCount": 3770,
           "title": "Coinbase、入金処理の不具合で会社資金が流出｜推計約138億円、顧客資産は無事でETHに交換済み",
           "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAQ3P6QG0M97RV8B00S60NP6.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174406",
-          "author": "Crypto Times 編集部",
-          "description": "韓国の関税庁は25日、旅行者が携帯品を申告するウェブサイトがハッキングを受け、約86万人分の個人情報が流出した可能性があると発表しました。氏名や生年月日のほか、旅券番号の一部も含まれます。同庁は、AIを使った攻撃と判断し […]\n投稿 韓国関税庁にハッキング、旅行者86万人分の情報が流出か｜氏名や旅券番号の一部、日本人が含まれる可能性も は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-korea-customs-hack-860000-travelers-1225/",
-          "publishedOn": "2026-12-25T11:00:00.000Z",
-          "wordCount": 3753,
-          "title": "韓国関税庁にハッキング、旅行者86万人分の情報が流出か｜氏名や旅券番号の一部、日本人が含まれる可能性も",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAP9WN4SZSEFVES0439W0FR4.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174405",
-          "author": "Crypto Times 編集部",
-          "description": "東芝が持つキオクシアホールディングス株の割合が、10%を下回りました。25日に提出した変更報告書によると、保有割合は10.46%から9.40%に下がっています。残る株は1億5,479万9,880株で、25日の終値で計算す […]\n投稿 東芝、キオクシア株の保有割合が10%割れ｜残り約1.4兆円分も売却継続、2.2兆円の自社株買いが受け皿に は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-toshiba-kioxia-stake-below-10-percent-1225/",
-          "publishedOn": "2026-12-25T10:45:00.000Z",
-          "wordCount": 3759,
-          "title": "東芝、キオクシア株の保有割合が10%割れ｜残り約1.4兆円分も売却継続、2.2兆円の自社株買いが受け皿に",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAP9WMJVAX3QZ3PDQQFD3J1B.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174407",
-          "author": "Crypto Times 編集部",
-          "description": "メタプラネット（東証スタンダード：3350）は25日、ビットコインを担保にした借入について、残高を保有ビットコインの価値の10%未満に抑えることが望ましいとの考えを、IRの公式Xで改めて示しました。中長期的には、担保のい […]\n投稿 メタプラネット、BTC担保借入は「10%未満が望ましい」｜現在は2割超か、担保の数と強制清算の条件は非開示 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-metaplanet-btc-backed-loan-10-percent-1225/",
-          "publishedOn": "2026-12-25T10:30:00.000Z",
-          "wordCount": 3759,
-          "title": "メタプラネット、BTC担保借入は「10%未満が望ましい」｜現在は2割超か、担保の数と強制清算の条件は非開示",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAP9WNZ5013V5Q93P653BE47.jpg-1536w.webp"
         }
       ]
     }

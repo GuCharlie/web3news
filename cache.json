@@ -1204,6 +1204,21 @@
       "siteUrl": "https://cointelegraph.jp",
       "articles": [
         {
+          "id": "https://cointelegraph.jp/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
+          "author": "Cointelegraph by Felix Ng",
+          "description": "ビットコインが一時7％超上昇し、5万1629ドル（約839万円）をつけた。24時間の強制清算額のうち、値下がりを見込んだ売り持ち分が82.4％を占めた。",
+          "link": "https://cointelegraph.jp/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-31T22:03:00.000Z",
+          "wordCount": 302,
+          "title": "ビットコイン、12月31日に一時5万1600ドル超 24時間で約3億5000万ドルのショート清算",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3.jpg",
+            "length": "478967",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3.jpg"
+        },
+        {
           "id": "https://cointelegraph.jp/markets/bitcoin-first-three-days-january-11-year-streak-2027",
           "author": "Cointelegraph",
           "description": "ビットコインのドル建て価格を3日間ずつ、初日をずらして365通り調べた。直近11回すべてで値上がりしたのは1月1〜3日だけだった。ところが、3日の終値を起点にすると、月末までに11回中8回は値下がりしていた。",
@@ -2282,66 +2297,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7HY6EM781PCD84JCR88/bitcoin-vs-zcash-1.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/tesla-grok-voice-fsd-15-2-musk-rollout",
-          "author": "Cointelegraph",
-          "description": "テスラの運転支援「FSD」を声で起動した利用者が、別の行き先を告げると車は動かなかったと明かした。マスク氏の投稿は436万回以上表示された。27日朝の調査で対応版を導入していたのは約67万台のうち0.1％未満だった。",
-          "link": "https://cointelegraph.jp/news/tesla-grok-voice-fsd-15-2-musk-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-27T10:16:00.000Z",
-          "wordCount": 261,
-          "title": "「Grok、スーパーまで」でテスラが発進 マスク氏が紹介した運転支援、別の場面では「ナビ設定だけ」",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MATG456VMT45B5M23EJQBF88/article-covers-63026-elon-musk-says-tesla-now-accepts-bitcoin-from-us-customers-1.jpg",
-            "length": "315826",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MATG456VMT45B5M23EJQBF88/article-covers-63026-elon-musk-says-tesla-now-accepts-bitcoin-from-us-customers-1.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/bitcoin-702000-transactions-average-fee-21-yen-december-26",
-          "author": "Cointelegraph",
-          "description": "26日にビットコインのブロックチェーンに記録された取引は、前日より約14万7000件増えた。一方、手数料の総額は約1000万円減少。取引1件が占める容量と、容量当たりの手数料がともに下がっていた。",
-          "link": "https://cointelegraph.jp/news/bitcoin-702000-transactions-average-fee-21-yen-december-26?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-27T08:32:00.000Z",
-          "wordCount": 258,
-          "title": "ビットコインの取引が1日70万件超に 平均手数料は約45円から約21円に半減、なぜ安くなった？",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7SSVG4PJ0YN74X4CJ0N/article-covers-128456-bitcoin-mining-revenue-107-m-ath-btc-halving-day-1.jpg",
-            "length": "333910",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7SSVG4PJ0YN74X4CJ0N/article-covers-128456-bitcoin-mining-revenue-107-m-ath-btc-halving-day-1.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/claude-pro-annual-vs-monthly-iphone-prices-38-countries-japan",
-          "author": "Cointelegraph",
-          "description": "Claude Proの月額と年額を38カ国のApp Storeで比べた。日本で年払いにすると1年で1000円安くなる。英国では約2カ月分が浮く一方、メキシコでは年払いが4.4％高かった。",
-          "link": "https://cointelegraph.jp/news/claude-pro-annual-vs-monthly-iphone-prices-38-countries-japan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-27T06:38:00.000Z",
-          "wordCount": 288,
-          "title": "Claude Pro、日本のiPhone版は年払いでも月83円の差 38カ国中5カ国では月払いより割高に",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASKG4W57G0DBYZ3A2PVRV7Q/alice03-1.jpg",
-            "length": "349707",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASKG4W57G0DBYZ3A2PVRV7Q/alice03-1.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/markets/nvidia-amd-micron-chip-stock-token-volume-december-2026",
-          "author": "Cointelegraph",
-          "description": "クラーケンで取引される半導体大手5社の株トークンを比べると、12月25日までの売買代金はエヌビディアが2位のAMDの約5倍に達した。ところが価格はエヌビディアが8％下落し、AMDは11％上昇した。",
-          "link": "https://cointelegraph.jp/markets/nvidia-amd-micron-chip-stock-token-volume-december-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-27T05:09:00.000Z",
-          "wordCount": 246,
-          "title": "エヌビディア株トークン、売買代金は半導体5銘柄の73％ 12月の騰落率は最下位、首位はAMD",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7SWR9QHK0B8M9JMMW5J/article-covers-135307-nvidia-world-most-valuable-publicly-traded-company-1.jpg",
-            "length": "382748",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7SWR9QHK0B8M9JMMW5J/article-covers-135307-nvidia-world-most-valuable-publicly-traded-company-1.jpg"
         }
       ]
     },

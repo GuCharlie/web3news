@@ -625,6 +625,21 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=750517",
+          "author": "幸田直子",
+          "description": "ブラックロックが2027年グローバル見通しを公表した。AIはインフラ構築から導入・活用の段階へ移り、米国株の投資判断をオーバーウェイトに引き上げた。3つの主要テーマと債券・分散投資の方針をまとめる。",
+          "link": "https://coinpost.jp/?p=750517",
+          "publishedOn": "2026-12-31T00:00:12.000Z",
+          "wordCount": 3196,
+          "title": "ブラックロック、2027年はAI活用企業に注目　ビットコインと金の分散効果に疑問符",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/03/blackrock-fund-buying-etf.jpeg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/03/blackrock-fund-buying-etf.jpeg"
+        },
+        {
           "id": "https://coinpost.jp/?p=752432",
           "author": "幸田直子",
           "description": "米モルガン・スタンレーが2027年の市場見通しを公開した。世界経済は堅調な成長が続く一方、インフレとAI投資の収益化が焦点になると分析している。",
@@ -1158,6 +1173,81 @@
       "feedUrl": "https://jp.cointelegraph.com/rss",
       "siteUrl": "https://cointelegraph.jp",
       "articles": [
+        {
+          "id": "https://cointelegraph.jp/news/bittensor-halts-block-production-suspected-12m-exploit",
+          "author": "Cointelegraph by Zoltan Vardai",
+          "description": "分散型AIネットワークのビッテンソルで30日、約3900万ドル（約63億円）相当のTAOが移動した。イーサリアム上で取引されるラップドTAOは一時約77％下落した。",
+          "link": "https://cointelegraph.jp/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-31T00:44:00.000Z",
+          "wordCount": 285,
+          "title": "ビッテンソルでブロック生成が停止 5口座から約22万9000TAOが移動、不正かは未確認",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg",
+            "length": "368550",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3CQDGGFK82WPW7Q372S69XX/hi-why-spot-the-typo-is-no-longer-enough-for-crypto-security.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/satoshi-nakamoto-extra-20800-bitcoin",
+          "author": "Cointelegraph by Helen Partz",
+          "description": "ビットコイン誕生直後にサトシ・ナカモトが採掘したとみられる未使用の報酬は約111万7000枚。新たに候補に加わった2010年の350ブロックのうち、349件で報酬が使われていなかった。",
+          "link": "https://cointelegraph.jp/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-31T00:13:00.000Z",
+          "wordCount": 270,
+          "title": "サトシの採掘量、従来推計より2万800BTC多い可能性 コインベース幹部が初期の記録を再分析",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3461CMEVSTBMGN1E972Z4G/who-is-satoshi-again-1.jpg",
+            "length": "394669",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3461CMEVSTBMGN1E972Z4G/who-is-satoshi-again-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
+          "author": "Cointelegraph by Felix Ng",
+          "description": "米コインベースが12月25日の不正入金による損失を公表した。54口座で298回の不正な入金が試みられ、同社が失ったのは9月末の現金・現金同等物の約1％に上る。",
+          "link": "https://cointelegraph.jp/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-30T23:21:00.000Z",
+          "wordCount": 282,
+          "title": "コインベース、クリスマスの被害は約8750万ドル 「少額」としていた自己資金の損失を公表",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg",
+            "length": "727854",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5",
+          "author": "Cointelegraph by Adrian Zmudzinski",
+          "description": "ストラテジーは普通株の売却で得た資金のうち、ビットコインの購入に7.2％しか使わなかった。その10倍を投じたのが、年12％の配当を支払う優先株の買い戻しだ。",
+          "link": "https://cointelegraph.jp/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-30T22:46:00.000Z",
+          "wordCount": 278,
+          "title": "ストラテジー、1株当たりのビットコイン保有量が5％減 4週間で2500枚買い増したのになぜ？",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5W4P12K292NZBRSP8W9DG6M/michael-saylors-big-bet-institutional-investments-role-in-bitcoins-price3-1.jpg",
+            "length": "647338",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5W4P12K292NZBRSP8W9DG6M/michael-saylors-big-bet-institutional-investments-role-in-bitcoins-price3-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes",
+          "author": "Cointelegraph by William Suberg",
+          "description": "30日の米株式市場が開いた直後、ビットコインは4万9000ドル（約796万円）台に乗せた。市場が注目したのは、米連邦準備制度理事会が来年の追加利上げをどこまで見込んでいるかだ。",
+          "link": "https://cointelegraph.jp/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-30T22:03:00.000Z",
+          "wordCount": 281,
+          "title": "ビットコイン、一時4万9000ドル突破 米利上げ後の議事要旨を前に5万ドルの壁",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp",
+            "length": "42654",
+            "type": "image/webp"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp"
+        },
         {
           "id": "https://cointelegraph.jp/magazine/cryptos-biggest-market-winners-losers-2026",
           "author": "Cointelegraph by Zoltan Vardai",
@@ -1967,51 +2057,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
-          "author": "Cointelegraph by Nate Kostar",
-          "description": "米ビットコイン現物ETFの保有残高に占めるプロ投資家の比率は過去最高の26.5％に達した。金融機関を介さずにお金を動かせる仕組みが、金融機関に歓迎される時代。ビットコインは何を手に入れ、何を失いつつあるのか。",
-          "link": "https://cointelegraph.jp/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-26T11:47:00.000Z",
-          "wordCount": 282,
-          "title": "ビットコインが100万ドルになっても成功とは言えない？ ウォール街が買い進める今、問われる原点",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACY27H3SVWGH3JYRKSZPH8H/hi-true-or-false-91-of-surveys-about-bitcoin-and-crypto-are-totally-wrong.jpg",
-            "length": "368670",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACY27H3SVWGH3JYRKSZPH8H/hi-true-or-false-91-of-surveys-about-bitcoin-and-crypto-are-totally-wrong.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/bitcoin-1630-btc-four-transfers-christmas-9855-satoshi-fees",
-          "author": "Cointelegraph",
-          "description": "410枚、410枚、410枚、そして400枚。12月25日、同じアドレスに計1630BTCが届いた。4件の取引記録をたどると、約3万8407BTCの大口資金が小分けにされる様子が見えてくる。",
-          "link": "https://cointelegraph.jp/news/bitcoin-1630-btc-four-transfers-christmas-9855-satoshi-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-26T10:37:00.000Z",
-          "wordCount": 257,
-          "title": "約130億円分のビットコイン、手数料は計約786円 クリスマスに同じアドレスへ4回の送金",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAR214YK3H0S4SRXEDJEGT68/article-covers-72629-bitcoin-worth-2-billion-moves-for-just-78-cents-1.jpg",
-            "length": "329040",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAR214YK3H0S4SRXEDJEGT68/article-covers-72629-bitcoin-worth-2-billion-moves-for-just-78-cents-1.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/markets/bitcoin-50000-christmas-44-five-minute-closes-three-exchanges",
-          "author": "Cointelegraph",
-          "description": "25日、ビットコインは3取引所でほぼ同時に5万ドル（約809万円）を回復した。最初の2回は次の5分足で大台を割り込んだ。3度目は44本連続で3社の終値が大台を上回った。",
-          "link": "https://cointelegraph.jp/markets/bitcoin-50000-christmas-44-five-minute-closes-three-exchanges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-26T09:19:00.000Z",
-          "wordCount": 256,
-          "title": "ビットコインの5万ドル回復、どれだけ続いた？ 3取引所で終値がそろって上回ったのは最長3時間40分",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQTHMCETDQ279MN0SSBCWM8/article-covers-124395-bitcoin-btc-trades-above-50k-why-its-different-1.jpg",
-            "length": "1069541",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQTHMCETDQ279MN0SSBCWM8/article-covers-124395-bitcoin-btc-trades-above-50k-why-its-different-1.jpg"
         }
       ]
     },
@@ -2439,26 +2484,6 @@
           "wordCount": 4723,
           "title": "マイナポータル29日から全面停止、約30万人分の情報漏えいか",
           "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAX9XR9P8GVKAY8FJ9S8F962.01MAX9XRN16BZXB2C0V67F78ZV.png-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174431",
-          "author": "よきょい",
-          "description": "12月26日、ビットコイン（BTC）の価格は792万円前後で推移しており、イーサリアム（ETH）は約25.2万円、ソラナ（SOL）は約9700円で取引されています。世界の暗号資産時価総額は306兆円で、ビットコインのドミ […]\n投稿 【今日の仮想通貨】次期マイナカードはBTCと同系統の暗号、確定申告が不要になる可能性 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-crypto-update-20261226/",
-          "publishedOn": "2026-12-26T10:00:00.000Z",
-          "wordCount": 4835,
-          "title": "【今日の仮想通貨】次期マイナカードはBTCと同系統の暗号、確定申告が不要になる可能性",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MARQ2W21GGTV79RV75HRPQ4H.01MARQ2W6ZE2H7S5FGHRE421RE.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174427",
-          "author": "Crypto Times 編集部",
-          "description": "映画「マネー・ショート」のモデルになった投資家マイケル・バーリ氏が、エヌビディアへの投資をやめ、ブロードコムに乗り換えました。23日に自身の有料ニュースレターで、ブロードコムの株と、1年以上先まで使える買う権利を購入した […]\n投稿 「マネー・ショート」のバーリ氏、エヌビディアを売りブロードコムへ｜「AIバブルは弾けた」と主張しつつ乗り換え は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-michael-burry-nvidia-broadcom-switch-1226/",
-          "publishedOn": "2026-12-26T09:00:00.000Z",
-          "wordCount": 3798,
-          "title": "「マネー・ショート」のバーリ氏、エヌビディアを売りブロードコムへ｜「AIバブルは弾けた」と主張しつつ乗り換え",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MARG8RYTGRT7ATVSM4QM0K16.jpg-1536w.webp"
         }
       ]
     }

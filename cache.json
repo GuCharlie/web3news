@@ -1088,36 +1088,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/04/shutterstock_1956153142.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/04/shutterstock_1956153142.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753858",
-          "author": "CoinPost編集部",
-          "description": "bitbankアナリスト長谷川氏が今週のビットコイン相場を解説。アンソロピックの耐量子暗号研究公表で暗号解読懸念が後退し、BTCは急反発。米中貿易休戦延長も追い風となり800万円台を回復した。年末にかけて5万ドルを明確に上抜けられるか、FOMC議事要旨と市場センチメントの変化に注目が集まる。",
-          "link": "https://coinpost.jp/?p=753858",
-          "publishedOn": "2026-12-27T02:30:15.000Z",
-          "wordCount": 2994,
-          "title": "ビットコイン、暗号解読懸念後退で800万円台　年末の5万ドル突破が焦点｜bitbankアナリスト寄稿",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/04/bitcoin_0331-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/04/bitcoin_0331-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753682",
-          "author": "CoinPost編集部",
-          "description": "今週は、仮想通貨ビットコイン保有者の含み損分析、アンソロピックによるビットコインの耐量子対策案分析の公開、ビットコインの耐量子対策内容に関する記事が関心を集めた。",
-          "link": "https://coinpost.jp/?p=753682",
-          "publishedOn": "2026-12-27T00:25:10.000Z",
-          "wordCount": 3025,
-          "title": "週刊仮想通貨ニュース（12/25）｜量子脅威・BTC含み損額・10万ETH移動・ZEC急騰のまとめ",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/06/coinpost20200624_2.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/06/coinpost20200624_2.jpg"
         }
       ]
     },
@@ -1233,6 +1203,141 @@
       "feedUrl": "https://jp.cointelegraph.com/rss",
       "siteUrl": "https://cointelegraph.jp",
       "articles": [
+        {
+          "id": "https://cointelegraph.jp/markets/bitcoin-first-three-days-january-11-year-streak-2027",
+          "author": "Cointelegraph",
+          "description": "ビットコインのドル建て価格を3日間ずつ、初日をずらして365通り調べた。直近11回すべてで値上がりしたのは1月1〜3日だけだった。ところが、3日の終値を起点にすると、月末までに11回中8回は値下がりしていた。",
+          "link": "https://cointelegraph.jp/markets/bitcoin-first-three-days-january-11-year-streak-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-31T15:07:42.000Z",
+          "wordCount": 268,
+          "title": "ビットコイン、年明け3日間は11年連続上昇 1月をプラスで終えたのは5回だけ",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6A64GRW3E54JVSY71R2YTR/article-covers-118760-crypto-sentiment-high-point-btc-record-high-1.jpg",
+            "length": "475154",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6A64GRW3E54JVSY71R2YTR/article-covers-118760-crypto-sentiment-high-point-btc-record-high-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions",
+          "author": "Cointelegraph by Jonathan DeYoung",
+          "description": "台帳のコピーが一つ残ればビットコインは生き延びる。では、目の前の相手に代金を払えるか。ゾンビ映画の世界を借りて、衛星や無線で送金する技術とその限界を専門家に聞いた。",
+          "link": "https://cointelegraph.jp/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-31T13:56:00.000Z",
+          "wordCount": 300,
+          "title": "ビットコインはゾンビだらけの世界でも使えるか 電力と通信が途絶えたとき、取引記録はどうなる？",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M73P3XATSA3MW47PYMQXA83F/magazinewould-bitcoin-survive-a-zombie-apocalypse.jpg",
+            "length": "756849",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M73P3XATSA3MW47PYMQXA83F/magazinewould-bitcoin-survive-a-zombie-apocalypse.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/argentina-rules-out-crypto-payments-citizenship-economic-recession",
+          "author": "Cointelegraph by Isabelle Castro",
+          "description": "アルゼンチンは投資で市民権を申請する外国人に、50万ドル（約8123万円）の拠出か100万ドル（約1億6247万円）以上の国債購入を求める。いずれも国内銀行を通じた外貨送金が必要だ。",
+          "link": "https://cointelegraph.jp/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-31T13:03:00.000Z",
+          "wordCount": 285,
+          "title": "アルゼンチン、投資による市民権取得で暗号資産払いを認めず 国庫への拠出か米ドル建て国債の購入に限定",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19NMKVV8CQKZEB8N2YAJBV/bitcoin-face-plant.png",
+            "length": "3146987",
+            "type": "image/png"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB19NMKVV8CQKZEB8N2YAJBV/bitcoin-face-plant.png"
+        },
+        {
+          "id": "https://cointelegraph.jp/magazine/three-ways-crypto-deepen-ties-wall-street-2027",
+          "author": "Cointelegraph by Zoltan Vardai",
+          "description": "米国で退職年金の運用先を選ぶ際の法的リスクが軽くなり、銀行は営業時間外に国債を担保として動かし始めた。金融3社の見通しから、暗号資産と既存の金融が接近する三つの場面を探る。",
+          "link": "https://cointelegraph.jp/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-31T12:12:00.000Z",
+          "wordCount": 298,
+          "title": "ビットコインは米国の退職年金に広がるか 金融3社が見る2027年、株トークンや予測市場にも変化",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4H0XP6WNKC7QCQ47ZA6YT3/hi-3-trends-that-will-make-crypto-mainstream.jpg",
+            "length": "491140",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4H0XP6WNKC7QCQ47ZA6YT3/hi-3-trends-that-will-make-crypto-mainstream.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/magazine/3-people-who-unexpectedly-became-crypto-millionaires-and-one-who-didnt",
+          "author": "Cointelegraph by Amanda Smith",
+          "description": "卒業の日に受け取った茶封筒を、夫との会話でふと思い出した。ビットコインで思いがけず大金を手にした女性と、大学でもらったコインを10倍で売って喜んだ男性。その後の人生はどう変わったのか。",
+          "link": "https://cointelegraph.jp/magazine/3-people-who-unexpectedly-became-crypto-millionaires-and-one-who-didnt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-31T11:23:00.000Z",
+          "wordCount": 347,
+          "title": "実家に忘れたビットコインが数百万ドルに 大学時代に1万ドルで買い、25歳で気づいた女性",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/wp-cover-45355-3-people-who-unexpectedly-became-crypto-millionaires-and-one.jpg",
+            "length": "588532",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/wp-cover-45355-3-people-who-unexpectedly-became-crypto-millionaires-and-one.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/markets/bitcoin-2027-price-outlook-200-day-average-halving-etf",
+          "author": "Cointelegraph",
+          "description": "ビットコインが10万ドル（約1625万円）を取り戻すには、足元の2倍以上に上がる必要がある。過去3回の半減期を控えた年の値動きを、現在の200日移動平均に当てはめると、届くのは1回だけだった。",
+          "link": "https://cointelegraph.jp/markets/bitcoin-2027-price-outlook-200-day-average-halving-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-31T10:53:00.000Z",
+          "wordCount": 268,
+          "title": "ビットコイン、70％上がっても2026年の高値に届かない 2027年末の価格を独自試算",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB415EP7JA3HQP7HXNTG5DHH/article-covers-257177-bitcoin-gained-655percent-the-last-time-this-supply-in-profit-metric-dropped-to-1.jpg",
+            "length": "915924",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB415EP7JA3HQP7HXNTG5DHH/article-covers-257177-bitcoin-gained-655percent-the-last-time-this-supply-in-profit-metric-dropped-to-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers",
+          "author": "Cointelegraph by Isabelle Castro",
+          "description": "8月から出金を待つ利用者がいる暗号資産取引所BitMartで、12月に資産の不正移転が相次いだ。ウォレットの鍵の引き渡しと移行の遅れを巡り、双方の主張が食い違っている。",
+          "link": "https://cointelegraph.jp/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-31T10:26:00.000Z",
+          "wordCount": 277,
+          "title": "BitMartで暗号資産の不正移転、被害総額は未公表 創業者と暫定清算人が管理責任を巡り対立",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZCBBSA9RQA9D0AX91W5WN9/transactions-stopped.jpg",
+            "length": "476414",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZCBBSA9RQA9D0AX91W5WN9/transactions-stopped.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals",
+          "author": "Cointelegraph by Adrian Zmudzinski",
+          "description": "米当局は暗号資産の無期限先物をスワップとしてすぐに上場し直せるとみる。一方、コインベースが利用する清算機関にはスワップを扱う認可がない。",
+          "link": "https://cointelegraph.jp/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-31T09:47:00.000Z",
+          "wordCount": 278,
+          "title": "コインベースのビットコイン無期限先物、清算機関の変更も 米裁判で争う「先物」と「スワップ」の違い",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg",
+            "length": "727854",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments",
+          "author": "Cointelegraph by Jona Jaupi",
+          "description": "ポリゴンで今年、ステーブルコインの送金額が1兆ドル（約162兆円）を超えた。中南米などで決済への採用が進む一方、予測市場ポリマーケットだけでも13億5000万件の取引があった。",
+          "link": "https://cointelegraph.jp/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-31T08:54:00.000Z",
+          "wordCount": 275,
+          "title": "ポリゴンのステーブルコイン送金、年間1兆ドル突破 件数の約9割は100ドル未満",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1WQ172V19CVE7MP2GGEG5E/hi-polygon-blockchain-explaine-1.jpg",
+            "length": "244467",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1WQ172V19CVE7MP2GGEG5E/hi-polygon-blockchain-explaine-1.jpg"
+        },
         {
           "id": "https://cointelegraph.jp/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
           "author": "Cointelegraph by Nate Kostar",
@@ -2237,81 +2342,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7SWR9QHK0B8M9JMMW5J/article-covers-135307-nvidia-world-most-valuable-publicly-traded-company-1.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/meta-muse-chatgpt-iphone-ipad-app-store-g7-japan",
-          "author": "Cointelegraph",
-          "description": "MetaのAI「Muse」がドイツ、フランス、イタリアでiPhoneの無料アプリランキング首位に立った。iPadでもトップ10に入ったのは、主要7カ国のうち日本だけだった。",
-          "link": "https://cointelegraph.jp/news/meta-muse-chatgpt-iphone-ipad-app-store-g7-japan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-27T03:52:00.000Z",
-          "wordCount": 261,
-          "title": "MetaのAI「Muse」、iPhone無料アプリでChatGPT超え G7全カ国でトップ5、日本は2位",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASHRFYX3GZ0KSTMWZ8M1B9Q/article-covers-157036-meta-strikes-its-first-ai-news-deal-with-reuters-report-1.jpg",
-            "length": "421747",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASHRFYX3GZ0KSTMWZ8M1B9Q/article-covers-157036-meta-strikes-its-first-ai-news-deal-with-reuters-report-1.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/magazine/eu-mica-register-cracks-two-years-rollout",
-          "author": "Cointelegraph by Helen Partz",
-          "description": "取引先が認可を受けているか、欧州の監督当局が確認を呼びかける公式の台帳。ところが、認可が有効なまま業者名が消えたり、掲載までに約4カ月かかったりした例がある。各国から集まる情報を誰が点検するのか。",
-          "link": "https://cointelegraph.jp/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-27T02:41:00.000Z",
-          "wordCount": 262,
-          "title": "EUの暗号資産台帳、白書リンクの約1割に不備 認可を受けた業者が一覧から消えた例も",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png",
-            "length": "3283807",
-            "type": "image/png"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png"
-        },
-        {
-          "id": "https://cointelegraph.jp/markets/xrp-bitcoin-jpy-turnover-reversal-bitbank-2026",
-          "author": "Cointelegraph",
-          "description": "国内取引所ビットバンクで、年初から12月25日までのXRPの円建て売買代金は推計約5006億円。前年同期から約66％減り、昨年は大差をつけていたビットコインに約1089億円の差をつけられた。",
-          "link": "https://cointelegraph.jp/markets/xrp-bitcoin-jpy-turnover-reversal-bitbank-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-27T01:12:00.000Z",
-          "wordCount": 252,
-          "title": "XRPとビットコイン、円建て売買代金が逆転 ビットバンクで今年はビットコインが約1100億円上回る",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7ST9K94P23VYY6WAJG2/article-covers-163447-xrp-price-surge-trump-win-sec-legal-battle-1.jpg",
-            "length": "800532",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7ST9K94P23VYY6WAJG2/article-covers-163447-xrp-price-surge-trump-win-sec-legal-battle-1.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/markets/bitcoin-kraken-51340-price-spike-352-trades-103-milliseconds",
-          "author": "Cointelegraph",
-          "description": "26日朝、ビットコインのドル建て価格が暗号資産取引所クラーケンで一時5万1340ドル（約831万円）まで跳ねた。同じ5分間、コインベースとビットスタンプの高値はともに5万240ドル（約813万円）前後だった。",
-          "link": "https://cointelegraph.jp/markets/bitcoin-kraken-51340-price-spike-352-trades-103-milliseconds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-26T23:37:00.000Z",
-          "wordCount": 252,
-          "title": "ビットコインが一瞬で5万1340ドルに クラーケンで5万1000ドル以上の約定352件が約0.1秒に集中",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7TC784DTBR62XGRSFWC/article-covers-164539-bitcoin-spinning-top-candle-targets-115-k-after-recent-15-btc-flash-crash-1.jpg",
-            "length": "726883",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7TC784DTBR62XGRSFWC/article-covers-164539-bitcoin-spinning-top-candle-targets-115-k-after-recent-15-btc-flash-crash-1.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
-          "author": "Cointelegraph by Ana Paula Pereira",
-          "description": "リドがイーサリアムの検証を委託するローンチノーズで不正アクセスが発覚した。検証用の鍵に第三者がアクセスした形跡はない。被害拡大を防ぐために検証を止めた影響で、利用者のステーキング報酬が目減りする見通しだ。",
-          "link": "https://cointelegraph.jp/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-26T22:03:00.000Z",
-          "wordCount": 271,
-          "title": "リドの委託先が不正アクセス被害 イーサリアムの検証業務を移管へ、stETH保有者の対応は不要",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg",
-            "length": "829239",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg"
         }
       ]
     },
@@ -2320,6 +2350,56 @@
       "feedUrl": "https://crypto-times.jp/feed",
       "siteUrl": "https://crypto-times.jp/",
       "articles": [
+        {
+          "id": "https://crypto-times.jp/?p=174490",
+          "author": "よきょい",
+          "description": "エヌビディアの半導体を扱う一部の販売代理店で、顧客による注文の取り消しが増えていると伝わりました。ロイター通信が29日に業界幹部の話として明らかにしました。株価は29日に1.23%下げ、30日も2.46%安の136.67 […]\n投稿 エヌビディアに注文取り消し増か、抱える仕入れ約束は63兆円 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-nvidia-distributors-order-cancellations/",
+          "publishedOn": "2026-12-31T10:00:00.000Z",
+          "wordCount": 4723,
+          "title": "エヌビディアに注文取り消し増か、抱える仕入れ約束は63兆円",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M749X4PBG3BHQECE4S4GWMK3.01M749X4TYYSAXH2FJT342Y044.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174488",
+          "author": "よきょい",
+          "description": "メタプラネット（3350）の株価は大納会の30日に6.88%安の149円で終えました。昨年末の405円からの下落率は63.2%です。株探がまとめた2026年の値下がり率ランキングでは4,182銘柄のなかでワースト50に入 […]\n投稿 メタプラネット株が年間63%安、ビットコイン保有は25%増なのに は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-metaplanet-stock-2026-annual-loss/",
+          "publishedOn": "2026-12-31T10:00:00.000Z",
+          "wordCount": 4723,
+          "title": "メタプラネット株が年間63%安、ビットコイン保有は25%増なのに",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M1ZG0Y17X31BBMW8210Y9TMN.01M1ZG0Y9596J75XANF52SDVCH.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174492",
+          "author": "よきょい",
+          "description": "ビットコインにとって2026年は厳しい1年になりました。年初の約8万7,500ドルから31日午前の約5万1,456ドル（約836万円）まで約41%下げています（編集部試算）。1月14日には9万7,860ドルまで上がったも […]\n投稿 ビットコイン、史上初の2年連続安へ｜2026年を変えた4つの事件 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-bitcoin-2026-year-in-review/",
+          "publishedOn": "2026-12-31T09:30:00.000Z",
+          "wordCount": 4824,
+          "title": "ビットコイン、史上初の2年連続安へ｜2026年を変えた4つの事件",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M6ZATYVNJQQJMAMJJK38DQB2.01M6ZATZ6E0HT90SA940WW3PW0.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174486",
+          "author": "よきょい",
+          "description": "台湾の調査会社トレンドフォースは29日、NAND型フラッシュメモリーの大口価格が2027年1〜3月に前の3カ月より3〜8%下がるとの予測を公表しました。11月19日の時点では0〜5%の下落とみていました。約40日で見通し […]\n投稿 キオクシアに逆風？主力のNAND、1〜3月に最大8%下落の予測 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-kioxia-nand-price-forecast-cut-trendforce/",
+          "publishedOn": "2026-12-31T09:00:00.000Z",
+          "wordCount": 4723,
+          "title": "キオクシアに逆風？主力のNAND、1〜3月に最大8%下落の予測",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M60692K5HXKWCBVB70H6DVYB.01M60692SDN1Z1YC8WC017T3N1.webp-1536w.webp"
+        },
+        {
+          "id": "https://crypto-times.jp/?p=174489",
+          "author": "よきょい",
+          "description": "韓国の半導体大手SKハイニックスの株価は年内最後の取引日となった30日に2.85%下げました。10〜12月の下落率は約37%に達し、リーマン・ショックがあった2008年以来で最も大きい四半期の下げです。サムスン電子も約3 […]\n投稿 SKハイニックス、37%安はリーマン以来｜最高益予想でも売られる は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-sk-hynix-samsung-worst-quarter-since-2008/",
+          "publishedOn": "2026-12-31T08:30:00.000Z",
+          "wordCount": 4723,
+          "title": "SKハイニックス、37%安はリーマン以来｜最高益予想でも売られる",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MB50ZP2XNSJ1316E0S0SGDCH.01MB50ZP8YBVGWY0VTA0PR77RX.webp-1536w.webp"
+        },
         {
           "id": "https://crypto-times.jp/?p=174485",
           "author": "よきょい",

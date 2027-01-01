@@ -625,6 +625,36 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=754078",
+          "author": "菊谷ルイス",
+          "description": "仮想通貨分析企業CryptoQuantは、ビットコインの2027年の高値を7万4,000ドルから9万9,000ドルと予想した。米国の利上げ観測が和らぎ、量子コンピュータ対策で合意できれば、9万ドル台に届く可能性があると見ている。",
+          "link": "https://coinpost.jp/?p=754078",
+          "publishedOn": "2027-01-01T21:20:06.000Z",
+          "wordCount": 3264,
+          "title": "ビットコインの2027年高値、米金融政策と量子対策次第で最大9万9000ドルか＝CryptoQuant",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2027/01/bitcoin-2027-new-targt.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2027/01/bitcoin-2027-new-targt.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=754079",
+          "author": "菊谷ルイス",
+          "description": "米ストラテジーのビットコイン保有量は2026年に計18万2,500BTC増え、85万5,000BTCに達した。増加分は年間採掘量を上回ったが、株式数の増加により1株あたりの保有量は9.6％減った。",
+          "link": "https://coinpost.jp/?p=754079",
+          "publishedOn": "2027-01-01T20:50:08.000Z",
+          "wordCount": 3193,
+          "title": "ストラテジーのビットコイン保有量、2026年に18万2500BTC増加し発行上限の4％超に",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/07/strc-strategy-bitcoin-bottom-this-fall.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/07/strc-strategy-bitcoin-bottom-this-fall.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=750862",
           "author": "A.Yamada",
           "description": "米フィデリティが2027年の仮想通貨市場を展望。ビットコインは供給より機関投資家などの需要が重要になる可能性を指摘し、AI投資との資金競争や米規制の動向にも言及した。",
@@ -983,96 +1013,6 @@
             "url": "https://cdn.coinpost.jp/wp-content/uploads/2020/11/Korea.jpg"
           },
           "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2020/11/Korea.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753978",
-          "author": "Enzo",
-          "description": "野村ホールディングスが仮想通貨子会社レーザー・デジタルを英マレックスに売却する方針と日経が報じた。資本規制の負担が重く、採算が合わないと判断した。国内の交換業登録から約4ヶ月での転換の経緯と、大和証券など国内大手の動きを整理する。",
-          "link": "https://coinpost.jp/?p=753978",
-          "publishedOn": "2026-12-28T06:36:26.000Z",
-          "wordCount": 3195,
-          "title": "野村、仮想通貨子会社レーザー・デジタルを英社に売却へ＝日経",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2022/05/nomura-bitcion.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2022/05/nomura-bitcion.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753973",
-          "author": "Enzo",
-          "description": "メタプラネット関連とされるウォレットが、2日間で7,832BTCのビットコインを受け取った。送金元の一部はコインベース・プライムで、新たな購入かは確認されていない。12月の大口移動と約15％の売却容認方針をあわせて整理する。",
-          "link": "https://coinpost.jp/?p=753973",
-          "publishedOn": "2026-12-28T06:30:49.000Z",
-          "wordCount": 3191,
-          "title": "メタプラネット関連ウォレットに7832BTC流入　購入は未確認＝分析",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/07/MetaplanetPicture0727.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/07/MetaplanetPicture0727.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753949",
-          "author": "A.Yamada",
-          "description": "アダム・バック氏が、仮想通貨ビットコインの耐量子署名への自動切り替えを利用者が任意で選べる案などを示した。議論の背景と論点を解説する。",
-          "link": "https://coinpost.jp/?p=753949",
-          "publishedOn": "2026-12-28T06:00:07.000Z",
-          "wordCount": 3200,
-          "title": "アダム・バック、ビットコインの耐量子移行で折衷案　現行署名も選択可に",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/12/bitcoin_1223-1.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/12/bitcoin_1223-1.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753966",
-          "author": "Enzo",
-          "description": "マイナウォレットと富士通Japanが、自治体の給付業務の効率化に向けた協業検討の覚書を締結した。マイナンバーカードで本人確認するウォレットと住民記録システムをつなぎ、オンチェーンで給付金を受け取る仕組みの実現性を探る。",
-          "link": "https://coinpost.jp/?p=753966",
-          "publishedOn": "2026-12-28T05:26:51.000Z",
-          "wordCount": 3186,
-          "title": "マイナウォレット、富士通Japanと自治体のオンチェーン給付を検討",
-          "enclosure": {
-            "length": "0",
-            "type": "image/png",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/my-wallet.png"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/my-wallet.png"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753960",
-          "author": "幸田直子",
-          "description": "リップル社がエスクローで管理する約308億XRPをバーンする技術提案「EscrowBurn」が公開された。仕組みや実現の条件、シュワルツ氏の見解、資産所有権をめぐる賛否を解説する。",
-          "link": "https://coinpost.jp/?p=753960",
-          "publishedOn": "2026-12-28T05:05:45.000Z",
-          "wordCount": 3215,
-          "title": "XRPの308億枚バーン提案、リップル社の同意なしで実行可能か　コミュニティで賛否",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/01/xrp-cnbc-hottest-trad.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/01/xrp-cnbc-hottest-trad.jpg"
-        },
-        {
-          "id": "https://coinpost.jp/?p=753954",
-          "author": "Enzo",
-          "description": "欧州委員会は23日付の報告書で、エルサルバドルが仮想通貨など100万ドル相当の拠出で市民権を得られる「フリーダムビザ」を12月末までに終了する意向だと明らかにした。旅券の発行は当初10件未満。EUのビザ免除ルールとの関係もまとめた。",
-          "link": "https://coinpost.jp/?p=753954",
-          "publishedOn": "2026-12-28T02:51:03.000Z",
-          "wordCount": 3191,
-          "title": "エルサルバドル、仮想通貨で得る市民権制度を年内終了へ＝EU報告書",
-          "enclosure": {
-            "length": "0",
-            "type": "image/jpeg",
-            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/05/elsalvador-bitcoin-IMF.jpg"
-          },
-          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/05/elsalvador-bitcoin-IMF.jpg"
         }
       ]
     },
@@ -2447,66 +2387,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF4J1GG44126ZY74QA6SK8H/hi-global-standards-intergovernmental-groups-overview-of-different-bodies-bitcoin.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/bitcoin-87000-btc-outputs-four-transactions-change-address",
-          "author": "Cointelegraph",
-          "description": "27日に記録された4件の大口取引で、出力の合計は約8万7000BTCに達した。送金先をたどると、同じビットコインが繰り返し計上される仕組みが見えてくる。",
-          "link": "https://cointelegraph.jp/news/bitcoin-87000-btc-outputs-four-transactions-change-address?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-28T08:51:00.000Z",
-          "wordCount": 250,
-          "title": "ビットコインの取引4件、出力は延べ約7000億円 別のアドレスに渡ったのはなぜ約4200万円だけ？",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAW3K9W6G6637WHJ7YVFYWKQ/article-covers-203005-massive-og-bitcoin-whale-shifts-btc-to-new-wallet-1.jpg",
-            "length": "254116",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAW3K9W6G6637WHJ7YVFYWKQ/article-covers-203005-massive-og-bitcoin-whale-shifts-btc-to-new-wallet-1.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/news/bitcoin-mining-difficulty-december-27-sixty-blocks",
-          "author": "Cointelegraph",
-          "description": "ビットコインの採掘難易度が約4カ月ぶりの低水準となった。調整直前の60ブロックは平均8分5秒、直後の60ブロックは10分7秒。採掘しやすくなっても時間が延びた理由を探る。",
-          "link": "https://cointelegraph.jp/news/bitcoin-mining-difficulty-december-27-sixty-blocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-28T06:47:00.000Z",
-          "wordCount": 250,
-          "title": "ビットコインの採掘難易度、2回連続で計12.7％低下 採掘しやすくなったのに次のブロックまで37分",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAW3KAF0S7FC90YEJ6BPAQ8Z/article-covers-127504-bitcoin-mining-profitability-wont-fall-halving-1.jpg",
-            "length": "884108",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAW3KAF0S7FC90YEJ6BPAQ8Z/article-covers-127504-bitcoin-mining-profitability-wont-fall-halving-1.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/markets/strategy-mstrx-two-hours-nvidia-apple-tesla-weekend",
-          "author": "Cointelegraph",
-          "description": "ストラテジー株に連動する「MSTRx」の売買が27日夜に集中。エヌビディア、アップル、テスラの株トークンが2日間かけて積み上げた売買代金の1.56倍に達した。",
-          "link": "https://cointelegraph.jp/markets/strategy-mstrx-two-hours-nvidia-apple-tesla-weekend?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-28T04:56:00.000Z",
-          "wordCount": 247,
-          "title": "ストラテジー株トークン、2時間で約6700万円の売買 エヌビディアなど3銘柄の週末合計を上回る",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAW3K9VXKGATBY21WYSSBAKB/article-covers-208294-michael-saylor-strategy-5-years-buying-bitcoin-1.jpg",
-            "length": "521296",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAW3K9VXKGATBY21WYSSBAKB/article-covers-208294-michael-saylor-strategy-5-years-buying-bitcoin-1.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
-          "author": "Cointelegraph by Jona Jaupi",
-          "description": "米通貨監督庁は所管する決済用ステーブルコインの発行者に、発行残高と同額以上の準備資産を求める。一方、暗号資産全体の規制を巡る法案は上院で足踏みしたまま、上下両院の主導権が民主党に移る。",
-          "link": "https://cointelegraph.jp/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-28T03:13:00.000Z",
-          "wordCount": 267,
-          "title": "米ステーブルコイン規制、償還処理は原則2営業日以内 来年1月の新法施行で何が変わるのか",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg",
-            "length": "387753",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg"
         }
       ]
     },
@@ -2914,176 +2794,6 @@
           "wordCount": 3776,
           "title": "【速報】米軍がキューバを攻撃、ビットコインは一時4万7,676ドル｜下げの大半は攻撃前、過去の主な3例は1週間後に上昇",
           "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAY5K0PRSKECSDP8Y5G4Y8NF.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174449",
-          "author": "Crypto Times 編集部",
-          "description": "シンガポールの検察は28日、クラウド企業Megaspeedを2つの罪で起訴しました。エヌビディアの半導体を積んだサーバー576台、日本円で約263億円相当の移転を、別の会社と共謀した疑いです。サーバーは犯罪で得たものだっ […]\n投稿 シンガポール、Megaspeedを起訴｜エヌビディア製半導体のサーバー576台、約263億円相当の移転を共謀した疑い は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-singapore-charges-megaspeed-nvidia-servers-1228/",
-          "publishedOn": "2026-12-28T08:00:00.000Z",
-          "wordCount": 3772,
-          "title": "シンガポール、Megaspeedを起訴｜エヌビディア製半導体のサーバー576台、約263億円相当の移転を共謀した疑い",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAXPF90Q530GWP1EQJYH2FG1.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174447",
-          "author": "よきょい",
-          "description": "仮想通貨の上位100銘柄のうち、2025年10月10日の大規模清算から1年後に値上がりしていたのは12銘柄だけでした。調査会社Four Pillarsが2026年の市場を振り返るレポートで明らかにしています。騰落率の中央 […]\n投稿 大暴落から1年、仮想通貨100銘柄で上昇は12だけ｜全面高は終わりか は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-top100-crypto-12-gainers/",
-          "publishedOn": "2026-12-28T08:00:00.000Z",
-          "wordCount": 4726,
-          "title": "大暴落から1年、仮想通貨100銘柄で上昇は12だけ｜全面高は終わりか",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAXGMV0RS501A78E19R452HP.01MAXGMVDDCXM54E35QSADCYTJ.png-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174451",
-          "author": "Crypto Times 編集部",
-          "description": "ソフトバンクグループの株価は28日、2.4%安の4,333円で取引を終えました。朝の安値から一時は4,480円まで上げていましたが、午後に下げへ転じています。出資先のOpenAIの売上の伸びが鈍っていると、英フィナンシャ […]\n投稿 ソフトバンクG、OpenAIの売上鈍化の報道で下げに転じる｜2.4%安の4,333円、四半期で約2.2兆円の現金流出 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-softbank-openai-revenue-slowdown-ft-1228/",
-          "publishedOn": "2026-12-28T07:30:00.000Z",
-          "wordCount": 3776,
-          "title": "ソフトバンクG、OpenAIの売上鈍化の報道で下げに転じる｜2.4%安の4,333円、四半期で約2.2兆円の現金流出",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAXPFBAN6XB2G7B0MDFCTX6X.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174450",
-          "author": "Crypto Times 編集部",
-          "description": "キオクシアホールディングスの株価は28日、前週末より4.0%安い8,493円で取引を終えました。3日続けての下落で、12月の終値としては最も低い水準です。日経平均の0.4%安を大きく上回る下げになりました。 この日は、2 […]\n投稿 キオクシア4%安の8,493円、12月の終値で最安｜損出し最終日も売買は膨らまず、信用買いの含み損は約2,000億円 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-kioxia-falls-4-percent-tax-loss-selling-1228/",
-          "publishedOn": "2026-12-28T07:00:00.000Z",
-          "wordCount": 3755,
-          "title": "キオクシア4%安の8,493円、12月の終値で最安｜損出し最終日も売買は膨らまず、信用買いの含み損は約2,000億円",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAXPF9ZYNXQ165E2WP993E6W.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174446",
-          "author": "よきょい",
-          "description": "OpenAIの2027年の計算費用が、900億ドル（約14兆6,000億円）以上になるとの試算が出ています。米メディアのThe Informationが12月23日に示したもので、同社が見込む2027年の売上高の約86% […]\n投稿 OpenAI上場はソフトバンクG株の重荷に？10兆円超の投資の行方 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-openai-compute-cost-2027/",
-          "publishedOn": "2026-12-28T07:00:00.000Z",
-          "wordCount": 4726,
-          "title": "OpenAI上場はソフトバンクG株の重荷に？10兆円超の投資の行方",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MABEG78F54RHDB5TYTF98BRK.01MABEG7DKH455G8YF7QM6JV5Y.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174448",
-          "author": "Crypto Times 編集部",
-          "description": "2014年に破綻した仮想通貨取引所マウントゴックスのビットコインが、28日午後に動きました。保管先の2つのアドレスから出たのは約3万4,358枚で、日本円で約2,700億円にあたります。残っていた分のほぼすべてで、大口の […]\n投稿 【速報】マウントゴックス、約2,700億円分のビットコインを移動｜残りのほぼ全量を6つに分割、売却かは不明 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-mtgox-moves-34358-btc-1228/",
-          "publishedOn": "2026-12-28T06:55:17.000Z",
-          "wordCount": 3762,
-          "title": "【速報】マウントゴックス、約2,700億円分のビットコインを移動｜残りのほぼ全量を6つに分割、売却かは不明",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAXPF84WRE6S3TPTHF0E3B5R.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174444",
-          "author": "よきょい",
-          "description": "米ストラテジーのマイケル・セイラー会長による「残り90万BTCを全て買う」という発言が再び広まっています。元の発言は2026年11月23日、米マイアミの会議で出たもので、新たな計画の発表ではありません。 同氏は価格を1B […]\n投稿 残り90万BTCを「全て買う」セイラー氏発言が再拡散、足元は含み損 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-saylor-900k-btc-remark/",
-          "publishedOn": "2026-12-28T06:30:00.000Z",
-          "wordCount": 4724,
-          "title": "残り90万BTCを「全て買う」セイラー氏発言が再拡散、足元は含み損",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAXEVCXM6TMCZ8PJ1KJXWAPY.01MAXEVD2GBY85B3NCV7JJHX6N.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174445",
-          "author": "よきょい",
-          "description": "中国のAI企業DeepSeekが最新モデルの学習にファーウェイ製の半導体を使ったと明らかにしました。2026年12月14日に公開した「DeepSeek-V4.1-Flash-1214」の、中国語の発表に記されています。エ […]\n投稿 脱エヌビディア進む？DeepSeek、AI学習にファーウェイ製半導体も は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-deepseek-huawei-chip-training/",
-          "publishedOn": "2026-12-28T05:45:00.000Z",
-          "wordCount": 4724,
-          "title": "脱エヌビディア進む？DeepSeek、AI学習にファーウェイ製半導体も",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAXEXZS27H8F9R53CG53DGDG.01MAXEXZXFMQXTWTCPWPYPC5QT.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174443",
-          "author": "よきょい",
-          "description": "12月28日午前の東京外国為替市場で、円相場が一時1ドル＝162円28銭まで下落しました。16日につけた162円26銭前後を上回る円安水準です。その後は政府・日銀による介入への警戒から、ドル買いの勢いが弱まりました。28 […]\n投稿 円安が一時162円28銭、7月以来の水準に｜30日夜に介入実績公表 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-yen-162-intervention-1228/",
-          "publishedOn": "2026-12-28T05:15:00.000Z",
-          "wordCount": 4723,
-          "title": "円安が一時162円28銭、7月以来の水準に｜30日夜に介入実績公表",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAXDJ4JBJX8YWT28Q470YZKV.01MAXDJ4Q3RP81Q005K6QFBF61.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174441",
-          "author": "よきょい",
-          "description": "クレディセゾンは12月27日、社内の監視用システムが不正アクセスを受け、顧客情報の一部が漏えいした可能性があると発表しました。対象は、同社が発行するセゾンカードとUCカードです。カード番号や有効期限、暗証番号、セキュリテ […]\n投稿 セゾンカードで漏えいか｜28日から対象者に案内、偽メール注意 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-saison-card-data-leak/",
-          "publishedOn": "2026-12-28T05:00:00.000Z",
-          "wordCount": 4724,
-          "title": "セゾンカードで漏えいか｜28日から対象者に案内、偽メール注意",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MABEKBATD3RP5PMTK8Q0WG49.01MABEKBHD1M5JYEVEEX5ER3N3.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174442",
-          "author": "よきょい",
-          "description": "東京電力パワーグリッドが、ビットコインの採掘（マイニング）を手がける子会社、アジャイルエナジーXを手放していました。8月18日付で全株式を譲渡し、同社は東電グループから独立しています。譲渡先は立岩健二社長が代表を務める合 […]\n投稿 東電が手放したビットコイン採掘会社、北海道の温泉ガスで再出発 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-tepco-bitcoin-mining-sale/",
-          "publishedOn": "2026-12-28T04:30:00.000Z",
-          "wordCount": 4723,
-          "title": "東電が手放したビットコイン採掘会社、北海道の温泉ガスで再出発",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAXAV93FSQ4SPEAHYXAT57NZ.01MAXAV9938QEH171CJ4VHVZV4.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174437",
-          "author": "Crypto Times 編集部",
-          "description": "ビットコインの採掘の難しさを示す「難易度」が、2026年は年初より低い水準で終わる見通しになりました。27日の調整で5.94%下がって約126.7兆となり、年初の約148.3兆から14.6%低下しています。年間で下がるの […]\n投稿 ビットコインの採掘難易度、2026年は14.6%低下で史上初の年間マイナスへ｜採算割れで撤退、AIへの転換も進む は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-bitcoin-mining-difficulty-first-annual-decline-1228/",
-          "publishedOn": "2026-12-28T04:30:00.000Z",
-          "wordCount": 3772,
-          "title": "ビットコインの採掘難易度、2026年は14.6%低下で史上初の年間マイナスへ｜採算割れで撤退、AIへの転換も進む",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAX95R21MZZJ9CMWG8NAVEY8.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174435",
-          "author": "Crypto Times 編集部",
-          "description": "Google DeepMindは27日、AIモデル「Gemini」が暗号を破る目的で使われるのを防ぐ制限を始めたと発表しました。まず最新モデルのCarbonとNeonに入れています。広く使われている暗号を破る依頼や、その […]\n投稿 Google、Geminiで暗号を破る依頼を拒否へ｜AI大手3社の制限が出そろう、ビットコインには対策の時間稼ぎに は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-google-gemini-cryptanalysis-limit-1228/",
-          "publishedOn": "2026-12-28T04:00:00.000Z",
-          "wordCount": 3782,
-          "title": "Google、Geminiで暗号を破る依頼を拒否へ｜AI大手3社の制限が出そろう、ビットコインには対策の時間稼ぎに",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAX95PWA86J04XBGNP422QNC.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174436",
-          "author": "Crypto Times 編集部",
-          "description": "日本銀行は28日、政策金利を1.5%に引き上げた12月17日と18日の会合について「主な意見」を公表しました。円安で物価がさらに上振れするおそれがあり、「利上げを見送るリスクは大きい」という意見が出ていました。 今後も利 […]\n投稿 日銀、円安で「利上げを見送るリスクは大きい」｜12月会合の主な意見を公表、次の利上げは3月が有力 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-boj-summary-of-opinions-december-1228/",
-          "publishedOn": "2026-12-28T03:30:00.000Z",
-          "wordCount": 3759,
-          "title": "日銀、円安で「利上げを見送るリスクは大きい」｜12月会合の主な意見を公表、次の利上げは3月が有力",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAX95QFCGZERJTSYCRSJXBYE.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174439",
-          "author": "よきょい",
-          "description": "メタプラネット（3350）に関連するとみられるウォレットに、計6,210BTCが入金されていたことが分かりました。オンチェーン分析のOnchain Lensが指摘したもので、評価額は約481億円とされています。 送り元は […]\n投稿 メタプラネットが481億円分のBTC買い増し？会社は公表せず は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-metaplanet-6210btc-inflow/",
-          "publishedOn": "2026-12-28T03:15:00.000Z",
-          "wordCount": 4808,
-          "title": "メタプラネットが481億円分のBTC買い増し？会社は公表せず",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAXA59N5J2DE773R1MXFACNB.01MAXA59THHGGHPQ443K1G5W4S.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174434",
-          "author": "Crypto Times 編集部",
-          "description": "2026年に企業や自治体などから漏えいした可能性のある個人情報が、延べ6億3,792万件に達しました。共同通信が27日、セキュリティ事業を手がけるマクニカの調査として報じています。約3,300万件だった2025年の約19 […]\n投稿 個人情報の漏えい、2026年は過去最多の6億3,792万件｜昨年の19倍、AIなら約1,120円で侵入を試せる時代に は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-japan-personal-data-leaks-record-2026-1228/",
-          "publishedOn": "2026-12-28T03:15:00.000Z",
-          "wordCount": 3760,
-          "title": "個人情報の漏えい、2026年は過去最多の6億3,792万件｜昨年の19倍、AIなら約1,120円で侵入を試せる時代に",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAX7GMDGXFG595ZAT5E2RR8V.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174438",
-          "author": "よきょい",
-          "description": "マイナポータルは12月29日午前0時から1月4日午前8時30分まで、全体が利用できなくなります。公式サイトは、システムメンテナンスのためと案内しています。不正アクセスで止まっている電子申請に加え、医療費など自分の情報の閲 […]\n投稿 マイナポータル29日から全面停止、約30万人分の情報漏えいか は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-mynaportal-shutdown-data-leak/",
-          "publishedOn": "2026-12-28T03:08:47.000Z",
-          "wordCount": 4723,
-          "title": "マイナポータル29日から全面停止、約30万人分の情報漏えいか",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAX9XR9P8GVKAY8FJ9S8F962.01MAX9XRN16BZXB2C0V67F78ZV.png-1536w.webp"
         }
       ]
     }

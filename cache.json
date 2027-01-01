@@ -625,6 +625,36 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=753448",
+          "author": "CoinPost編集部",
+          "description": "仮想通貨は2026年、AI・量子脅威の高まり、米上院でのクラリティー法案審議入り採決失敗、バイナンスの不正流出などネガティブな材料が複数あった。1年を終えるにあたり過去9年間の時価総額順位の変動を振り返る。",
+          "link": "https://coinpost.jp/?p=753448",
+          "publishedOn": "2027-01-01T02:00:50.000Z",
+          "wordCount": 3482,
+          "title": "量子対策加速の2026年　仮想通貨の時価総額トップ20、過去9年間における順位変動は",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2023/10/CryptoCurrency_1003-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2023/10/CryptoCurrency_1003-1.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=752771",
+          "author": "幸田直子",
+          "description": "a16z Frontierが12月16日、2027年の技術トレンドをまとめたレポートを公開した。AIエージェント同士の協働や企業間取引、数学的証明の自動化、暗号技術の進化など、25の展望を挙げた。",
+          "link": "https://coinpost.jp/?p=752771",
+          "publishedOn": "2027-01-01T00:00:16.000Z",
+          "wordCount": 3216,
+          "title": "a16zが展望する2027年、AIエージェント経済と暗号技術の進化",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2024/07/a16z-bot-grant-bitcoin.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2024/07/a16z-bot-grant-bitcoin.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=752740",
           "author": "A.Yamada",
           "description": "デルファイ・デジタルが2027年の仮想通貨市場を展望。トークンは「マネー」か「キャッシュフロー」に二極化すると分析し、BTCは量子・AIリスクが重しになるとみている。",
@@ -1203,6 +1233,126 @@
       "feedUrl": "https://jp.cointelegraph.com/rss",
       "siteUrl": "https://cointelegraph.jp",
       "articles": [
+        {
+          "id": "https://cointelegraph.jp/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn",
+          "author": "Cointelegraph by Jona Jaupi",
+          "description": "ジーキャッシュは2025年に812％超上昇し、2026年末も買いが続いた。米国の現物ETFに上場以来流入した資金は差し引き2億6130万ドル（約425億円）に上る。",
+          "link": "https://cointelegraph.jp/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2027-01-01T02:47:00.000Z",
+          "wordCount": 275,
+          "title": "ジーキャッシュが84％高、ビットコインは44％安 2026年12月30日時点の年初来騰落率を比較",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M668WKWWM9YJGJA1PV483QEA/zcash-proposal-grant-allocation.jpg",
+            "length": "328038",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M668WKWWM9YJGJA1PV483QEA/zcash-proposal-grant-allocation.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/markets/bitcoin-2026-yen-returns-ranking-42-crypto-assets-tron-xrp",
+          "author": "Cointelegraph",
+          "description": "ビットバンクで2025年と2026年の年末最後の1時間に取引があった42銘柄を比較した。28銘柄は価格が半分以下になり、上昇したのはトロンだけだった。XRPは58.1％安で19位だった。",
+          "link": "https://cointelegraph.jp/markets/bitcoin-2026-yen-returns-ranking-42-crypto-assets-tron-xrp?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2027-01-01T02:08:00.000Z",
+          "wordCount": 268,
+          "title": "ビットコイン、年間40％安でも42銘柄中6位 ビットバンクの円建てで唯一値上がりしたのは？",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M469ADWYE5MCQ6AY7SXW55WJ/hi-bitcoin-is-it-gold-money-or-something-else3-1.jpg",
+            "length": "220772",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M469ADWYE5MCQ6AY7SXW55WJ/hi-bitcoin-is-it-gold-money-or-something-else3-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/bitcoin-etfs-53m-inflows-final-trading-2026",
+          "author": "Cointelegraph by Zoltan Vardai",
+          "description": "フィデリティのビットコイン現物ETFに5670万ドル（約92億円）が流入した。週初からの純流入額は1億8800万ドル（約305億円）に達したが、年間では上場以来初の流出超となる見通しだ。",
+          "link": "https://cointelegraph.jp/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2027-01-01T01:32:00.000Z",
+          "wordCount": 283,
+          "title": "米ビットコイン現物ETF、5320万ドルの純流入 12月30日、ブラックロックだけが流出超に",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4824V2PK2P4PSFCXS89MPH7/hi-time-is-our-best-friend-bitcoins-12-month-trajectory-to-etf.jpg",
+            "length": "744217",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4824V2PK2P4PSFCXS89MPH7/hi-time-is-our-best-friend-bitcoins-12-month-trajectory-to-etf.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
+          "author": "Cointelegraph by Nate Kostar",
+          "description": "ジャスティン・ドレイク氏が匿名性を高める3サービスの利用者に出金を呼びかけた。リスクの評価は同氏個人の見解で、第三者が検証できる証拠は示していない。プライバシープールズは旧版への入金を止めた。",
+          "link": "https://cointelegraph.jp/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2027-01-01T01:10:00.000Z",
+          "wordCount": 300,
+          "title": "トルネードキャッシュなどの利用者に「出金を」 イーサリアム財団研究者、預かり資産5億ドルの流出リスクを警告",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png",
+            "length": "1739125",
+            "type": "image/png"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6EVW28YKCT0KQMDP8QHKB3/16codemonitor.png"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack",
+          "author": "Cointelegraph by Isabelle Castro",
+          "description": "分散型AIネットワーク「ビッテンソル」の共同創業者が、今後数週間かけて被害者に補償する意向を示した。回収分の約1430万ドル（約23億円）は被害に遭ったウォレットに戻すという。",
+          "link": "https://cointelegraph.jp/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2027-01-01T00:46:00.000Z",
+          "wordCount": 279,
+          "title": "ビッテンソル、流出被害をTAOで補償へ 推定3900万ドル流出、約1430万ドル分を回収",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3W0MM2ZD86BSRWAWC45320/red-version.jpeg",
+            "length": "592182",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3W0MM2ZD86BSRWAWC45320/red-version.jpeg"
+        },
+        {
+          "id": "https://cointelegraph.jp/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls",
+          "author": "Cointelegraph by Jona Jaupi",
+          "description": "米連邦準備制度理事会が公表した議事要旨で、インフレ鈍化の足踏みを受け、利上げ幅の拡大も選択肢に浮上していたことが分かった。次の政策決定は1月27日だ。",
+          "link": "https://cointelegraph.jp/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-31T23:37:00.000Z",
+          "wordCount": 288,
+          "title": "米FOMC、ほぼ全員が追加利上げを想定 12月会合で2人は0.5ポイントの利上げも検討",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB46S4B20W46GAH1G5VG2TCR/us-federal-reserve-rate-1.jpg",
+            "length": "431674",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB46S4B20W46GAH1G5VG2TCR/us-federal-reserve-rate-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/markets/bitcoin-active-addresses-fall-2019-levels-return",
+          "author": "Cointelegraph by William Suberg",
+          "description": "ビットコインの取引は1日平均72万9700件に増えた。一方、送受信に使われたアドレスは約57万3500件と、価格が約4044ドル（約66万円）だった頃の水準まで減った。",
+          "link": "https://cointelegraph.jp/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-31T22:54:00.000Z",
+          "wordCount": 267,
+          "title": "ビットコインの取引件数、1週間で37％増 アクティブアドレスは逆に減少、2019年以来の低水準",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB5QQMTYRZ7NQM7GDZZ9G7KQ/article-covers-246823-bitcoin-difficulty-drops-11-worst-2021-china-ban-960x640.webp",
+            "length": "84510",
+            "type": "image/webp"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB5QQMTYRZ7NQM7GDZZ9G7KQ/article-covers-246823-bitcoin-difficulty-drops-11-worst-2021-china-ban-960x640.webp"
+        },
+        {
+          "id": "https://cointelegraph.jp/markets/xrp-ripple-january-2027-billion-escrow-unlock-12-months-bitcoin",
+          "author": "Cointelegraph",
+          "description": "リップルが保有する10億XRPのロックを解除できるのは1月1日午前9時からだ。2026年の同じタイミングで円建て価格が下がったのは12回中6回。残る6回は上昇した。ビットコインと逆方向に動いたのは2回だけだった。",
+          "link": "https://cointelegraph.jp/markets/xrp-ripple-january-2027-billion-escrow-unlock-12-months-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2026-12-31T22:29:00.000Z",
+          "wordCount": 259,
+          "title": "XRP、元日午前9時に10億枚が解除可能に 過去12回、翌朝までに下がったのは半分だけ",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6D71V6DG4ZS9H8VP4GG3TD/article-covers-112519-xrp-tops-bitcoin-on-upbit-with-2-6b-in-trading-volume-in-24-hours-1.jpg",
+            "length": "476383",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB6D71V6DG4ZS9H8VP4GG3TD/article-covers-112519-xrp-tops-bitcoin-on-upbit-with-2-6b-in-trading-volume-in-24-hours-1.jpg"
+        },
         {
           "id": "https://cointelegraph.jp/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
           "author": "Cointelegraph by Felix Ng",
@@ -2282,21 +2432,6 @@
             "type": "image/png"
           },
           "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z9RBKX779M9EB4DXS5R6Y6/christmas-winter-capitol.png"
-        },
-        {
-          "id": "https://cointelegraph.jp/markets/zcash-58-percent-gain-bitcoin-43-percent-decline-2026",
-          "author": "Cointelegraph",
-          "description": "ジーキャッシュは昨年末から約6割上昇しながら、9月のピークからは約5割下落している。12月にも直近1週間で2割上がったのに、月初からの下げを埋めきれていない。値動きの分かれ目はどこだったのか。",
-          "link": "https://cointelegraph.jp/markets/zcash-58-percent-gain-bitcoin-43-percent-decline-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-27T11:43:00.000Z",
-          "wordCount": 246,
-          "title": "ビットコインが年初来43％安の裏でジーキャッシュは58％高 9月の高値からは半値に",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7HY6EM781PCD84JCR88/bitcoin-vs-zcash-1.jpg",
-            "length": "284369",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MASGZ7HY6EM781PCD84JCR88/bitcoin-vs-zcash-1.jpg"
         }
       ]
     },
@@ -2305,6 +2440,16 @@
       "feedUrl": "https://crypto-times.jp/feed",
       "siteUrl": "https://crypto-times.jp/",
       "articles": [
+        {
+          "id": "https://crypto-times.jp/?p=174491",
+          "author": "よきょい",
+          "description": "2027年が始まりました。ビットコインは昨年末に約5万1,000ドル（約830万円）まで値を下げ、史上初となる2年連続安で新しい年を迎えています。今年こそ反発の年になるのでしょうか。専門家の予想と今年の日程から2027年 […]\n投稿 ビットコイン2027年予想は2.5万〜15万ドル｜明暗分ける3つの条件 は CRYPTO TIMES に最初に表示されました。",
+          "link": "https://crypto-times.jp/news-bitcoin-2027-price-forecast/",
+          "publishedOn": "2027-01-01T00:00:00.000Z",
+          "wordCount": 4833,
+          "title": "ビットコイン2027年予想は2.5万〜15万ドル｜明暗分ける3つの条件",
+          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M61MCCC4NTY4ESFVD09PR08S.01M61MCCK8C8YK3K5EP4PG5CK9.webp-1536w.webp"
+        },
         {
           "id": "https://crypto-times.jp/?p=174490",
           "author": "よきょい",

@@ -625,6 +625,81 @@
       "siteUrl": "https://coinpost.jp",
       "articles": [
         {
+          "id": "https://coinpost.jp/?p=751315",
+          "author": "幸田直子",
+          "description": "ブロックチェーン調査企業Delphi Digitalが2027年の市場見通しを公開した。マクロモデルは2026年11月にリスクオフへ転じ、2027年前半は株式25%、仮想通貨ゼロの防御的配分を推奨する。長期では通貨価値の希薄化と予測市場の拡大に強気の見方を示した。",
+          "link": "https://coinpost.jp/?p=751315",
+          "publishedOn": "2027-01-02T02:00:22.000Z",
+          "wordCount": 3230,
+          "title": "Delphi Digitalの2027年見通し　上半期は「リスクオフ」、長期は通貨価値希薄に注目",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2027/01/2027-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2027/01/2027-1.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=754082",
+          "author": "菊谷ルイス",
+          "description": "ブロックストリームのアダム・バックCEOが、米政府機関（NSA・NISTなど）の暗号技術の移行声明を受け、ビットコインの長期保管に向けた対策を示した。より強固な署名方式へ切り替え、量子コンピュータに強い署名を予備に備えるよう推奨した。",
+          "link": "https://coinpost.jp/?p=754082",
+          "publishedOn": "2027-01-01T23:00:16.000Z",
+          "wordCount": 3192,
+          "title": "アダム・バック、米政府の早急な暗号移行勧告受けビットコインの長期保管に2段構えの新署名を提案",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/last-bitcoin-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/12/last-bitcoin-1.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=754075",
+          "author": "菊谷ルイス",
+          "description": "イーサリアム財団の研究者サンソ氏は、楕円曲線暗号の一部で、公開鍵から秘密鍵を割り出すAI活用の解読法が、従来の最良手法より少ない計算で済むと推計した。ビットコインやイーサリアムのウォレットが使う曲線には言及していない。",
+          "link": "https://coinpost.jp/?p=754075",
+          "publishedOn": "2027-01-01T22:40:00.000Z",
+          "wordCount": 3197,
+          "title": "イーサリアム財団研究者、一部の楕円曲線暗号をAI活用で従来より効率的に解読できると推計",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2025/12/ethereum-fusaka.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2025/12/ethereum-fusaka.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=754076",
+          "author": "菊谷ルイス",
+          "description": "イーサリアムの量子コンピュータ対策を検証するテストネット「orb-devnet-2」が稼働した。ブロックを承認する投票を段階的に4倍へ増やし、一部のブロック提案を2秒遅らせて、ネットワークの処理能力を調べている。",
+          "link": "https://coinpost.jp/?p=754076",
+          "publishedOn": "2027-01-01T21:50:02.000Z",
+          "wordCount": 3188,
+          "title": "イーサリアム、2027年上半期の導入を目指す量子対策の負荷試験を開始",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-new-logo-sep19.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/09/ethereum-new-logo-sep19.jpg"
+        },
+        {
+          "id": "https://coinpost.jp/?p=754077",
+          "author": "菊谷ルイス",
+          "description": "バイナンスは2日、iOSの脆弱性を突く攻撃ツールの公表を受け、iPhoneとiPadの即時更新を呼びかけた。細工されたサイトを開くだけでログイン済みのデータを盗まれ、仮想通貨口座に侵入される恐れがある。",
+          "link": "https://coinpost.jp/?p=754077",
+          "publishedOn": "2027-01-01T21:40:04.000Z",
+          "wordCount": 3182,
+          "title": "バイナンス、改ざんサイトを開くだけで不正ログインの恐れがあるiPhone攻撃に注意喚起",
+          "enclosure": {
+            "length": "0",
+            "type": "image/jpeg",
+            "url": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/hack-warning-1.jpg"
+          },
+          "imageUrl": "https://cdn.coinpost.jp/wp-content/uploads/2026/11/hack-warning-1.jpg"
+        },
+        {
           "id": "https://coinpost.jp/?p=754078",
           "author": "菊谷ルイス",
           "description": "仮想通貨分析企業CryptoQuantは、ビットコインの2027年の高値を7万4,000ドルから9万9,000ドルと予想した。米国の利上げ観測が和らぎ、量子コンピュータ対策で合意できれば、9万ドル台に届く可能性があると見ている。",
@@ -1128,6 +1203,51 @@
       "feedUrl": "https://jp.cointelegraph.com/rss",
       "siteUrl": "https://cointelegraph.jp",
       "articles": [
+        {
+          "id": "https://cointelegraph.jp/news/relay-protocol-halts-services-zachxbt-11m-exploit",
+          "author": "Cointelegraph by Zoltan Vardai",
+          "description": "異なるブロックチェーン間で暗号資産を移せるRelayが、元日に全対応チェーンでサービスを一時停止した。流出額は調査者の推計で1090万ドル（約17億7000万円）。運営側は従来の入金アドレスに送金しないよう呼びかけた。",
+          "link": "https://cointelegraph.jp/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2027-01-02T00:43:00.000Z",
+          "wordCount": 301,
+          "title": "Relayで1090万ドル流出か 全対応チェーンで一時停止、従来の入金先に送金しないよう要請",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8F4E6JSY0RAKQDZFMTGARY/hi-hackers-keeping-stolen-crypto-what-is-the-long-term-solution-1.jpg",
+            "length": "823692",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8F4E6JSY0RAKQDZFMTGARY/hi-hackers-keeping-stolen-crypto-what-is-the-long-term-solution-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/markets/xrp-ripple-1-billion-escrow-release-price-reversed-january-2027",
+          "author": "Cointelegraph",
+          "description": "元日午前9時に解除できるようになった10億XRP。最初の5億枚が動いたのは午後8時50分だった。5億枚ずつ、2回に分けて外れたロックの前後で相場を追うと、円建てでもドル建てでも値動きが逆転した。",
+          "link": "https://cointelegraph.jp/markets/xrp-ripple-1-billion-escrow-release-price-reversed-january-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2027-01-01T23:16:00.000Z",
+          "wordCount": 262,
+          "title": "リップルの10億XRP、元日夜にロック解除 最初の5億枚の後は下落、残り5億枚の後は上昇",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB936X7QC55CYY53EANG0FSH/article-covers-163273-xrp-price-chases-2-after-bull-flag-breakout-leads-to-new-2024-highs-1.jpg",
+            "length": "293295",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB936X7QC55CYY53EANG0FSH/article-covers-163273-xrp-price-chases-2-after-bull-flag-breakout-leads-to-new-2024-highs-1.jpg"
+        },
+        {
+          "id": "https://cointelegraph.jp/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
+          "author": "Cointelegraph by William Suberg",
+          "description": "大みそかに一時5万1000ドル（約829万円）を超えたビットコインは、年末の数時間で5万ドル（約812万円）を割り込んだ。年明けには、今度はこの節目が上値を抑え始めた。",
+          "link": "https://cointelegraph.jp/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "publishedOn": "2027-01-01T22:04:00.000Z",
+          "wordCount": 266,
+          "title": "ビットコイン、5万ドルを割って年越し 2026年は43.6％安、12月だけで17.2％下落",
+          "enclosure": {
+            "url": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8J3XA51AT8HFV906FP5ER9/bear-crypto-market1-2-960x640.webp",
+            "length": "80380",
+            "type": "image/webp"
+          },
+          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MB8J3XA51AT8HFV906FP5ER9/bear-crypto-market1-2-960x640.webp"
+        },
         {
           "id": "https://cointelegraph.jp/magazine/bitcoins-long-term-security-budget-problem-impending-crisis-or-fud",
           "author": "Cointelegraph by Kyle Torpey",
@@ -2357,36 +2477,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY3H29SXQV3PW4KZ1QZ4EGP/japan-stablecoin-sakura-spring-business.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/magazine/does-paper-bitcoin-mean-theres-an-unlimited-supply-of-btc",
-          "author": "Cointelegraph by Andrew Fenton",
-          "description": "ビットコインの発行上限は2100万枚。ところが、価格に連動する金融商品ならいくらでも作れる。現物を1枚も動かさずに売りを仕掛けられる市場で、ビットコインの希少性はどうなるのか。",
-          "link": "https://cointelegraph.jp/magazine/does-paper-bitcoin-mean-theres-an-unlimited-supply-of-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-28T14:01:35.000Z",
-          "wordCount": 350,
-          "title": "ビットコインは2100万枚が上限 ETFや先物が増えると希少価値は薄れるのか",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/wp-cover-59561-does-paper-bitcoin-mean-theres-an-unlimited-supply-of-btc.jpg",
-            "length": "458277",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/wp-cover-59561-does-paper-bitcoin-mean-theres-an-unlimited-supply-of-btc.jpg"
-        },
-        {
-          "id": "https://cointelegraph.jp/opinion/west-is-building-walls-build-your-plan-b-first",
-          "author": "Cointelegraph by Efrat Fenigson",
-          "description": "国境を越えても、自分の資産には数分でアクセスできる。では、どこで誰と暮らすのか。イスラエル出身のジャーナリスト、エフラット・フェニグソン氏が、各地を転々として見えてきた移住の条件をつづる。",
-          "link": "https://cointelegraph.jp/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "publishedOn": "2026-12-28T10:37:00.000Z",
-          "wordCount": 309,
-          "title": "自宅を売り、貯蓄と年金をビットコインに替えた 移住先探しでお金より難しかったこと【寄稿】",
-          "enclosure": {
-            "url": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF4J1GG44126ZY74QA6SK8H/hi-global-standards-intergovernmental-groups-overview-of-different-bodies-bitcoin.jpg",
-            "length": "439777",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF4J1GG44126ZY74QA6SK8H/hi-global-standards-intergovernmental-groups-overview-of-different-bodies-bitcoin.jpg"
         }
       ]
     },
@@ -2764,36 +2854,6 @@
           "wordCount": 4837,
           "title": "【今日の仮想通貨】メタプラネットがBTC買い増しか、上がる銘柄は一握りに",
           "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01M4WF0E3EAB4TSWMSYX0HM5Z9.01M4WF0EAARE8JKWXSXVRP5WP6.webp-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174453",
-          "author": "Crypto Times 編集部",
-          "description": "野村ホールディングスは28日、仮想通貨の子会社レーザー・デジタルを、英国の金融サービス会社マレックスに譲渡することで合意したと発表しました。持ち分の100%を手放し、当局の承認を経て2027年上半期に完了する予定です。金 […]\n投稿 野村、仮想通貨子会社レーザー・デジタルを英マレックスに譲渡へ｜国内登録から4カ月、デジタル資産は中核事業のまま は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-nomura-laser-digital-marex-1228/",
-          "publishedOn": "2026-12-28T12:36:00.000Z",
-          "wordCount": 3773,
-          "title": "野村、仮想通貨子会社レーザー・デジタルを英マレックスに譲渡へ｜国内登録から4カ月、デジタル資産は中核事業のまま",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAY5K1PT23Q4THDS2FJRZZZK.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174454",
-          "author": "Crypto Times 編集部",
-          "description": "米国の半導体株が28日、取引の開始前に下げています。日本時間の20時すぎの時点で、エヌビディアは24日の終値より2.5%安い138ドル台です。サンディスクは4.1%、マイクロンは3.3%下げました。 トランプ大統領が、中 […]\n投稿 エヌビディア2.5%安、サンディスクは4.1%安｜米国の取引開始前、対中規制の成立と中国の対抗措置を警戒 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-nvidia-sandisk-premarket-china-warning-1228/",
-          "publishedOn": "2026-12-28T12:06:00.000Z",
-          "wordCount": 3776,
-          "title": "エヌビディア2.5%安、サンディスクは4.1%安｜米国の取引開始前、対中規制の成立と中国の対抗措置を警戒",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAY5K27A5R4FR4W9D16DGAT4.jpg-1536w.webp"
-        },
-        {
-          "id": "https://crypto-times.jp/?p=174452",
-          "author": "Crypto Times 編集部",
-          "description": "米軍が28日、キューバの首都ハバナにある軍事施設を攻撃しました。日本時間の16時ごろに始まり、トランプ大統領がSNSで発表しています。ビットコインは直後に4万8,000ドルを割り、一時4万7,676ドル、日本円で約776 […]\n投稿 【速報】米軍がキューバを攻撃、ビットコインは一時4万7,676ドル｜下げの大半は攻撃前、過去の主な3例は1週間後に上昇 は CRYPTO TIMES に最初に表示されました。",
-          "link": "https://crypto-times.jp/news-us-strikes-cuba-bitcoin-47676-1228/",
-          "publishedOn": "2026-12-28T11:35:58.000Z",
-          "wordCount": 3776,
-          "title": "【速報】米軍がキューバを攻撃、ビットコインは一時4万7,676ドル｜下げの大半は攻撃前、過去の主な3例は1週間後に上昇",
-          "imageUrl": "https://crypto-times.jp/_emdash/api/media/file/01MAY5K0PRSKECSDP8Y5G4Y8NF.jpg-1536w.webp"
         }
       ]
     }

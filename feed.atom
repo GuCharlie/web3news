@@ -2,10 +2,90 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://gucharlie.github.io/web3news/index.html</id>
     <title>BlockChain::FlashNews</title>
-    <updated>2027-01-01T21:25:02.452Z</updated>
+    <updated>2027-01-02T02:05:56.420Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://gucharlie.github.io/web3news/index.html"/>
     <link rel="self" href="https://gucharlie.github.io/web3news/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Delphi Digitalの2027年見通し　上半期は「リスクオフ」、長期は通貨価値希薄に注目]]></title>
+        <id>https://coinpost.jp/?p=751315</id>
+        <link href="https://coinpost.jp/?p=751315"/>
+        <updated>2027-01-02T02:00:22.000Z</updated>
+        <summary type="html"><![CDATA[ブロックチェーン調査企業Delphi Digitalが2027年の市場見通しを公開した。マクロモデルは2026年11月にリスクオフへ転じ、2027年前半は株式25%、仮想通貨ゼロの防御的配分を推奨する。長期では通貨価値の希薄化と予測市場の拡大に強気の見方を示した。]]></summary>
+        <author>
+            <name>幸田直子</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Relayで1090万ドル流出か 全対応チェーンで一時停止、従来の入金先に送金しないよう要請]]></title>
+        <id>https://cointelegraph.jp/news/relay-protocol-halts-services-zachxbt-11m-exploit</id>
+        <link href="https://cointelegraph.jp/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound"/>
+        <updated>2027-01-02T00:43:00.000Z</updated>
+        <summary type="html"><![CDATA[異なるブロックチェーン間で暗号資産を移せるRelayが、元日に全対応チェーンでサービスを一時停止した。流出額は調査者の推計で1090万ドル（約17億7000万円）。運営側は従来の入金アドレスに送金しないよう呼びかけた。]]></summary>
+        <author>
+            <name>Cointelegraph by Zoltan Vardai</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[リップルの10億XRP、元日夜にロック解除 最初の5億枚の後は下落、残り5億枚の後は上昇]]></title>
+        <id>https://cointelegraph.jp/markets/xrp-ripple-1-billion-escrow-release-price-reversed-january-2027</id>
+        <link href="https://cointelegraph.jp/markets/xrp-ripple-1-billion-escrow-release-price-reversed-january-2027?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound"/>
+        <updated>2027-01-01T23:16:00.000Z</updated>
+        <summary type="html"><![CDATA[元日午前9時に解除できるようになった10億XRP。最初の5億枚が動いたのは午後8時50分だった。5億枚ずつ、2回に分けて外れたロックの前後で相場を追うと、円建てでもドル建てでも値動きが逆転した。]]></summary>
+        <author>
+            <name>Cointelegraph</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[アダム・バック、米政府の早急な暗号移行勧告受けビットコインの長期保管に2段構えの新署名を提案]]></title>
+        <id>https://coinpost.jp/?p=754082</id>
+        <link href="https://coinpost.jp/?p=754082"/>
+        <updated>2027-01-01T23:00:16.000Z</updated>
+        <summary type="html"><![CDATA[ブロックストリームのアダム・バックCEOが、米政府機関（NSA・NISTなど）の暗号技術の移行声明を受け、ビットコインの長期保管に向けた対策を示した。より強固な署名方式へ切り替え、量子コンピュータに強い署名を予備に備えるよう推奨した。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[イーサリアム財団研究者、一部の楕円曲線暗号をAI活用で従来より効率的に解読できると推計]]></title>
+        <id>https://coinpost.jp/?p=754075</id>
+        <link href="https://coinpost.jp/?p=754075"/>
+        <updated>2027-01-01T22:40:00.000Z</updated>
+        <summary type="html"><![CDATA[イーサリアム財団の研究者サンソ氏は、楕円曲線暗号の一部で、公開鍵から秘密鍵を割り出すAI活用の解読法が、従来の最良手法より少ない計算で済むと推計した。ビットコインやイーサリアムのウォレットが使う曲線には言及していない。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ビットコイン、5万ドルを割って年越し 2026年は43.6％安、12月だけで17.2％下落]]></title>
+        <id>https://cointelegraph.jp/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks</id>
+        <link href="https://cointelegraph.jp/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound"/>
+        <updated>2027-01-01T22:04:00.000Z</updated>
+        <summary type="html"><![CDATA[大みそかに一時5万1000ドル（約829万円）を超えたビットコインは、年末の数時間で5万ドル（約812万円）を割り込んだ。年明けには、今度はこの節目が上値を抑え始めた。]]></summary>
+        <author>
+            <name>Cointelegraph by William Suberg</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[イーサリアム、2027年上半期の導入を目指す量子対策の負荷試験を開始]]></title>
+        <id>https://coinpost.jp/?p=754076</id>
+        <link href="https://coinpost.jp/?p=754076"/>
+        <updated>2027-01-01T21:50:02.000Z</updated>
+        <summary type="html"><![CDATA[イーサリアムの量子コンピュータ対策を検証するテストネット「orb-devnet-2」が稼働した。ブロックを承認する投票を段階的に4倍へ増やし、一部のブロック提案を2秒遅らせて、ネットワークの処理能力を調べている。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[バイナンス、改ざんサイトを開くだけで不正ログインの恐れがあるiPhone攻撃に注意喚起]]></title>
+        <id>https://coinpost.jp/?p=754077</id>
+        <link href="https://coinpost.jp/?p=754077"/>
+        <updated>2027-01-01T21:40:04.000Z</updated>
+        <summary type="html"><![CDATA[バイナンスは2日、iOSの脆弱性を突く攻撃ツールの公表を受け、iPhoneとiPadの即時更新を呼びかけた。細工されたサイトを開くだけでログイン済みのデータを盗まれ、仮想通貨口座に侵入される恐れがある。]]></summary>
+        <author>
+            <name>菊谷ルイス</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ビットコインの2027年高値、米金融政策と量子対策次第で最大9万9000ドルか＝CryptoQuant]]></title>
         <id>https://coinpost.jp/?p=754078</id>
@@ -1591,59 +1671,6 @@
 投稿 【今日の仮想通貨】メタプラネットがBTC買い増しか、上がる銘柄は一握りに は CRYPTO TIMES に最初に表示されました。]]></summary>
         <author>
             <name>よきょい</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ビットコインは2100万枚が上限 ETFや先物が増えると希少価値は薄れるのか]]></title>
-        <id>https://cointelegraph.jp/magazine/does-paper-bitcoin-mean-theres-an-unlimited-supply-of-btc</id>
-        <link href="https://cointelegraph.jp/magazine/does-paper-bitcoin-mean-theres-an-unlimited-supply-of-btc?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound"/>
-        <updated>2026-12-28T14:01:35.000Z</updated>
-        <summary type="html"><![CDATA[ビットコインの発行上限は2100万枚。ところが、価格に連動する金融商品ならいくらでも作れる。現物を1枚も動かさずに売りを仕掛けられる市場で、ビットコインの希少性はどうなるのか。]]></summary>
-        <author>
-            <name>Cointelegraph by Andrew Fenton</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[野村、仮想通貨子会社レーザー・デジタルを英マレックスに譲渡へ｜国内登録から4カ月、デジタル資産は中核事業のまま]]></title>
-        <id>https://crypto-times.jp/?p=174453</id>
-        <link href="https://crypto-times.jp/news-nomura-laser-digital-marex-1228/"/>
-        <updated>2026-12-28T12:36:00.000Z</updated>
-        <summary type="html"><![CDATA[野村ホールディングスは28日、仮想通貨の子会社レーザー・デジタルを、英国の金融サービス会社マレックスに譲渡することで合意したと発表しました。持ち分の100%を手放し、当局の承認を経て2027年上半期に完了する予定です。金 […]
-投稿 野村、仮想通貨子会社レーザー・デジタルを英マレックスに譲渡へ｜国内登録から4カ月、デジタル資産は中核事業のまま は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[エヌビディア2.5%安、サンディスクは4.1%安｜米国の取引開始前、対中規制の成立と中国の対抗措置を警戒]]></title>
-        <id>https://crypto-times.jp/?p=174454</id>
-        <link href="https://crypto-times.jp/news-nvidia-sandisk-premarket-china-warning-1228/"/>
-        <updated>2026-12-28T12:06:00.000Z</updated>
-        <summary type="html"><![CDATA[米国の半導体株が28日、取引の開始前に下げています。日本時間の20時すぎの時点で、エヌビディアは24日の終値より2.5%安い138ドル台です。サンディスクは4.1%、マイクロンは3.3%下げました。 トランプ大統領が、中 […]
-投稿 エヌビディア2.5%安、サンディスクは4.1%安｜米国の取引開始前、対中規制の成立と中国の対抗措置を警戒 は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[【速報】米軍がキューバを攻撃、ビットコインは一時4万7,676ドル｜下げの大半は攻撃前、過去の主な3例は1週間後に上昇]]></title>
-        <id>https://crypto-times.jp/?p=174452</id>
-        <link href="https://crypto-times.jp/news-us-strikes-cuba-bitcoin-47676-1228/"/>
-        <updated>2026-12-28T11:35:58.000Z</updated>
-        <summary type="html"><![CDATA[米軍が28日、キューバの首都ハバナにある軍事施設を攻撃しました。日本時間の16時ごろに始まり、トランプ大統領がSNSで発表しています。ビットコインは直後に4万8,000ドルを割り、一時4万7,676ドル、日本円で約776 […]
-投稿 【速報】米軍がキューバを攻撃、ビットコインは一時4万7,676ドル｜下げの大半は攻撃前、過去の主な3例は1週間後に上昇 は CRYPTO TIMES に最初に表示されました。]]></summary>
-        <author>
-            <name>Crypto Times 編集部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[自宅を売り、貯蓄と年金をビットコインに替えた 移住先探しでお金より難しかったこと【寄稿】]]></title>
-        <id>https://cointelegraph.jp/opinion/west-is-building-walls-build-your-plan-b-first</id>
-        <link href="https://cointelegraph.jp/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound"/>
-        <updated>2026-12-28T10:37:00.000Z</updated>
-        <summary type="html"><![CDATA[国境を越えても、自分の資産には数分でアクセスできる。では、どこで誰と暮らすのか。イスラエル出身のジャーナリスト、エフラット・フェニグソン氏が、各地を転々として見えてきた移住の条件をつづる。]]></summary>
-        <author>
-            <name>Cointelegraph by Efrat Fenigson</name>
         </author>
     </entry>
     <entry>
